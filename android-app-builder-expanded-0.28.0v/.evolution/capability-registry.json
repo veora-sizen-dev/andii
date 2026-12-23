@@ -1,0 +1,1770 @@
+{
+ "version": "0.28.0",
+ "cycle": 4,
+ "capabilities": [
+  {
+   "id": "A-01",
+   "name": "product-brief-to-prd",
+   "category": "planning",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "B-02"
+   ],
+   "folder": "skills/planning/product-brief-to-prd",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/planning/test_product_brief_to_prd.py"
+  },
+  {
+   "id": "A-02",
+   "name": "platform-strategy-decider",
+   "category": "planning",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "B-02",
+    "B-03",
+    "H-03"
+   ],
+   "folder": "skills/planning/platform-strategy-decider",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/planning/test_platform_strategy_decider.py"
+  },
+  {
+   "id": "A-03",
+   "name": "roadmap-milestone-planner",
+   "category": "planning",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "A-01",
+    "A-02",
+    "D-08",
+    "F-06"
+   ],
+   "folder": "skills/planning/roadmap-milestone-planner",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/planning/test_roadmap_milestone_planner.py"
+  },
+  {
+   "id": "A-04",
+   "name": "requirements-traceability",
+   "category": "planning",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "A-01",
+    "D-03"
+   ],
+   "folder": "skills/planning/requirements-traceability",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/planning/test_requirements_traceability.py"
+  },
+  {
+   "id": "A-05",
+   "name": "risk-threat-modeler",
+   "category": "planning",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "E-01"
+   ],
+   "folder": "skills/planning/risk-threat-modeler",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/planning/test_risk_threat_modeler.py"
+  },
+  {
+   "id": "A-06",
+   "name": "estimation-scope-cutter",
+   "category": "planning",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "A-01",
+    "A-03"
+   ],
+   "folder": "skills/planning/estimation-scope-cutter",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/planning/test_estimation_scope_cutter.py"
+  },
+  {
+   "id": "B-01",
+   "name": "api-contract-first-designer",
+   "category": "architecture",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "C-03",
+    "D-03"
+   ],
+   "folder": "skills/architecture/api-contract-first-designer",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/architecture/test_api_contract_first_designer.py"
+  },
+  {
+   "id": "B-02",
+   "name": "kmp-shared-module-scaffolder",
+   "category": "architecture",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "H-01"
+   ],
+   "folder": "skills/architecture/kmp-shared-module-scaffolder",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/architecture/test_kmp_shared_module_scaffolder.py"
+  },
+  {
+   "id": "B-03",
+   "name": "ios-swiftui-module-scaffolder",
+   "category": "architecture",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "D-02",
+    "H-01"
+   ],
+   "folder": "skills/architecture/ios-swiftui-module-scaffolder",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/architecture/test_ios_swiftui_module_scaffolder.py"
+  },
+  {
+   "id": "B-04",
+   "name": "android-feature-module-scaffolder",
+   "category": "architecture",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [],
+   "folder": "skills/architecture/android-feature-module-scaffolder",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/architecture/test_android_feature_module_scaffolder.py"
+  },
+  {
+   "id": "B-05",
+   "name": "module-boundary-enforcer",
+   "category": "architecture",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "B-02",
+    "B-03",
+    "B-04"
+   ],
+   "folder": "skills/architecture/module-boundary-enforcer",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/architecture/test_module_boundary_enforcer.py"
+  },
+  {
+   "id": "B-06",
+   "name": "data-model-sync-designer",
+   "category": "architecture",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "H-04"
+   ],
+   "folder": "skills/architecture/data-model-sync-designer",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/architecture/test_data_model_sync_designer.py"
+  },
+  {
+   "id": "B-07",
+   "name": "auth-session-bridge",
+   "category": "architecture",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "E-05",
+    "E-06"
+   ],
+   "folder": "skills/architecture/auth-session-bridge",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/architecture/test_auth_session_bridge.py"
+  },
+  {
+   "id": "C-01",
+   "name": "gradle-build-runner",
+   "category": "build",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "C-04"
+   ],
+   "folder": "skills/build/gradle-build-runner",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/build/test_gradle_build_runner.py"
+  },
+  {
+   "id": "C-02",
+   "name": "xcode-build-runner",
+   "category": "build",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "B-03",
+    "C-04"
+   ],
+   "folder": "skills/build/xcode-build-runner",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/build/test_xcode_build_runner.py"
+  },
+  {
+   "id": "C-03",
+   "name": "codegen-pipeline",
+   "category": "build",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "B-01",
+    "B-06",
+    "D-03"
+   ],
+   "folder": "skills/build/codegen-pipeline",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/build/test_codegen_pipeline.py"
+  },
+  {
+   "id": "C-04",
+   "name": "artifact-packager",
+   "category": "build",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "F-02"
+   ],
+   "folder": "skills/build/artifact-packager",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/build/test_artifact_packager.py"
+  },
+  {
+   "id": "C-05",
+   "name": "dependency-vulnerability-scanner",
+   "category": "build",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "C-06"
+   ],
+   "folder": "skills/build/dependency-vulnerability-scanner",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/build/test_dependency_vulnerability_scanner.py"
+  },
+  {
+   "id": "C-06",
+   "name": "sdk-upgrade-migrator",
+   "category": "build",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "C-01",
+    "C-02"
+   ],
+   "folder": "skills/build/sdk-upgrade-migrator",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/build/test_sdk_upgrade_migrator.py"
+  },
+  {
+   "id": "D-01",
+   "name": "android-test-runner",
+   "category": "testing",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "A-04",
+    "C-01"
+   ],
+   "folder": "skills/testing/android-test-runner",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/testing/test_android_test_runner.py"
+  },
+  {
+   "id": "D-02",
+   "name": "ios-test-runner",
+   "category": "testing",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "A-04",
+    "B-03",
+    "C-02"
+   ],
+   "folder": "skills/testing/ios-test-runner",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/testing/test_ios_test_runner.py"
+  },
+  {
+   "id": "D-03",
+   "name": "contract-test-runner",
+   "category": "testing",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "B-01",
+    "C-03"
+   ],
+   "folder": "skills/testing/contract-test-runner",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/testing/test_contract_test_runner.py"
+  },
+  {
+   "id": "D-04",
+   "name": "shared-test-vectors",
+   "category": "testing",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "D-01",
+    "D-02",
+    "H-01"
+   ],
+   "folder": "skills/testing/shared-test-vectors",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/testing/test_shared_test_vectors.py"
+  },
+  {
+   "id": "D-05",
+   "name": "snapshot-visual-regression",
+   "category": "testing",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "B-03",
+    "B-04"
+   ],
+   "folder": "skills/testing/snapshot-visual-regression",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/testing/test_snapshot_visual_regression.py"
+  },
+  {
+   "id": "D-06",
+   "name": "lint-format-gate",
+   "category": "testing",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "C-01",
+    "C-02",
+    "F-03"
+   ],
+   "folder": "skills/testing/lint-format-gate",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/testing/test_lint_format_gate.py"
+  },
+  {
+   "id": "D-07",
+   "name": "performance-benchmark-runner",
+   "category": "testing",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "C-01",
+    "D-02"
+   ],
+   "folder": "skills/testing/performance-benchmark-runner",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/testing/test_performance_benchmark_runner.py"
+  },
+  {
+   "id": "D-08",
+   "name": "coverage-quality-gate",
+   "category": "testing",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "A-03",
+    "D-01",
+    "D-02",
+    "F-03"
+   ],
+   "folder": "skills/testing/coverage-quality-gate",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/testing/test_coverage_quality_gate.py"
+  },
+  {
+   "id": "E-01",
+   "name": "mobile-hardening-checker",
+   "category": "security",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "A-05"
+   ],
+   "folder": "skills/security/mobile-hardening-checker",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/security/test_mobile_hardening_checker.py"
+  },
+  {
+   "id": "E-02",
+   "name": "secrets-scanner",
+   "category": "security",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "C-04",
+    "F-02"
+   ],
+   "folder": "skills/security/secrets-scanner",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/security/test_secrets_scanner.py"
+  },
+  {
+   "id": "E-03",
+   "name": "privacy-manifest-generator",
+   "category": "security",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "C-05",
+    "E-01",
+    "F-01"
+   ],
+   "folder": "skills/security/privacy-manifest-generator",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/security/test_privacy_manifest_generator.py"
+  },
+  {
+   "id": "E-04",
+   "name": "sast-dast-orchestrator",
+   "category": "security",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "D-06"
+   ],
+   "folder": "skills/security/sast-dast-orchestrator",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/security/test_sast_dast_orchestrator.py"
+  },
+  {
+   "id": "E-05",
+   "name": "passkey-biometric-flows",
+   "category": "security",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "B-07",
+    "E-06"
+   ],
+   "folder": "skills/security/passkey-biometric-flows",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/security/test_passkey_biometric_flows.py"
+  },
+  {
+   "id": "E-06",
+   "name": "secure-storage-bridge",
+   "category": "security",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "B-06",
+    "B-07"
+   ],
+   "folder": "skills/security/secure-storage-bridge",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/security/test_secure_storage_bridge.py"
+  },
+  {
+   "id": "E-07",
+   "name": "dependency-license-clearance",
+   "category": "security",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "C-05"
+   ],
+   "folder": "skills/security/dependency-license-clearance",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/security/test_dependency_license_clearance.py"
+  },
+  {
+   "id": "F-01",
+   "name": "store-release-lanes",
+   "category": "deployment",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "C-04",
+    "E-03",
+    "F-02"
+   ],
+   "folder": "skills/deployment/store-release-lanes",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/deployment/test_store_release_lanes.py"
+  },
+  {
+   "id": "F-02",
+   "name": "signing-key-manager",
+   "category": "deployment",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "C-04",
+    "E-02",
+    "F-01"
+   ],
+   "folder": "skills/deployment/signing-key-manager",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/deployment/test_signing_key_manager.py"
+  },
+  {
+   "id": "F-03",
+   "name": "ci-pipeline-builder",
+   "category": "deployment",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "C-01",
+    "C-02",
+    "D-01",
+    "D-02",
+    "D-06",
+    "D-08",
+    "F-01"
+   ],
+   "folder": "skills/deployment/ci-pipeline-builder",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/deployment/test_ci_pipeline_builder.py"
+  },
+  {
+   "id": "F-04",
+   "name": "backend-deploy-promoter",
+   "category": "deployment",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "F-03"
+   ],
+   "folder": "skills/deployment/backend-deploy-promoter",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/deployment/test_backend_deploy_promoter.py"
+  },
+  {
+   "id": "F-05",
+   "name": "release-notes-changelog",
+   "category": "deployment",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "A-03",
+    "F-01"
+   ],
+   "folder": "skills/deployment/release-notes-changelog",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/deployment/test_release_notes_changelog.py"
+  },
+  {
+   "id": "F-06",
+   "name": "rollout-experiment-manager",
+   "category": "deployment",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "F-01",
+    "G-01",
+    "G-02",
+    "G-04"
+   ],
+   "folder": "skills/deployment/rollout-experiment-manager",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/deployment/test_rollout_experiment_manager.py"
+  },
+  {
+   "id": "G-01",
+   "name": "crash-analytics-instrumentation",
+   "category": "monitoring",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "A-05",
+    "E-03",
+    "G-04"
+   ],
+   "folder": "skills/monitoring/crash-analytics-instrumentation",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/monitoring/test_crash_analytics_instrumentation.py"
+  },
+  {
+   "id": "G-02",
+   "name": "feature-flag-client",
+   "category": "monitoring",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "F-06",
+    "G-04"
+   ],
+   "folder": "skills/monitoring/feature-flag-client",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/monitoring/test_feature_flag_client.py"
+  },
+  {
+   "id": "G-03",
+   "name": "push-notification-coordinator",
+   "category": "monitoring",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "B-01",
+    "G-01",
+    "H-02"
+   ],
+   "folder": "skills/monitoring/push-notification-coordinator",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/monitoring/test_push_notification_coordinator.py"
+  },
+  {
+   "id": "G-04",
+   "name": "observability-slo-alerts",
+   "category": "monitoring",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "F-06",
+    "G-01",
+    "G-02"
+   ],
+   "folder": "skills/monitoring/observability-slo-alerts",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/monitoring/test_observability_slo_alerts.py"
+  },
+  {
+   "id": "G-05",
+   "name": "ab-test-experimentation",
+   "category": "monitoring",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "A-01",
+    "G-01",
+    "G-02"
+   ],
+   "folder": "skills/monitoring/ab-test-experimentation",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/monitoring/test_ab_test_experimentation.py"
+  },
+  {
+   "id": "H-01",
+   "name": "platform-parity-checker",
+   "category": "cross-platform",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "B-02",
+    "B-03",
+    "B-04",
+    "D-04"
+   ],
+   "folder": "skills/cross-platform/platform-parity-checker",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/cross-platform/test_platform_parity_checker.py"
+  },
+  {
+   "id": "H-02",
+   "name": "deep-link-universal-link",
+   "category": "cross-platform",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "E-01",
+    "G-03"
+   ],
+   "folder": "skills/cross-platform/deep-link-universal-link",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/cross-platform/test_deep_link_universal_link.py"
+  },
+  {
+   "id": "H-03",
+   "name": "hybrid-web-shell-coordinator",
+   "category": "cross-platform",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "B-01",
+    "B-03",
+    "B-04",
+    "B-07",
+    "H-01"
+   ],
+   "folder": "skills/cross-platform/hybrid-web-shell-coordinator",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/cross-platform/test_hybrid_web_shell_coordinator.py"
+  },
+  {
+   "id": "H-04",
+   "name": "offline-sync-conflict-coordinator",
+   "category": "cross-platform",
+   "target_stacks": [],
+   "version": "0.23.0",
+   "status": "verified",
+   "dependencies": [
+    "B-06"
+   ],
+   "folder": "skills/cross-platform/offline-sync-conflict-coordinator",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/cross-platform/test_offline_sync_conflict_coordinator.py"
+  },
+  {
+   "id": "P-24-01",
+   "name": "flutter-project-scaffolder",
+   "category": "architecture",
+   "target_stacks": [],
+   "version": "0.25.0",
+   "status": "verified",
+   "dependencies": [
+    "A-02"
+   ],
+   "folder": "skills/architecture/flutter-project-scaffolder",
+   "created_cycle": 1,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/architecture/test_flutter_project_scaffolder.py"
+  },
+  {
+   "id": "P-24-02",
+   "name": "rn-project-scaffolder",
+   "category": "architecture",
+   "target_stacks": [],
+   "version": "0.25.0",
+   "status": "verified",
+   "dependencies": [
+    "A-02"
+   ],
+   "folder": "skills/architecture/rn-project-scaffolder",
+   "created_cycle": 1,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/architecture/test_rn_project_scaffolder.py"
+  },
+  {
+   "id": "P-24-03",
+   "name": "framework-picker-wizard",
+   "category": "planning",
+   "target_stacks": [],
+   "version": "0.25.0",
+   "status": "verified",
+   "dependencies": [
+    "A-02"
+   ],
+   "folder": "skills/planning/framework-picker-wizard",
+   "created_cycle": 1,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/planning/test_framework_picker_wizard.py"
+  },
+  {
+   "id": "P-24-04",
+   "name": "migration-path-planner",
+   "category": "planning",
+   "target_stacks": [],
+   "version": "0.25.0",
+   "status": "verified",
+   "dependencies": [
+    "C-06"
+   ],
+   "folder": "skills/planning/migration-path-planner",
+   "created_cycle": 1,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/planning/test_migration_path_planner.py"
+  },
+  {
+   "id": "P-24-05",
+   "name": "store-compliance-checker",
+   "category": "deployment",
+   "target_stacks": [],
+   "version": "0.25.0",
+   "status": "verified",
+   "dependencies": [
+    "E-03",
+    "F-01"
+   ],
+   "folder": "skills/deployment/store-compliance-checker",
+   "created_cycle": 1,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/deployment/test_store_compliance_checker.py"
+  },
+  {
+   "id": "P-24-06",
+   "name": "platform-channel-designer",
+   "category": "cross-platform",
+   "target_stacks": [],
+   "version": "0.25.0",
+   "status": "verified",
+   "dependencies": [
+    "P-24-01",
+    "P-24-02"
+   ],
+   "folder": "skills/cross-platform/platform-channel-designer",
+   "created_cycle": 1,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/cross-platform/test_platform_channel_designer.py"
+  },
+  {
+   "id": "P-24-07",
+   "name": "kmp-export-surface-freezer",
+   "category": "cross-platform",
+   "target_stacks": [],
+   "version": "0.25.0",
+   "status": "verified",
+   "dependencies": [
+    "B-02"
+   ],
+   "folder": "skills/cross-platform/kmp-export-surface-freezer",
+   "created_cycle": 1,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/cross-platform/test_kmp_export_surface_freezer.py"
+  },
+  {
+   "id": "P-24-08",
+   "name": "design-token-pipeline",
+   "category": "cross-platform",
+   "target_stacks": [],
+   "version": "0.25.0",
+   "status": "verified",
+   "dependencies": [
+    "D-05"
+   ],
+   "folder": "skills/cross-platform/design-token-pipeline",
+   "created_cycle": 1,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/cross-platform/test_design_token_pipeline.py"
+  },
+  {
+   "id": "P-24-09",
+   "name": "localization-pipeline",
+   "category": "cross-platform",
+   "target_stacks": [],
+   "version": "0.25.0",
+   "status": "verified",
+   "dependencies": [],
+   "folder": "skills/cross-platform/localization-pipeline",
+   "created_cycle": 1,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/cross-platform/test_localization_pipeline.py"
+  },
+  {
+   "id": "P-24-10",
+   "name": "swift-kotlin-bridge-auditor",
+   "category": "cross-platform",
+   "target_stacks": [],
+   "version": "0.25.0",
+   "status": "verified",
+   "dependencies": [
+    "P-24-06",
+    "P-24-07",
+    "E-01"
+   ],
+   "folder": "skills/cross-platform/swift-kotlin-bridge-auditor",
+   "created_cycle": 1,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/cross-platform/test_swift_kotlin_bridge_auditor.py"
+  },
+  {
+   "id": "P-24-11",
+   "name": "backend-for-frontend-composer",
+   "category": "architecture",
+   "target_stacks": [],
+   "version": "0.25.0",
+   "status": "verified",
+   "dependencies": [
+    "B-01"
+   ],
+   "folder": "skills/architecture/backend-for-frontend-composer",
+   "created_cycle": 1,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/architecture/test_backend_for_frontend_composer.py"
+  },
+  {
+   "id": "P-24-12",
+   "name": "flutter-build-runner",
+   "category": "build",
+   "target_stacks": [],
+   "version": "0.25.0",
+   "status": "verified",
+   "dependencies": [
+    "P-24-01"
+   ],
+   "folder": "skills/build/flutter-build-runner",
+   "created_cycle": 1,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/build/test_flutter_build_runner.py"
+  },
+  {
+   "id": "P-24-13",
+   "name": "rn-build-runner",
+   "category": "build",
+   "target_stacks": [],
+   "version": "0.25.0",
+   "status": "verified",
+   "dependencies": [
+    "P-24-02"
+   ],
+   "folder": "skills/build/rn-build-runner",
+   "created_cycle": 1,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/build/test_rn_build_runner.py"
+  },
+  {
+   "id": "P-24-14",
+   "name": "mono-repo-orchestrator",
+   "category": "build",
+   "target_stacks": [],
+   "version": "0.25.0",
+   "status": "verified",
+   "dependencies": [
+    "B-05",
+    "F-03"
+   ],
+   "folder": "skills/build/mono-repo-orchestrator",
+   "created_cycle": 1,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/build/test_mono_repo_orchestrator.py"
+  },
+  {
+   "id": "P-24-15",
+   "name": "swift-format-lint-live",
+   "category": "testing",
+   "target_stacks": [],
+   "version": "0.25.0",
+   "status": "verified",
+   "dependencies": [
+    "D-06"
+   ],
+   "folder": "skills/testing/swift-format-lint-live",
+   "created_cycle": 1,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills/testing/test_swift_format_lint_live.py"
+  },
+  {
+   "id": "fw-ios-swift-swiftui",
+   "name": "ios-swift-swiftui",
+   "category": "framework",
+   "target_stacks": [
+    "ios-swift-swiftui"
+   ],
+   "version": "0.24.0",
+   "status": "verified",
+   "dependencies": [],
+   "folder": "references/frameworks/ios-swift-swiftui.md",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills024/test_024_pack.py"
+  },
+  {
+   "id": "fw-ios-uikit-objc",
+   "name": "ios-uikit-objc",
+   "category": "framework",
+   "target_stacks": [
+    "ios-uikit-objc"
+   ],
+   "version": "0.24.0",
+   "status": "verified",
+   "dependencies": [],
+   "folder": "references/frameworks/ios-uikit-objc.md",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills024/test_024_pack.py"
+  },
+  {
+   "id": "fw-android-kotlin-compose",
+   "name": "android-kotlin-compose",
+   "category": "framework",
+   "target_stacks": [
+    "android-kotlin-compose"
+   ],
+   "version": "0.24.0",
+   "status": "verified",
+   "dependencies": [],
+   "folder": "references/frameworks/android-kotlin-compose.md",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills024/test_024_pack.py"
+  },
+  {
+   "id": "fw-android-views-legacy",
+   "name": "android-views-legacy",
+   "category": "framework",
+   "target_stacks": [
+    "android-views-legacy"
+   ],
+   "version": "0.24.0",
+   "status": "verified",
+   "dependencies": [],
+   "folder": "references/frameworks/android-views-legacy.md",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills024/test_024_pack.py"
+  },
+  {
+   "id": "fw-kmp-compose-multiplatform",
+   "name": "kmp-compose-multiplatform",
+   "category": "framework",
+   "target_stacks": [
+    "kmp-compose-multiplatform"
+   ],
+   "version": "0.24.0",
+   "status": "verified",
+   "dependencies": [],
+   "folder": "references/frameworks/kmp-compose-multiplatform.md",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills024/test_024_pack.py"
+  },
+  {
+   "id": "fw-flutter-dart",
+   "name": "flutter-dart",
+   "category": "framework",
+   "target_stacks": [
+    "flutter-dart"
+   ],
+   "version": "0.24.0",
+   "status": "verified",
+   "dependencies": [],
+   "folder": "references/frameworks/flutter-dart.md",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills024/test_024_pack.py"
+  },
+  {
+   "id": "fw-react-native-typescript",
+   "name": "react-native-typescript",
+   "category": "framework",
+   "target_stacks": [
+    "react-native-typescript"
+   ],
+   "version": "0.24.0",
+   "status": "verified",
+   "dependencies": [],
+   "folder": "references/frameworks/react-native-typescript.md",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills024/test_024_pack.py"
+  },
+  {
+   "id": "fw-dotnet-maui",
+   "name": "dotnet-maui",
+   "category": "framework",
+   "target_stacks": [
+    "dotnet-maui"
+   ],
+   "version": "0.24.0",
+   "status": "verified",
+   "dependencies": [],
+   "folder": "references/frameworks/dotnet-maui.md",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills024/test_024_pack.py"
+  },
+  {
+   "id": "fw-ionic-capacitor",
+   "name": "ionic-capacitor",
+   "category": "framework",
+   "target_stacks": [
+    "ionic-capacitor"
+   ],
+   "version": "0.24.0",
+   "status": "verified",
+   "dependencies": [],
+   "folder": "references/frameworks/ionic-capacitor.md",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills024/test_024_pack.py"
+  },
+  {
+   "id": "lang-swift",
+   "name": "swift",
+   "category": "language",
+   "target_stacks": [
+    "swift"
+   ],
+   "version": "0.24.0",
+   "status": "implemented",
+   "dependencies": [],
+   "folder": "languages/swift",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills024/test_024_pack.py"
+  },
+  {
+   "id": "lang-kotlin",
+   "name": "kotlin",
+   "category": "language",
+   "target_stacks": [
+    "kotlin"
+   ],
+   "version": "0.24.0",
+   "status": "implemented",
+   "dependencies": [],
+   "folder": "languages/kotlin",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills024/test_024_pack.py"
+  },
+  {
+   "id": "lang-dart",
+   "name": "dart",
+   "category": "language",
+   "target_stacks": [
+    "dart"
+   ],
+   "version": "0.24.0",
+   "status": "implemented",
+   "dependencies": [],
+   "folder": "languages/dart",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills024/test_024_pack.py"
+  },
+  {
+   "id": "lang-typescript",
+   "name": "typescript",
+   "category": "language",
+   "target_stacks": [
+    "typescript"
+   ],
+   "version": "0.24.0",
+   "status": "verified",
+   "dependencies": [],
+   "folder": "languages/typescript",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills024/test_024_pack.py"
+  },
+  {
+   "id": "lang-objective-c",
+   "name": "objective-c",
+   "category": "language",
+   "target_stacks": [
+    "objective-c"
+   ],
+   "version": "0.24.0",
+   "status": "implemented",
+   "dependencies": [],
+   "folder": "languages/objective-c",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills024/test_024_pack.py"
+  },
+  {
+   "id": "lang-csharp",
+   "name": "csharp",
+   "category": "language",
+   "target_stacks": [
+    "csharp"
+   ],
+   "version": "0.24.0",
+   "status": "implemented",
+   "dependencies": [],
+   "folder": "languages/csharp",
+   "created_cycle": 0,
+   "updated_cycle": 1,
+   "test_reference": "tests/skills024/test_024_pack.py"
+  },
+  {
+   "id": "P-24-16",
+   "name": "dart-analyze-gate",
+   "category": "testing",
+   "target_stacks": [],
+   "version": "0.26.0",
+   "status": "verified",
+   "dependencies": [
+    "D-06",
+    "D-08"
+   ],
+   "folder": "skills/testing/dart-analyze-gate",
+   "created_cycle": 2,
+   "updated_cycle": 2,
+   "test_reference": "tests/skills/testing/test_dart_analyze_gate.py"
+  },
+  {
+   "id": "P-24-17",
+   "name": "flutter-test-runner",
+   "category": "testing",
+   "target_stacks": [],
+   "version": "0.26.0",
+   "status": "verified",
+   "dependencies": [
+    "P-24-12",
+    "D-08"
+   ],
+   "folder": "skills/testing/flutter-test-runner",
+   "created_cycle": 2,
+   "updated_cycle": 2,
+   "test_reference": "tests/skills/testing/test_flutter_test_runner.py"
+  },
+  {
+   "id": "P-24-18",
+   "name": "rn-test-runner",
+   "category": "testing",
+   "target_stacks": [],
+   "version": "0.26.0",
+   "status": "verified",
+   "dependencies": [
+    "P-24-13",
+    "D-08"
+   ],
+   "folder": "skills/testing/rn-test-runner",
+   "created_cycle": 2,
+   "updated_cycle": 2,
+   "test_reference": "tests/skills/testing/test_rn_test_runner.py"
+  },
+  {
+   "id": "P-24-19",
+   "name": "golden-snapshot-multi",
+   "category": "testing",
+   "target_stacks": [],
+   "version": "0.26.0",
+   "status": "verified",
+   "dependencies": [
+    "D-05",
+    "P-24-08"
+   ],
+   "folder": "skills/testing/golden-snapshot-multi",
+   "created_cycle": 2,
+   "updated_cycle": 2,
+   "test_reference": "tests/skills/testing/test_golden_snapshot_multi.py"
+  },
+  {
+   "id": "P-24-20",
+   "name": "a11y-audit-multi",
+   "category": "testing",
+   "target_stacks": [],
+   "version": "0.26.0",
+   "status": "verified",
+   "dependencies": [
+    "D-05"
+   ],
+   "folder": "skills/testing/a11y-audit-multi",
+   "created_cycle": 2,
+   "updated_cycle": 2,
+   "test_reference": "tests/skills/testing/test_a11y_audit_multi.py"
+  },
+  {
+   "id": "P-24-21",
+   "name": "device-matrix-planner",
+   "category": "testing",
+   "target_stacks": [],
+   "version": "0.26.0",
+   "status": "verified",
+   "dependencies": [
+    "D-07"
+   ],
+   "folder": "skills/testing/device-matrix-planner",
+   "created_cycle": 2,
+   "updated_cycle": 2,
+   "test_reference": "tests/skills/testing/test_device_matrix_planner.py"
+  },
+  {
+   "id": "P-24-22",
+   "name": "pinning-multiplatform",
+   "category": "security",
+   "target_stacks": [],
+   "version": "0.26.0",
+   "status": "verified",
+   "dependencies": [
+    "E-01",
+    "F-02"
+   ],
+   "folder": "skills/security/pinning-multiplatform",
+   "created_cycle": 2,
+   "updated_cycle": 2,
+   "test_reference": "tests/skills/security/test_pinning_multiplatform.py"
+  },
+  {
+   "id": "P-24-23",
+   "name": "secure-storage-adapters",
+   "category": "security",
+   "target_stacks": [],
+   "version": "0.26.0",
+   "status": "verified",
+   "dependencies": [
+    "E-06",
+    "F-02"
+   ],
+   "folder": "skills/security/secure-storage-adapters",
+   "created_cycle": 2,
+   "updated_cycle": 2,
+   "test_reference": "tests/skills/security/test_secure_storage_adapters.py"
+  },
+  {
+   "id": "P-24-24",
+   "name": "webview-hardening-kit",
+   "category": "security",
+   "target_stacks": [],
+   "version": "0.26.0",
+   "status": "verified",
+   "dependencies": [
+    "E-01",
+    "H-03"
+   ],
+   "folder": "skills/security/webview-hardening-kit",
+   "created_cycle": 2,
+   "updated_cycle": 2,
+   "test_reference": "tests/skills/security/test_webview_hardening_kit.py"
+  },
+  {
+   "id": "P-24-25",
+   "name": "plugin-supply-chain-auditor",
+   "category": "security",
+   "target_stacks": [],
+   "version": "0.26.0",
+   "status": "verified",
+   "dependencies": [
+    "C-05",
+    "E-07"
+   ],
+   "folder": "skills/security/plugin-supply-chain-auditor",
+   "created_cycle": 2,
+   "updated_cycle": 2,
+   "test_reference": "tests/skills/security/test_plugin_supply_chain_auditor.py"
+  },
+  {
+   "id": "P-24-26",
+   "name": "entitlement-billing-verifier",
+   "category": "security",
+   "target_stacks": [],
+   "version": "0.26.0",
+   "status": "verified",
+   "dependencies": [
+    "B-01",
+    "F-06"
+   ],
+   "folder": "skills/security/entitlement-billing-verifier",
+   "created_cycle": 2,
+   "updated_cycle": 2,
+   "test_reference": "tests/skills/security/test_entitlement_billing_verifier.py"
+  },
+  {
+   "id": "P-24-27",
+   "name": "flutter-release-lanes",
+   "category": "deployment",
+   "target_stacks": [],
+   "version": "0.26.0",
+   "status": "verified",
+   "dependencies": [
+    "F-01",
+    "P-24-12",
+    "P-24-05"
+   ],
+   "folder": "skills/deployment/flutter-release-lanes",
+   "created_cycle": 2,
+   "updated_cycle": 2,
+   "test_reference": "tests/skills/deployment/test_flutter_release_lanes.py"
+  },
+  {
+   "id": "P-24-28",
+   "name": "eas-release-lanes",
+   "category": "deployment",
+   "target_stacks": [],
+   "version": "0.26.0",
+   "status": "verified",
+   "dependencies": [
+    "F-01",
+    "P-24-13",
+    "P-24-30"
+   ],
+   "folder": "skills/deployment/eas-release-lanes",
+   "created_cycle": 2,
+   "updated_cycle": 2,
+   "test_reference": "tests/skills/deployment/test_eas_release_lanes.py"
+  },
+  {
+   "id": "P-24-29",
+   "name": "mawi-capacitor-lanes",
+   "category": "deployment",
+   "target_stacks": [],
+   "version": "0.26.0",
+   "status": "verified",
+   "dependencies": [
+    "F-01"
+   ],
+   "folder": "skills/deployment/mawi-capacitor-lanes",
+   "created_cycle": 2,
+   "updated_cycle": 2,
+   "test_reference": "tests/skills/deployment/test_mawi_capacitor_lanes.py"
+  },
+  {
+   "id": "P-24-30",
+   "name": "ota-update-governance",
+   "category": "deployment",
+   "target_stacks": [],
+   "version": "0.26.0",
+   "status": "verified",
+   "dependencies": [
+    "P-24-28",
+    "G-02",
+    "F-06"
+   ],
+   "folder": "skills/deployment/ota-update-governance",
+   "created_cycle": 2,
+   "updated_cycle": 2,
+   "test_reference": "tests/skills/deployment/test_ota_update_governance.py"
+  },
+  {
+   "id": "X-01",
+   "name": "android-hilt-di-wiring",
+   "category": "architecture",
+   "target_stacks": [],
+   "version": "0.27.0",
+   "status": "verified",
+   "dependencies": [
+    "B-04",
+    "B-05"
+   ],
+   "folder": "skills/architecture/android-hilt-di-wiring",
+   "created_cycle": 3,
+   "updated_cycle": 3,
+   "test_reference": "tests/skills/architecture/test_android_hilt_di_wiring.py"
+  },
+  {
+   "id": "X-02",
+   "name": "android-data-layer-designer",
+   "category": "architecture",
+   "target_stacks": [],
+   "version": "0.27.0",
+   "status": "verified",
+   "dependencies": [
+    "B-06",
+    "H-04"
+   ],
+   "folder": "skills/architecture/android-data-layer-designer",
+   "created_cycle": 3,
+   "updated_cycle": 3,
+   "test_reference": "tests/skills/architecture/test_android_data_layer_designer.py"
+  },
+  {
+   "id": "X-03",
+   "name": "android-release-performance",
+   "category": "build",
+   "target_stacks": [],
+   "version": "0.27.0",
+   "status": "verified",
+   "dependencies": [
+    "C-01",
+    "C-04",
+    "D-07"
+   ],
+   "folder": "skills/build/android-release-performance",
+   "created_cycle": 3,
+   "updated_cycle": 3,
+   "test_reference": "tests/skills/build/test_android_release_performance.py"
+  },
+  {
+   "id": "X-04",
+   "name": "android-version-compat-matrix",
+   "category": "build",
+   "target_stacks": [],
+   "version": "0.27.0",
+   "status": "verified",
+   "dependencies": [
+    "C-06"
+   ],
+   "folder": "skills/build/android-version-compat-matrix",
+   "created_cycle": 3,
+   "updated_cycle": 3,
+   "test_reference": "tests/skills/build/test_android_version_compat_matrix.py"
+  },
+  {
+   "id": "X-05",
+   "name": "ios-swift-concurrency-auditor",
+   "category": "testing",
+   "target_stacks": [],
+   "version": "0.27.0",
+   "status": "verified",
+   "dependencies": [
+    "B-03",
+    "D-06"
+   ],
+   "folder": "skills/testing/ios-swift-concurrency-auditor",
+   "created_cycle": 3,
+   "updated_cycle": 3,
+   "test_reference": "tests/skills/testing/test_ios_swift_concurrency_auditor.py"
+  },
+  {
+   "id": "X-06",
+   "name": "ios-privacy-storage-release",
+   "category": "deployment",
+   "target_stacks": [],
+   "version": "0.27.0",
+   "status": "verified",
+   "dependencies": [
+    "P-24-05",
+    "P-24-23",
+    "F-01"
+   ],
+   "folder": "skills/deployment/ios-privacy-storage-release",
+   "created_cycle": 3,
+   "updated_cycle": 3,
+   "test_reference": "tests/skills/deployment/test_ios_privacy_storage_release.py"
+  },
+  {
+   "id": "X-07",
+   "name": "ios-storekit-entitlement-designer",
+   "category": "security",
+   "target_stacks": [],
+   "version": "0.27.0",
+   "status": "verified",
+   "dependencies": [
+    "P-24-26",
+    "B-07"
+   ],
+   "folder": "skills/security/ios-storekit-entitlement-designer",
+   "created_cycle": 3,
+   "updated_cycle": 3,
+   "test_reference": "tests/skills/security/test_ios_storekit_entitlement_designer.py"
+  },
+  {
+   "id": "X-08",
+   "name": "hybrid-framework-decision-recorder",
+   "category": "planning",
+   "target_stacks": [],
+   "version": "0.27.0",
+   "status": "verified",
+   "dependencies": [
+    "P-24-03",
+    "P-24-10"
+   ],
+   "folder": "skills/planning/hybrid-framework-decision-recorder",
+   "created_cycle": 3,
+   "updated_cycle": 3,
+   "test_reference": "tests/skills/planning/test_hybrid_framework_decision_recorder.py"
+  },
+  {
+   "id": "X-09",
+   "name": "kmp-shared-core-designer",
+   "category": "cross-platform",
+   "target_stacks": [],
+   "version": "0.27.0",
+   "status": "verified",
+   "dependencies": [
+    "B-02",
+    "P-24-07"
+   ],
+   "folder": "skills/cross-platform/kmp-shared-core-designer",
+   "created_cycle": 3,
+   "updated_cycle": 3,
+   "test_reference": "tests/skills/cross-platform/test_kmp_shared_core_designer.py"
+  },
+  {
+   "id": "X-10",
+   "name": "saas-multitenancy-rbac-designer",
+   "category": "architecture",
+   "target_stacks": [],
+   "version": "0.27.0",
+   "status": "verified",
+   "dependencies": [
+    "B-01",
+    "B-07"
+   ],
+   "folder": "skills/architecture/saas-multitenancy-rbac-designer",
+   "created_cycle": 3,
+   "updated_cycle": 3,
+   "test_reference": "tests/skills/architecture/test_saas_multitenancy_rbac_designer.py"
+  },
+  {
+   "id": "X-11",
+   "name": "saas-billing-stripe-designer",
+   "category": "architecture",
+   "target_stacks": [],
+   "version": "0.27.0",
+   "status": "verified",
+   "dependencies": [
+    "P-24-26",
+    "B-01"
+   ],
+   "folder": "skills/architecture/saas-billing-stripe-designer",
+   "created_cycle": 3,
+   "updated_cycle": 3,
+   "test_reference": "tests/skills/architecture/test_saas_billing_stripe_designer.py"
+  },
+  {
+   "id": "X-12",
+   "name": "saas-api-versioning-i18n",
+   "category": "architecture",
+   "target_stacks": [],
+   "version": "0.27.0",
+   "status": "verified",
+   "dependencies": [
+    "B-01",
+    "P-24-09"
+   ],
+   "folder": "skills/architecture/saas-api-versioning-i18n",
+   "created_cycle": 3,
+   "updated_cycle": 3,
+   "test_reference": "tests/skills/architecture/test_saas_api_versioning_i18n.py"
+  },
+  {
+   "id": "X-13",
+   "name": "saas-privacy-gdpr-180707",
+   "category": "security",
+   "target_stacks": [],
+   "version": "0.27.0",
+   "status": "verified",
+   "dependencies": [
+    "E-03",
+    "P-24-05"
+   ],
+   "folder": "skills/security/saas-privacy-gdpr-180707",
+   "created_cycle": 3,
+   "updated_cycle": 3,
+   "test_reference": "tests/skills/security/test_saas_privacy_gdpr_180707.py"
+  },
+  {
+   "id": "X-14",
+   "name": "saas-backup-observability",
+   "category": "deployment",
+   "target_stacks": [],
+   "version": "0.27.0",
+   "status": "verified",
+   "dependencies": [
+    "G-04",
+    "F-06"
+   ],
+   "folder": "skills/deployment/saas-backup-observability",
+   "created_cycle": 3,
+   "updated_cycle": 3,
+   "test_reference": "tests/skills/deployment/test_saas_backup_observability.py"
+  },
+  {
+   "id": "X-15",
+   "name": "shared-cicd-security-release",
+   "category": "deployment",
+   "target_stacks": [],
+   "version": "0.27.0",
+   "status": "verified",
+   "dependencies": [
+    "F-01",
+    "F-03",
+    "E-04"
+   ],
+   "folder": "skills/deployment/shared-cicd-security-release",
+   "created_cycle": 3,
+   "updated_cycle": 3,
+   "test_reference": "tests/skills/deployment/test_shared_cicd_security_release.py"
+  },
+  {
+   "id": "Y-01",
+   "name": "dotnet-maui-scaffolder",
+   "category": "build",
+   "target_stacks": [],
+   "version": "0.28.0",
+   "status": "verified",
+   "dependencies": [
+    "P-24-29"
+   ],
+   "folder": "skills/build/dotnet-maui-scaffolder",
+   "created_cycle": 4,
+   "updated_cycle": 4,
+   "test_reference": "tests/skills/build/test_dotnet_maui_scaffolder.py"
+  },
+  {
+   "id": "Y-02",
+   "name": "capacitor-scaffolder",
+   "category": "build",
+   "target_stacks": [],
+   "version": "0.28.0",
+   "status": "verified",
+   "dependencies": [
+    "P-24-29",
+    "H-03"
+   ],
+   "folder": "skills/build/capacitor-scaffolder",
+   "created_cycle": 4,
+   "updated_cycle": 4,
+   "test_reference": "tests/skills/build/test_capacitor_scaffolder.py"
+  }
+ ]
+}

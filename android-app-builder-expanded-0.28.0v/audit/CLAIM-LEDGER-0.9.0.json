@@ -1,0 +1,23 @@
+{
+  "schema_version": "android-app-builder-audit/2",
+  "audit_version": "0.9.0",
+  "audit_date": "2026-12-12",
+  "input_archive": "android-app-builder-expanded-0.8.0.skill",
+  "input_sha256": "ea0df3393e5ee2a318071d9079ac88e4c25ca15e03b911b19e7db33985147d64",
+  "method": {"retrieval":"selective", "embedded_archives":"opaque; not recursively ingested", "broad_sdk_install":false, "expensive_build":false, "markitdown_check":"blocked: missing magika dependency"},
+  "evidence_classes": ["implemented", "documented-only", "tested-offline", "runtime-verified", "unverified"],
+  "claims": [
+    {"id":"C-01","domain":"package-integrity","status":"tested-offline","evidence":"unzip -t of uploaded archive; audit/BASELINE-INVENTORY-0.9.0.json"},
+    {"id":"C-02","domain":"ui-ux-reference","status":"runtime-verified","evidence":"VALIDATION-REPORT.md:10-67; assets/ui-ux/reference-app/evidence/"},
+    {"id":"C-03","domain":"backend-reference","status":"runtime-verified","evidence":"VALIDATION-REPORT.md:133-170; references/backend/18-limitations.md:7-20"},
+    {"id":"C-04","domain":"agent-intelligence","status":"tested-offline","evidence":"EVOLUTION.md:20-32; evals/agent-intelligence/cases.json; tests/agent_intelligence/"},
+    {"id":"C-05","domain":"android-client-auth","status":"unverified","evidence":"audit/GAP-MATRIX-0.9.0.md:G-01; references/backend/18-limitations.md:28,72-73"},
+    {"id":"C-06","domain":"billing-entitlements","status":"unverified","evidence":"audit/GAP-MATRIX-0.9.0.md:G-02; references/backend/18-limitations.md:36"},
+    {"id":"C-07","domain":"privacy-deletion","status":"documented-only","evidence":"references/agent-intelligence/security.md:21-23; audit/ACCEPTANCE-RUBRIC-0.9.0.md:E"},
+    {"id":"C-08","domain":"release-compliance","status":"unverified","evidence":"assets/ui-ux/reference-app/app/build.gradle.kts:27-30; audit/GAP-MATRIX-0.9.0.md:G-04"},
+    {"id":"C-09","domain":"offline-sync","status":"documented-only","evidence":"audit/DEPENDENCY-DECISION-REGISTER-0.9.0.md:D-05; official offline-first source"},
+    {"id":"C-10","domain":"supply-chain","status":"documented-only","evidence":"audit/DEPENDENCY-DECISION-REGISTER-0.9.0.md:D-10; scoped Scorecard/OSV-Scanner/Syft/Trivy sources; no scans run"},
+    {"id":"C-11","domain":"continuity","status":"implemented","evidence":"manifest.json; EVOLUTION.md; HANDOFF.md; audit artifacts"}
+  ],
+  "score": {"status":"not-calculated", "reason":"P0 runtime evidence is absent and inherited narrow scores are not transferable"}
+}

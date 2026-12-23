@@ -1,0 +1,109 @@
+openapi: 3.1.0
+info:
+  title: Global AI SaaS API
+  version: 1.0.0
+  description: Provider-neutral, tenant-scoped representative contract.
+servers:
+  - url: https://api.example.invalid/v1
+security:
+  - bearerAuth: []
+paths:
+  /workspaces/{workspaceId}/sessions/{sessionId}/messages:
+    parameters:
+      - $ref: '#/components/parameters/WorkspaceId'
+      - $ref: '#/components/parameters/SessionId'
+    post:
+      operationId: appendMessage
+      summary: Append a user message and enqueue execution
+      parameters:
+        - $ref: '#/components/parameters/IdempotencyKey'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/AppendMessageRequest'
+      responses:
+        '202':
+          description: Accepted; execution is asynchronous
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/MessageAccepted'
+        '409':
+          description: Sequence or idempotency conflict
+        '429':
+          description: Rate or entitlement limit
+        '403':
+          description: Workspace policy denied
+        default:
+          $ref: '#/components/responses/Problem'
+  /workspaces/{workspaceId}/entitlements:
+    parameters:
+      - $ref: '#/components/parameters/WorkspaceId'
+    get:
+      operationId: getEntitlements
+      responses:
+        '200':
+          description: Effective, time-scoped entitlements
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [workspaceId, evaluatedAt, grants]
+                properties:
+                  workspaceId: {type: string, format: uuid}
+                  evaluatedAt: {type: string, format: date-time}
+                  grants:
+                    type: array
+                    items: {$ref: '#/components/schemas/Grant'}
+components:
+  securitySchemes:
+    bearerAuth: {type: http, scheme: bearer, bearerFormat: JWT}
+  parameters:
+    WorkspaceId: {name: workspaceId, in: path, required: true, schema: {type: string, format: uuid}}
+    SessionId: {name: sessionId, in: path, required: true, schema: {type: string, format: uuid}}
+    IdempotencyKey: {name: Idempotency-Key, in: header, required: true, schema: {type: string, minLength: 16, maxLength: 128}}
+  schemas:
+    AppendMessageRequest:
+      type: object
+      required: [clientMessageId, body, expectedSequence]
+      additionalProperties: false
+      properties:
+        clientMessageId: {type: string, format: uuid}
+        body: {type: string, minLength: 1, maxLength: 100000}
+        expectedSequence: {type: integer, minimum: 0}
+        attachmentIds: {type: array, maxItems: 20, items: {type: string, format: uuid}}
+    MessageAccepted:
+      type: object
+      required: [messageId, jobId, sequence, status]
+      properties:
+        messageId: {type: string, format: uuid}
+        jobId: {type: string, format: uuid}
+        sequence: {type: integer, minimum: 1}
+        status: {type: string, enum: [accepted, duplicate]}
+    Grant:
+      type: object
+      required: [feature, allowed, source, validUntil]
+      properties:
+        feature: {type: string}
+        allowed: {type: boolean}
+        source: {type: string}
+        limit: {type: [integer, 'null'], minimum: 0}
+        validUntil: {type: string, format: date-time}
+    Problem:
+      type: object
+      required: [type, title, status, requestId]
+      properties:
+        type: {type: string, format: uri-reference}
+        title: {type: string}
+        status: {type: integer, minimum: 400, maximum: 599}
+        detail: {type: string}
+        requestId: {type: string}
+        retryAfterSeconds: {type: [integer, 'null'], minimum: 0}
+  responses:
+    Problem:
+      description: Problem detail
+      content:
+        application/problem+json:
+          schema: {$ref: '#/components/schemas/Problem'}

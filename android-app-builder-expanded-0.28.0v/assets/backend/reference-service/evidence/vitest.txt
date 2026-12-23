@@ -1,0 +1,24 @@
+
+> saas-backend-reference@1.0.0 test
+> vitest run --run
+
+
+ RUN  v3.2.7 /home/ubuntu/work/nest-ref
+
+ ✓ test/idempotency.e2e.spec.ts (5 tests) 421ms
+ ✓ test/api-contract.e2e.spec.ts (7 tests) 478ms
+ ✓ test/tenancy.e2e.spec.ts (7 tests) 823ms
+ ✓ test/authz.e2e.spec.ts (9 tests) 836ms
+ ✓ test/policy-engine.spec.ts (9 tests) 9ms
+ ✓ test/token-bucket.spec.ts (5 tests) 7ms
+ ✓ test/rate-limit.e2e.spec.ts (4 tests) 1607ms
+   ✓ rate limiting (e2e) > allows a read burst of three and refuses the fourth with headers  375ms
+   ✓ rate limiting (e2e) > does not share a read budget across tenants  385ms
+   ✓ rate limiting (e2e) > applies a smaller write budget  612ms
+ ✓ test/jwt-verifier.spec.ts (9 tests) 162ms
+
+ Test Files  8 passed (8)
+      Tests  55 passed (55)
+   Start at  01:45:28
+   Duration  3.34s (transform 421ms, setup 0ms, collect 6.36s, tests 4.34s, environment 2ms, prepare 868ms)
+

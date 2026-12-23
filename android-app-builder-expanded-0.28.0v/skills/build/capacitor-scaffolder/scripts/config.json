@@ -1,0 +1,6 @@
+{
+ "id": "Y-02",
+ "name": "capacitor-scaffolder",
+ "arch": "generate",
+ "kind": "capscaffold"
+}

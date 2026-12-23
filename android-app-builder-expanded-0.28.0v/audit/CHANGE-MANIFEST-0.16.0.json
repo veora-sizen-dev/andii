@@ -1,0 +1,23 @@
+{
+  "version": "0.16.0",
+  "input_version": "0.15.0",
+  "mode": "additive",
+  "added": [
+    "scripts/workspace_audit/inventory_workspace.py",
+    "references/workspace-audit/README.md",
+    "references/workspace-audit/connector-availability.md",
+    "references/workspace-audit/component-register.json",
+    "references/workspace-audit/workspace-inventory.json",
+    "audit/workspace-inventory-0.16.0.json",
+    "audit/ACCEPTANCE-RUBRIC-0.16.0.md",
+    "audit/CLAIM-LEDGER-0.16.0.json",
+    "audit/CHANGE-MANIFEST-0.16.0.json"
+  ],
+  "modified_continuity": [
+    "SKILL.md",
+    "manifest.json",
+    "CHANGELOG.md",
+    "EVOLUTION.md",
+    "HANDOFF.md"
+  ]
+}

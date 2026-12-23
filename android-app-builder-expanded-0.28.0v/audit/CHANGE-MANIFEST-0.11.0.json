@@ -1,0 +1,28 @@
+{
+  "version": "0.11.0",
+  "mode": "additive",
+  "input": "android-app-builder-expanded-0.10.0v.skill",
+  "added": [
+    "references/android-saas/",
+    "references/android-saas/evidence/",
+    "references/android-saas/templates/"
+  ],
+  "modified": [
+    "SKILL.md",
+    "CHANGELOG.md",
+    "manifest.json"
+  ],
+  "preserved": [
+    "assets/ui-ux/reference-app/",
+    "assets/source-archives/",
+    "references/ui-ux/",
+    "references/backend/",
+    "references/architecture-playbook/"
+  ],
+  "verification": [
+    "source URLs fetched 2026-12-12",
+    "Threadline catalog inspected",
+    "Threadline contract/ViewModel/repository/adaptive/navigation files inspected",
+    "Android SDK build not run"
+  ]
+}

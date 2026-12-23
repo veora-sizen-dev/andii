@@ -1,0 +1,22 @@
+[
+  {
+    "claim": "Threadline is preserved and used as the local reference",
+    "evidence": "assets/ui-ux/reference-app and inspected source files",
+    "status": "verified"
+  },
+  {
+    "claim": "Official sources support UDF, repository boundaries, Hilt DI, adaptive Compose, and test doubles",
+    "evidence": "references/android-saas/evidence/reference-comparison-0.11.0.md",
+    "status": "verified by selective fetch"
+  },
+  {
+    "claim": "Recommended versions are reconciled with Threadline catalog",
+    "evidence": "references/android-saas/compatibility-matrix-0.11.0.json",
+    "status": "documented; build compatibility still requires host verification"
+  },
+  {
+    "claim": "Templates compile in the target project",
+    "evidence": "templates are small and type-oriented but Android SDK build not run",
+    "status": "not claimed"
+  }
+]

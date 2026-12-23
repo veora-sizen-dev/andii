@@ -1,0 +1,35 @@
+{
+  "version": "0.20.0",
+  "claims": [
+    {
+      "claim": "The release evidence schema separates shared, Android, and iOS evidence",
+      "status": "verified_offline",
+      "evidence": "references/hybrid-mobile/release-evidence-schema.json"
+    },
+    {
+      "claim": "The validator blocks malformed, failed, cross-platform, duplicate, or invalid-digest evidence",
+      "status": "verified_offline",
+      "evidence": "tests/hybrid_mobile/test_release_evidence_gate.py"
+    },
+    {
+      "claim": "A complete static evidence bundle can produce READY",
+      "status": "verified_offline",
+      "evidence": "templates/hybrid-mobile/release-evidence.example.json"
+    },
+    {
+      "claim": "Artifact provenance is represented without being treated as security or store approval",
+      "status": "verified_offline",
+      "evidence": "references/hybrid-mobile/release-evidence-gate.md"
+    },
+    {
+      "claim": "Android/iOS builds, signing, device tests, attestation verification, stores, and production readiness work",
+      "status": "unverified",
+      "limitation": "No Android SDK, macOS/Xcode, signing credentials, device, store, or authorized attestation verification was used"
+    },
+    {
+      "claim": "Prior 0.19 package members are byte-preserved except declared continuity files",
+      "status": "to_verify",
+      "evidence": "audit/PRESERVATION-REPORT-0.20.0.md"
+    }
+  ]
+}

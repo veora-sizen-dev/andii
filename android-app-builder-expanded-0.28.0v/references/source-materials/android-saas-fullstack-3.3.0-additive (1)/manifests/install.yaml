@@ -1,0 +1,42 @@
+version: 1
+policy: approval-required
+items:
+  - id: find-skills
+    kind: skill
+    source: https://github.com/vercel-labs/skills
+    selector: find-skills
+    install: npx skills add https://github.com/vercel-labs/skills --skill find-skills
+    scope: project or user-selected
+  - id: academic-deep-research
+    kind: skill
+    source: https://github.com/kesslerio/academic-deep-research-skill
+    selector: academic-deep-research
+    install: npx skills add https://github.com/kesslerio/academic-deep-research-skill --skill academic-deep-research
+    scope: project or user-selected
+  - id: mcp-server-placeholder
+    kind: mcp
+    source: user-selected
+    install: npx agent-install@latest mcp add <url-or-package> -a <agent>
+    scope: narrowest available; prefer read-only tokens
+  - id: optional-component-skills
+    kind: skill-pack
+    source: references/*.md
+    install: npx skills add <owner/repo> --list, then --skill <name>
+    scope: only after user approval and audit
+
+  - id: catalog-derived-specialized-skill
+    kind: quarantined-skill-bundle
+    source: vendor/bundles/<slug>.skill
+    install: use only after reading vendor/SPECIALIZED-AUDIT.md and obtaining explicit approval
+    scope: one selected bundle at a time; never bulk-install
+
+  - id: curated-design-and-saas-skill
+    kind: quarantined-skill-bundle
+    source: vendor/curated-bundles/<source>--<skill>.skill
+    install: use only after reading vendor/CURATED-ADDITIONAL-AUDIT.md and references/skill-ecosystem-governance.md
+    scope: one selected bundle at a time; no bulk enablement; preserve upstream license
+  - id: connector-or-marketplace-reference
+    kind: reference-only
+    source: references/skill-ecosystem-governance.md
+    install: none; resolve the upstream source and audit it before any installation
+    scope: documentation and discovery only

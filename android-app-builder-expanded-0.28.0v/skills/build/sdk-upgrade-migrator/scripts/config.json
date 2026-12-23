@@ -1,0 +1,6 @@
+{
+ "kind": "upgrade",
+ "id": "C-06",
+ "name": "sdk-upgrade-migrator",
+ "arch": "generate"
+}

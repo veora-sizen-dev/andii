@@ -1,0 +1,30 @@
+{
+ "version": "0.26.0",
+ "claims": [
+  {
+   "claim": "79 skills validate READY",
+   "evidence": "validate_skills_pack READY 79/79",
+   "status": "verified"
+  },
+  {
+   "claim": "219 tests pass",
+   "evidence": "pytest tests/skills tests/skills024 -> 219 passed",
+   "status": "verified"
+  },
+  {
+   "claim": "All 30 Phase-4 capabilities implemented",
+   "evidence": "P-24-01..30 folders+tests; registry 94 entries",
+   "status": "verified"
+  },
+  {
+   "claim": "0.25 members preserved (0 missing)",
+   "evidence": "hash comparison vs baseline-025",
+   "status": "verified"
+  },
+  {
+   "claim": "Live dart/flutter/iOS builds pass",
+   "evidence": "toolchains absent; dry-run verified only",
+   "status": "unverified-live"
+  }
+ ]
+}

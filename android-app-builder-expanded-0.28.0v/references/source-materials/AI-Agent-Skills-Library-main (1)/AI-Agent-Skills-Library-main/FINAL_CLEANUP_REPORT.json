@@ -1,0 +1,12 @@
+﻿{
+    "migrated_and_deleted":  124,
+    "needs_review":  0,
+    "model_sets":  [
+                       "claude",
+                       "gpt-5-5",
+                       "gpt-5-4-and-earlier",
+                       "glm",
+                       "deepseek"
+                   ],
+    "organized_root":  "organized-skills"
+}

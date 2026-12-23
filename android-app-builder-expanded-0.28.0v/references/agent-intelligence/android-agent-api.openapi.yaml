@@ -1,0 +1,194 @@
+openapi: 3.1.0
+info:
+  title: Android SaaS Agent Jobs API
+  version: 1.0.0
+  description: >-
+    Product API contract for asynchronous agent runs. Requires the application's existing
+    authentication and server-side tenant authorization. This is not a model-provider API.
+servers:
+  - url: https://api.example.invalid
+security:
+  - bearerAuth: []
+paths:
+  /v1/agent-runs:
+    post:
+      operationId: createAgentRun
+      summary: Start an authorized, bounded workflow
+      parameters:
+        - $ref: '#/components/parameters/IdempotencyKey'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required: [workflow, input]
+              properties:
+                workflow: {type: string, enum: [document_answer]}
+                input:
+                  type: object
+                  additionalProperties: false
+                  required: [question, document_ids]
+                  properties:
+                    question: {type: string, minLength: 1, maxLength: 8000}
+                    document_ids:
+                      type: array
+                      maxItems: 20
+                      items: {type: string, format: uuid}
+      responses:
+        '202':
+          description: Accepted; tenant is resolved server-side, not from request fields.
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/RunReceipt'}
+        '401': {$ref: '#/components/responses/Problem'}
+        '403': {$ref: '#/components/responses/Problem'}
+        '409': {$ref: '#/components/responses/Problem'}
+        '429': {$ref: '#/components/responses/Problem'}
+        '422': {$ref: '#/components/responses/Problem'}
+  /v1/agent-runs/{runId}:
+    get:
+      operationId: getAgentRun
+      parameters:
+        - {name: runId, in: path, required: true, schema: {type: string, format: uuid}}
+      responses:
+        '200':
+          description: Tenant-authorized status snapshot. Result is omitted until safe to expose.
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/RunStatus'}
+        '404': {$ref: '#/components/responses/Problem'}
+        '401': {$ref: '#/components/responses/Problem'}
+        '403': {$ref: '#/components/responses/Problem'}
+    delete:
+      operationId: cancelAgentRun
+      parameters:
+        - {name: runId, in: path, required: true, schema: {type: string, format: uuid}}
+      responses:
+        '202': {description: Cancellation accepted idempotently; final state is polled.}
+        '404': {$ref: '#/components/responses/Problem'}
+        '409': {$ref: '#/components/responses/Problem'}
+  /v1/agent-runs/{runId}/approvals:
+    post:
+      operationId: submitRunApproval
+      summary: Submit authenticated human decision bound to a server-created exact action
+      parameters:
+        - {name: runId, in: path, required: true, schema: {type: string, format: uuid}}
+        - $ref: '#/components/parameters/IdempotencyKey'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required: [approval_id, decision]
+              properties:
+                approval_id: {type: string, format: uuid}
+                decision: {type: string, enum: [approve, reject]}
+      responses:
+        '202': {description: Accepted for server-side reauthorization and one-time execution.}
+        '403': {$ref: '#/components/responses/Problem'}
+        '404': {$ref: '#/components/responses/Problem'}
+        '409': {$ref: '#/components/responses/Problem'}
+        '410': {$ref: '#/components/responses/Problem'}
+  /v1/agent-documents/{documentId}:
+    delete:
+      operationId: requestDocumentDeletion
+      summary: Revoke access immediately and start idempotent purge of derived data
+      parameters:
+        - {name: documentId, in: path, required: true, schema: {type: string, format: uuid}}
+      responses:
+        '202':
+          description: Purge accepted. Completion and backup expiry follow documented retention policy.
+        '404': {$ref: '#/components/responses/Problem'}
+        '403': {$ref: '#/components/responses/Problem'}
+components:
+  securitySchemes:
+    bearerAuth: {type: http, scheme: bearer}
+  parameters:
+    IdempotencyKey:
+      name: Idempotency-Key
+      in: header
+      required: true
+      schema: {type: string, minLength: 16, maxLength: 128}
+  schemas:
+    RunReceipt:
+      type: object
+      additionalProperties: false
+      required: [run_id, status, poll_after_ms]
+      properties:
+        run_id: {type: string, format: uuid}
+        status: {type: string, const: queued}
+        poll_after_ms: {type: integer, minimum: 250, maximum: 30000}
+    RunStatus:
+      type: object
+      additionalProperties: false
+      required: [run_id, status, updated_at]
+      properties:
+        run_id: {type: string, format: uuid}
+        status:
+          type: string
+          enum: [queued, running, awaiting_approval, succeeded, failed, cancelled, expired]
+        updated_at: {type: string, format: date-time}
+        retryable: {type: boolean}
+        error: {$ref: '#/components/schemas/SafeError'}
+        approval:
+          type: object
+          additionalProperties: false
+          required: [approval_id, action_summary, expires_at]
+          properties:
+            approval_id: {type: string, format: uuid}
+            action_summary: {type: string, maxLength: 500}
+            expires_at: {type: string, format: date-time}
+        result:
+          type: object
+          additionalProperties: false
+          required: [answer, citations]
+          properties:
+            answer: {type: string, maxLength: 12000}
+            citations:
+              type: array
+              maxItems: 20
+              items: {$ref: '#/components/schemas/Citation'}
+    Citation:
+      type: object
+      additionalProperties: false
+      required: [citation_id, document_id, revision_id, title, locator, digest]
+      properties:
+        citation_id: {type: string, format: uuid}
+        document_id: {type: string, format: uuid}
+        revision_id: {type: string, format: uuid}
+        title: {type: string, maxLength: 300}
+        locator: {type: string, maxLength: 300}
+        digest: {type: string, pattern: '^[a-f0-9]{64}$'}
+    SafeError:
+      type: object
+      additionalProperties: false
+      required: [code, message, request_id]
+      properties:
+        code: {type: string, maxLength: 80}
+        message: {type: string, maxLength: 300}
+        request_id: {type: string, maxLength: 128}
+    Problem:
+      type: object
+      properties:
+        type: {type: string}
+        title: {type: string}
+        status: {type: integer}
+        detail: {type: string}
+        request_id: {type: string}
+      required: [title, status]
+  responses:
+    Problem:
+      description: Sanitized RFC 9457-style error; never echoes secrets or raw documents.
+      content:
+        application/problem+json:
+          schema: {$ref: '#/components/schemas/Problem'}
+# Status transition contract:
+# queued -> running | cancelled | expired
+# running -> awaiting_approval | succeeded | failed | cancelled | expired
+# awaiting_approval -> running (approved exact action) | failed (rejected) | expired
+# Terminal states: succeeded, failed, cancelled, expired. Resume/approval is server-authorized,
+# bounded, idempotent, tenant-bound, and never triggered by model-generated text alone.

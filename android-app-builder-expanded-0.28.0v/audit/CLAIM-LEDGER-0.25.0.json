@@ -1,0 +1,25 @@
+{
+ "version": "0.25.0",
+ "claims": [
+  {
+   "claim": "64 skills validate READY",
+   "evidence": "validate_skills_pack READY 64/64",
+   "status": "verified"
+  },
+  {
+   "claim": "174 tests pass",
+   "evidence": "pytest tests/skills tests/skills024 -> 174 passed",
+   "status": "verified"
+  },
+  {
+   "claim": "0.24 members preserved (0 missing)",
+   "evidence": "hash comparison vs baseline-024",
+   "status": "verified"
+  },
+  {
+   "claim": "Flutter/Swift live builds pass",
+   "evidence": "binaries absent; dry-run verified only",
+   "status": "unverified-live"
+  }
+ ]
+}

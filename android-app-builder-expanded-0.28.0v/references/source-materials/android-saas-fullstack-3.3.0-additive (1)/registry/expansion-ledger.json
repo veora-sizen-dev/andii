@@ -1,0 +1,46 @@
+{
+  "format": "gfcedip-expansion-ledger-v1",
+  "skill_identity": {
+    "name": "android-saas-fullstack",
+    "source_archive_sha256": "62eb85fed03449c69bdd0f20354204628f4427d76cb13868f18a00fa1d841db9"
+  },
+  "cycles": [
+    {
+      "cycle_id": "GFCEDIP-2026-12-11-001",
+      "status": "released",
+      "input_sha256": "62eb85fed03449c69bdd0f20354204628f4427d76cb13868f18a00fa1d841db9",
+      "approved_components": [
+        "ledger.schema-and-append-log",
+        "capability-evidence-registry",
+        "android-toolchain-probe",
+        "host-orchestration-adapter"
+      ],
+      "rejected_components": [
+        "external-skill-pack-or-plugin"
+      ],
+      "verified": [
+        "package baseline validation",
+        "7 packaged evaluations",
+        "7 unit/contract tests",
+        "read-only live MCP discovery",
+        "approved additive files authored",
+        "full post-authoring regression",
+        "independent audit",
+        "archive integrity"
+      ],
+      "unverified": [
+        "package-native orchestration coordinator execution",
+        "live Android SDK/Gradle build",
+        "live connector authentication and scopes"
+      ],
+      "deferred": [
+        "installations",
+        "credentials",
+        "permission expansions",
+        "external connectors",
+        "managed mobile project",
+        "publication/deployment"
+      ]
+    }
+  ]
+}

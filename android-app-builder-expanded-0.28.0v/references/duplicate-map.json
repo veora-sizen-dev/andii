@@ -1,0 +1,54 @@
+{
+  "duplicate_file_count": 12,
+  "groups": [
+    {
+      "paths": [
+        "assets/source-archives/skills-main (11).zip",
+        "assets/source-archives/skills-main (13).zip"
+      ],
+      "sha256": "0d948754d073e55cfcde4ab636fc68675dadc5bcd8ae024ce760ec3abc93d9de",
+      "size_bytes": 1715985
+    },
+    {
+      "paths": [
+        "assets/backend/evidence/rls-tests.txt",
+        "assets/backend/reference-sql/evidence/rls-tests.txt"
+      ],
+      "sha256": "362b455bdbf5322f24b0ba084c55e1f3dafbb7a9e5da162674d96b6eaee818ef",
+      "size_bytes": 729
+    },
+    {
+      "paths": [
+        "assets/backend/evidence/keycloak-runtime-evidence.json",
+        "assets/backend/keycloak/runtime-evidence.json"
+      ],
+      "sha256": "460e49538d89310f0a91d0f3ed935f0fe1181158d388a08fea89321efb5acddf",
+      "size_bytes": 4009
+    },
+    {
+      "paths": [
+        "assets/backend/evidence/nest-vitest.txt",
+        "assets/backend/reference-service/evidence/vitest.txt"
+      ],
+      "sha256": "b55cefa97734fe89d0a695767aa9db5ac1165aab12e467f623494da5958b4d02",
+      "size_bytes": 912
+    },
+    {
+      "paths": [
+        "assets/ui-ux/reference-app/app/src/test/resources/robolectric.properties",
+        "assets/ui-ux/reference-app/feature/inbox/src/test/resources/robolectric.properties"
+      ],
+      "sha256": "ec188c0a56a3eac75dd4907b103a2f4393f30e7e45060c14be0f67ea46ddbe2b",
+      "size_bytes": 7
+    },
+    {
+      "paths": [
+        "assets/backend/evidence/npm-audit.json",
+        "assets/backend/reference-service/evidence/npm-audit.json"
+      ],
+      "sha256": "f4aee60efed39bf3d7be7d17b49f2d7b6b18f4777f57357384e1376a360c0bdc",
+      "size_bytes": 365
+    }
+  ],
+  "schema_version": "1.0"
+}

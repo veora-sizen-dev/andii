@@ -1,0 +1,25 @@
+{
+  "version": "0.17.0",
+  "claims": [
+    {
+      "claim": "Global Elite Tool inventories every ordinary workspace file and readable archive member",
+      "status": "to_verify",
+      "evidence": "scripts/global_elite/global_elite_tool.py and generated graph"
+    },
+    {
+      "claim": "At least five deterministic synergy recipes are available",
+      "status": "verified",
+      "evidence": "references/global-elite/ARCHITECTURE.md and evals/global-elite/cases-0.17.0.json"
+    },
+    {
+      "claim": "All 0.16.0 members remain byte-identical except declared continuity files",
+      "status": "to_verify",
+      "evidence": "audit/PRESERVATION-REPORT-0.17.0.md"
+    },
+    {
+      "claim": "Tool is safe to run on untrusted workspace content",
+      "status": "to_verify",
+      "limitation": "static inspection and tests do not replace hostile-environment review"
+    }
+  ]
+}

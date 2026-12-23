@@ -1,0 +1,994 @@
+﻿[
+    {
+        "old_skill_path":  ".system/imagegen",
+        "new_skill_path":  "organized-skills/brand-content-creation/.system/imagegen",
+        "old_skill_name":  "imagegen",
+        "new_skill_category":  "brand-content-creation",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  ".system/openai-docs",
+        "new_skill_path":  "organized-skills/product-planning-issues/.system/openai-docs",
+        "old_skill_name":  "openai-docs",
+        "new_skill_category":  "product-planning-issues",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  ".system/plugin-creator",
+        "new_skill_path":  "organized-skills/automation-integrations-tools/.system/plugin-creator",
+        "old_skill_name":  "plugin-creator",
+        "new_skill_category":  "automation-integrations-tools",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  ".system/skill-creator",
+        "new_skill_path":  "organized-skills/knowledge-learning-writing/.system/skill-creator",
+        "old_skill_name":  "skill-creator",
+        "new_skill_category":  "knowledge-learning-writing",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  ".system/skill-installer",
+        "new_skill_path":  "organized-skills/automation-integrations-tools/.system/skill-installer",
+        "old_skill_name":  "skill-installer",
+        "new_skill_category":  "automation-integrations-tools",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "01-frontend-design",
+        "new_skill_path":  "organized-skills/frontend-ui-design/01-frontend-design",
+        "old_skill_name":  "frontend-design",
+        "new_skill_category":  "frontend-ui-design",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "02-responsive-design",
+        "new_skill_path":  "organized-skills/responsive-mobile-navigation/02-responsive-design",
+        "old_skill_name":  "responsive-design",
+        "new_skill_category":  "responsive-mobile-navigation",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "03-web-design-guidelines",
+        "new_skill_path":  "organized-skills/frontend-ui-design/03-web-design-guidelines",
+        "old_skill_name":  "web-design-guidelines",
+        "new_skill_category":  "frontend-ui-design",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "04-theme-factory",
+        "new_skill_path":  "organized-skills/frontend-ui-design/04-theme-factory",
+        "old_skill_name":  "theme-factory",
+        "new_skill_category":  "frontend-ui-design",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "05-website-rebuild",
+        "new_skill_path":  "organized-skills/website-business-builds/05-website-rebuild",
+        "old_skill_name":  "website-rebuild",
+        "new_skill_category":  "website-business-builds",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "06-local-business-rebuild",
+        "new_skill_path":  "organized-skills/website-business-builds/06-local-business-rebuild",
+        "old_skill_name":  "local-business-rebuild",
+        "new_skill_category":  "website-business-builds",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "07-azerbaijan-website-build",
+        "new_skill_path":  "organized-skills/website-business-builds/07-azerbaijan-website-build",
+        "old_skill_name":  "azerbaijan-website-build",
+        "new_skill_category":  "website-business-builds",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "08-design-system-generator",
+        "new_skill_path":  "organized-skills/frontend-ui-design/08-design-system-generator",
+        "old_skill_name":  "design-system-generator",
+        "new_skill_category":  "frontend-ui-design",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "ask-matt",
+        "new_skill_path":  "organized-skills/skill-authoring-meta/ask-matt",
+        "old_skill_name":  "ask-matt",
+        "new_skill_category":  "skill-authoring-meta",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "banner-design",
+        "new_skill_path":  "organized-skills/brand-content-creation/banner-design",
+        "old_skill_name":  "banner-design",
+        "new_skill_category":  "brand-content-creation",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "brand",
+        "new_skill_path":  "organized-skills/brand-content-creation/brand",
+        "old_skill_name":  "brand",
+        "new_skill_category":  "brand-content-creation",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "claude-design-auditor-skill",
+        "new_skill_path":  "organized-skills/frontend-ui-design/claude-design-auditor-skill",
+        "old_skill_name":  "design-auditor",
+        "new_skill_category":  "frontend-ui-design",
+        "status":  "migrated",
+        "verification":  "migrated after verifying all non-.git skill files; embedded .git metadata intentionally excluded"
+    },
+    {
+        "old_skill_path":  "codebase-design",
+        "new_skill_path":  "organized-skills/engineering-workflows/codebase-design",
+        "old_skill_name":  "codebase-design",
+        "new_skill_category":  "engineering-workflows",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "contact-location-section",
+        "new_skill_path":  "organized-skills/website-business-builds/contact-location-section",
+        "old_skill_name":  "contact-location-section",
+        "new_skill_category":  "website-business-builds",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "decision-mapping",
+        "new_skill_path":  "organized-skills/product-planning-issues/decision-mapping",
+        "old_skill_name":  "decision-mapping",
+        "new_skill_category":  "product-planning-issues",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "design-an-interface",
+        "new_skill_path":  "organized-skills/engineering-workflows/design-an-interface",
+        "old_skill_name":  "design-an-interface",
+        "new_skill_category":  "engineering-workflows",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "design-system",
+        "new_skill_path":  "organized-skills/frontend-ui-design/design-system",
+        "old_skill_name":  "design-system",
+        "new_skill_category":  "frontend-ui-design",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "design",
+        "new_skill_path":  "organized-skills/brand-content-creation/design",
+        "old_skill_name":  "design",
+        "new_skill_category":  "brand-content-creation",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "diagnosing-bugs",
+        "new_skill_path":  "organized-skills/code-quality-testing/diagnosing-bugs",
+        "old_skill_name":  "diagnosing-bugs",
+        "new_skill_category":  "code-quality-testing",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "domain-modeling",
+        "new_skill_path":  "organized-skills/engineering-workflows/domain-modeling",
+        "old_skill_name":  "domain-modeling",
+        "new_skill_category":  "engineering-workflows",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "edit-article",
+        "new_skill_path":  "organized-skills/brand-content-creation/edit-article",
+        "old_skill_name":  "edit-article",
+        "new_skill_category":  "brand-content-creation",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "frontend-design",
+        "new_skill_path":  "organized-skills/frontend-ui-design/frontend-design",
+        "old_skill_name":  "frontend-design",
+        "new_skill_category":  "frontend-ui-design",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "git-guardrails-claude-code",
+        "new_skill_path":  "organized-skills/code-quality-testing/git-guardrails-claude-code",
+        "old_skill_name":  "git-guardrails-claude-code",
+        "new_skill_category":  "code-quality-testing",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "grill-me",
+        "new_skill_path":  "organized-skills/automation-integrations-tools/grill-me",
+        "old_skill_name":  "grill-me",
+        "new_skill_category":  "automation-integrations-tools",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "grill-with-docs",
+        "new_skill_path":  "organized-skills/knowledge-learning-writing/grill-with-docs",
+        "old_skill_name":  "grill-with-docs",
+        "new_skill_category":  "knowledge-learning-writing",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "grilling",
+        "new_skill_path":  "organized-skills/engineering-workflows/grilling",
+        "old_skill_name":  "grilling",
+        "new_skill_category":  "engineering-workflows",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "handoff",
+        "new_skill_path":  "organized-skills/product-planning-issues/handoff",
+        "old_skill_name":  "handoff",
+        "new_skill_category":  "product-planning-issues",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "humanizer",
+        "new_skill_path":  "organized-skills/brand-content-creation/humanizer",
+        "old_skill_name":  "humanizer",
+        "new_skill_category":  "brand-content-creation",
+        "status":  "migrated",
+        "verification":  "migrated after verifying all non-.git skill files; embedded .git metadata intentionally excluded"
+    },
+    {
+        "old_skill_path":  "implement",
+        "new_skill_path":  "organized-skills/engineering-workflows/implement",
+        "old_skill_name":  "implement",
+        "new_skill_category":  "engineering-workflows",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "improve-codebase-architecture",
+        "new_skill_path":  "organized-skills/engineering-workflows/improve-codebase-architecture",
+        "old_skill_name":  "improve-codebase-architecture",
+        "new_skill_category":  "engineering-workflows",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "loop-me",
+        "new_skill_path":  "organized-skills/product-planning-issues/loop-me",
+        "old_skill_name":  "loop-me",
+        "new_skill_category":  "product-planning-issues",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "material-3",
+        "new_skill_path":  "organized-skills/frontend-ui-design/material-3",
+        "old_skill_name":  "material-3",
+        "new_skill_category":  "frontend-ui-design",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mattpocock-skills/skills/deprecated/design-an-interface",
+        "new_skill_path":  "organized-skills/engineering-workflows/mattpocock-skills/skills/deprecated/design-an-interface",
+        "old_skill_name":  "design-an-interface",
+        "new_skill_category":  "engineering-workflows",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mattpocock-skills/skills/deprecated/qa",
+        "new_skill_path":  "organized-skills/product-planning-issues/mattpocock-skills/skills/deprecated/qa",
+        "old_skill_name":  "qa",
+        "new_skill_category":  "product-planning-issues",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mattpocock-skills/skills/deprecated/request-refactor-plan",
+        "new_skill_path":  "organized-skills/code-quality-testing/mattpocock-skills/skills/deprecated/request-refactor-plan",
+        "old_skill_name":  "request-refactor-plan",
+        "new_skill_category":  "code-quality-testing",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mattpocock-skills/skills/deprecated/ubiquitous-language",
+        "new_skill_path":  "organized-skills/knowledge-learning-writing/mattpocock-skills/skills/deprecated/ubiquitous-language",
+        "old_skill_name":  "ubiquitous-language",
+        "new_skill_category":  "knowledge-learning-writing",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mattpocock-skills/skills/engineering/ask-matt",
+        "new_skill_path":  "organized-skills/skill-authoring-meta/mattpocock-skills/skills/engineering/ask-matt",
+        "old_skill_name":  "ask-matt",
+        "new_skill_category":  "skill-authoring-meta",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mattpocock-skills/skills/engineering/codebase-design",
+        "new_skill_path":  "organized-skills/engineering-workflows/mattpocock-skills/skills/engineering/codebase-design",
+        "old_skill_name":  "codebase-design",
+        "new_skill_category":  "engineering-workflows",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mattpocock-skills/skills/engineering/diagnosing-bugs",
+        "new_skill_path":  "organized-skills/code-quality-testing/mattpocock-skills/skills/engineering/diagnosing-bugs",
+        "old_skill_name":  "diagnosing-bugs",
+        "new_skill_category":  "code-quality-testing",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mattpocock-skills/skills/engineering/domain-modeling",
+        "new_skill_path":  "organized-skills/engineering-workflows/mattpocock-skills/skills/engineering/domain-modeling",
+        "old_skill_name":  "domain-modeling",
+        "new_skill_category":  "engineering-workflows",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mattpocock-skills/skills/engineering/grill-with-docs",
+        "new_skill_path":  "organized-skills/skill-authoring-meta/mattpocock-skills/skills/engineering/grill-with-docs",
+        "old_skill_name":  "grill-with-docs",
+        "new_skill_category":  "skill-authoring-meta",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mattpocock-skills/skills/engineering/implement",
+        "new_skill_path":  "organized-skills/engineering-workflows/mattpocock-skills/skills/engineering/implement",
+        "old_skill_name":  "implement",
+        "new_skill_category":  "engineering-workflows",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mattpocock-skills/skills/engineering/improve-codebase-architecture",
+        "new_skill_path":  "organized-skills/engineering-workflows/mattpocock-skills/skills/engineering/improve-codebase-architecture",
+        "old_skill_name":  "improve-codebase-architecture",
+        "new_skill_category":  "engineering-workflows",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mattpocock-skills/skills/engineering/prototype",
+        "new_skill_path":  "organized-skills/engineering-workflows/mattpocock-skills/skills/engineering/prototype",
+        "old_skill_name":  "prototype",
+        "new_skill_category":  "engineering-workflows",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mattpocock-skills/skills/engineering/resolving-merge-conflicts",
+        "new_skill_path":  "organized-skills/code-quality-testing/mattpocock-skills/skills/engineering/resolving-merge-conflicts",
+        "old_skill_name":  "resolving-merge-conflicts",
+        "new_skill_category":  "code-quality-testing",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mattpocock-skills/skills/engineering/setup-matt-pocock-skills",
+        "new_skill_path":  "organized-skills/skill-authoring-meta/mattpocock-skills/skills/engineering/setup-matt-pocock-skills",
+        "old_skill_name":  "setup-matt-pocock-skills",
+        "new_skill_category":  "skill-authoring-meta",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mattpocock-skills/skills/engineering/tdd",
+        "new_skill_path":  "organized-skills/code-quality-testing/mattpocock-skills/skills/engineering/tdd",
+        "old_skill_name":  "tdd",
+        "new_skill_category":  "code-quality-testing",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mattpocock-skills/skills/engineering/to-issues",
+        "new_skill_path":  "organized-skills/product-planning-issues/mattpocock-skills/skills/engineering/to-issues",
+        "old_skill_name":  "to-issues",
+        "new_skill_category":  "product-planning-issues",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mattpocock-skills/skills/engineering/to-prd",
+        "new_skill_path":  "organized-skills/product-planning-issues/mattpocock-skills/skills/engineering/to-prd",
+        "old_skill_name":  "to-prd",
+        "new_skill_category":  "product-planning-issues",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mattpocock-skills/skills/engineering/triage",
+        "new_skill_path":  "organized-skills/product-planning-issues/mattpocock-skills/skills/engineering/triage",
+        "old_skill_name":  "triage",
+        "new_skill_category":  "product-planning-issues",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mattpocock-skills/skills/in-progress/decision-mapping",
+        "new_skill_path":  "organized-skills/product-planning-issues/mattpocock-skills/skills/in-progress/decision-mapping",
+        "old_skill_name":  "decision-mapping",
+        "new_skill_category":  "product-planning-issues",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mattpocock-skills/skills/in-progress/loop-me",
+        "new_skill_path":  "organized-skills/skill-authoring-meta/mattpocock-skills/skills/in-progress/loop-me",
+        "old_skill_name":  "loop-me",
+        "new_skill_category":  "skill-authoring-meta",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mattpocock-skills/skills/in-progress/review",
+        "new_skill_path":  "organized-skills/code-quality-testing/mattpocock-skills/skills/in-progress/review",
+        "old_skill_name":  "review",
+        "new_skill_category":  "code-quality-testing",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mattpocock-skills/skills/in-progress/writing-beats",
+        "new_skill_path":  "organized-skills/knowledge-learning-writing/mattpocock-skills/skills/in-progress/writing-beats",
+        "old_skill_name":  "writing-beats",
+        "new_skill_category":  "knowledge-learning-writing",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mattpocock-skills/skills/in-progress/writing-fragments",
+        "new_skill_path":  "organized-skills/knowledge-learning-writing/mattpocock-skills/skills/in-progress/writing-fragments",
+        "old_skill_name":  "writing-fragments",
+        "new_skill_category":  "knowledge-learning-writing",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mattpocock-skills/skills/in-progress/writing-shape",
+        "new_skill_path":  "organized-skills/knowledge-learning-writing/mattpocock-skills/skills/in-progress/writing-shape",
+        "old_skill_name":  "writing-shape",
+        "new_skill_category":  "knowledge-learning-writing",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mattpocock-skills/skills/misc/git-guardrails-claude-code",
+        "new_skill_path":  "organized-skills/code-quality-testing/mattpocock-skills/skills/misc/git-guardrails-claude-code",
+        "old_skill_name":  "git-guardrails-claude-code",
+        "new_skill_category":  "code-quality-testing",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mattpocock-skills/skills/misc/migrate-to-shoehorn",
+        "new_skill_path":  "organized-skills/code-quality-testing/mattpocock-skills/skills/misc/migrate-to-shoehorn",
+        "old_skill_name":  "migrate-to-shoehorn",
+        "new_skill_category":  "code-quality-testing",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mattpocock-skills/skills/misc/scaffold-exercises",
+        "new_skill_path":  "organized-skills/skill-authoring-meta/mattpocock-skills/skills/misc/scaffold-exercises",
+        "old_skill_name":  "scaffold-exercises",
+        "new_skill_category":  "skill-authoring-meta",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mattpocock-skills/skills/misc/setup-pre-commit",
+        "new_skill_path":  "organized-skills/code-quality-testing/mattpocock-skills/skills/misc/setup-pre-commit",
+        "old_skill_name":  "setup-pre-commit",
+        "new_skill_category":  "code-quality-testing",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mattpocock-skills/skills/personal/edit-article",
+        "new_skill_path":  "organized-skills/skill-authoring-meta/mattpocock-skills/skills/personal/edit-article",
+        "old_skill_name":  "edit-article",
+        "new_skill_category":  "skill-authoring-meta",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mattpocock-skills/skills/personal/obsidian-vault",
+        "new_skill_path":  "organized-skills/knowledge-learning-writing/mattpocock-skills/skills/personal/obsidian-vault",
+        "old_skill_name":  "obsidian-vault",
+        "new_skill_category":  "knowledge-learning-writing",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mattpocock-skills/skills/productivity/grill-me",
+        "new_skill_path":  "organized-skills/skill-authoring-meta/mattpocock-skills/skills/productivity/grill-me",
+        "old_skill_name":  "grill-me",
+        "new_skill_category":  "skill-authoring-meta",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mattpocock-skills/skills/productivity/grilling",
+        "new_skill_path":  "organized-skills/skill-authoring-meta/mattpocock-skills/skills/productivity/grilling",
+        "old_skill_name":  "grilling",
+        "new_skill_category":  "skill-authoring-meta",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mattpocock-skills/skills/productivity/handoff",
+        "new_skill_path":  "organized-skills/engineering-workflows/mattpocock-skills/skills/productivity/handoff",
+        "old_skill_name":  "handoff",
+        "new_skill_category":  "engineering-workflows",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mattpocock-skills/skills/productivity/teach",
+        "new_skill_path":  "organized-skills/knowledge-learning-writing/mattpocock-skills/skills/productivity/teach",
+        "old_skill_name":  "teach",
+        "new_skill_category":  "knowledge-learning-writing",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mattpocock-skills/skills/productivity/writing-great-skills",
+        "new_skill_path":  "organized-skills/knowledge-learning-writing/mattpocock-skills/skills/productivity/writing-great-skills",
+        "old_skill_name":  "writing-great-skills",
+        "new_skill_category":  "knowledge-learning-writing",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "migrate-to-shoehorn",
+        "new_skill_path":  "organized-skills/code-quality-testing/migrate-to-shoehorn",
+        "old_skill_name":  "migrate-to-shoehorn",
+        "new_skill_category":  "code-quality-testing",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mobile-bootstrap-offcanvas-navbar",
+        "new_skill_path":  "organized-skills/responsive-mobile-navigation/mobile-bootstrap-offcanvas-navbar",
+        "old_skill_name":  "mobile-bootstrap-offcanvas-navbar",
+        "new_skill_category":  "responsive-mobile-navigation",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mobile-hamburger-navigation",
+        "new_skill_path":  "organized-skills/responsive-mobile-navigation/mobile-hamburger-navigation",
+        "old_skill_name":  "mobile-hamburger-navigation",
+        "new_skill_category":  "responsive-mobile-navigation",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mobile-headlessui-accessible-overlay",
+        "new_skill_path":  "organized-skills/responsive-mobile-navigation/mobile-headlessui-accessible-overlay",
+        "old_skill_name":  "mobile-headlessui-accessible-overlay",
+        "new_skill_category":  "responsive-mobile-navigation",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mobile-ionic-gesture-scroll",
+        "new_skill_path":  "organized-skills/responsive-mobile-navigation/mobile-ionic-gesture-scroll",
+        "old_skill_name":  "mobile-ionic-gesture-scroll",
+        "new_skill_category":  "responsive-mobile-navigation",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mobile-mui-drawer-repair",
+        "new_skill_path":  "organized-skills/responsive-mobile-navigation/mobile-mui-drawer-repair",
+        "old_skill_name":  "mobile-mui-drawer-repair",
+        "new_skill_category":  "responsive-mobile-navigation",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mobile-only-responsive-navigation",
+        "new_skill_path":  "organized-skills/responsive-mobile-navigation/mobile-only-responsive-navigation",
+        "old_skill_name":  "mobile-only-responsive-navigation",
+        "new_skill_category":  "responsive-mobile-navigation",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mobile-sticky-drawer-theme-glitch",
+        "new_skill_path":  "organized-skills/frontend-ui-design/mobile-sticky-drawer-theme-glitch",
+        "old_skill_name":  "mobile-sticky-drawer-theme-glitch",
+        "new_skill_category":  "frontend-ui-design",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mobile-swiper-touch-conflicts",
+        "new_skill_path":  "organized-skills/responsive-mobile-navigation/mobile-swiper-touch-conflicts",
+        "old_skill_name":  "mobile-swiper-touch-conflicts",
+        "new_skill_category":  "responsive-mobile-navigation",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mobile-tailwind-responsive-policy",
+        "new_skill_path":  "organized-skills/responsive-mobile-navigation/mobile-tailwind-responsive-policy",
+        "old_skill_name":  "mobile-tailwind-responsive-policy",
+        "new_skill_category":  "responsive-mobile-navigation",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mobile-ui-debugging",
+        "new_skill_path":  "organized-skills/responsive-mobile-navigation/mobile-ui-debugging",
+        "old_skill_name":  "mobile-ui-debugging",
+        "new_skill_category":  "responsive-mobile-navigation",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "mobile-ux-responsive-navigation-notes",
+        "new_skill_path":  "organized-skills/responsive-mobile-navigation/mobile-ux-responsive-navigation-notes",
+        "old_skill_name":  "mobile-ux-responsive-navigation-notes",
+        "new_skill_category":  "responsive-mobile-navigation",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "obsidian-vault",
+        "new_skill_path":  "organized-skills/knowledge-learning-writing/obsidian-vault",
+        "old_skill_name":  "obsidian-vault",
+        "new_skill_category":  "knowledge-learning-writing",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "persian-corporate-copy-ui-polish",
+        "new_skill_path":  "organized-skills/brand-content-creation/persian-corporate-copy-ui-polish",
+        "old_skill_name":  "persian-corporate-copy-ui-polish",
+        "new_skill_category":  "brand-content-creation",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "persian-engineering-corporate-site",
+        "new_skill_path":  "organized-skills/website-business-builds/persian-engineering-corporate-site",
+        "old_skill_name":  "persian-engineering-corporate-site",
+        "new_skill_category":  "website-business-builds",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "prototype",
+        "new_skill_path":  "organized-skills/engineering-workflows/prototype",
+        "old_skill_name":  "prototype",
+        "new_skill_category":  "engineering-workflows",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "qa",
+        "new_skill_path":  "organized-skills/product-planning-issues/qa",
+        "old_skill_name":  "qa",
+        "new_skill_category":  "product-planning-issues",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "request-refactor-plan",
+        "new_skill_path":  "organized-skills/code-quality-testing/request-refactor-plan",
+        "old_skill_name":  "request-refactor-plan",
+        "new_skill_category":  "code-quality-testing",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "resolving-merge-conflicts",
+        "new_skill_path":  "organized-skills/code-quality-testing/resolving-merge-conflicts",
+        "old_skill_name":  "resolving-merge-conflicts",
+        "new_skill_category":  "code-quality-testing",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "responsive-css-mobile-viewport",
+        "new_skill_path":  "organized-skills/responsive-mobile-navigation/responsive-css-mobile-viewport",
+        "old_skill_name":  "responsive-css-mobile-viewport",
+        "new_skill_category":  "responsive-mobile-navigation",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "review",
+        "new_skill_path":  "organized-skills/code-quality-testing/review",
+        "old_skill_name":  "review",
+        "new_skill_category":  "code-quality-testing",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "scaffold-exercises",
+        "new_skill_path":  "organized-skills/engineering-workflows/scaffold-exercises",
+        "old_skill_name":  "scaffold-exercises",
+        "new_skill_category":  "engineering-workflows",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "setup-matt-pocock-skills",
+        "new_skill_path":  "organized-skills/skill-authoring-meta/setup-matt-pocock-skills",
+        "old_skill_name":  "setup-matt-pocock-skills",
+        "new_skill_category":  "skill-authoring-meta",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "setup-pre-commit",
+        "new_skill_path":  "organized-skills/code-quality-testing/setup-pre-commit",
+        "old_skill_name":  "setup-pre-commit",
+        "new_skill_category":  "code-quality-testing",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "slides",
+        "new_skill_path":  "organized-skills/brand-content-creation/slides",
+        "old_skill_name":  "slides",
+        "new_skill_category":  "brand-content-creation",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "static-project-gallery-upload",
+        "new_skill_path":  "organized-skills/website-business-builds/static-project-gallery-upload",
+        "old_skill_name":  "static-project-gallery-upload",
+        "new_skill_category":  "website-business-builds",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "tdd",
+        "new_skill_path":  "organized-skills/code-quality-testing/tdd",
+        "old_skill_name":  "tdd",
+        "new_skill_category":  "code-quality-testing",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "teach",
+        "new_skill_path":  "organized-skills/knowledge-learning-writing/teach",
+        "old_skill_name":  "teach",
+        "new_skill_category":  "knowledge-learning-writing",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "to-issues",
+        "new_skill_path":  "organized-skills/skill-authoring-meta/to-issues",
+        "old_skill_name":  "to-issues",
+        "new_skill_category":  "skill-authoring-meta",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "to-prd",
+        "new_skill_path":  "organized-skills/skill-authoring-meta/to-prd",
+        "old_skill_name":  "to-prd",
+        "new_skill_category":  "skill-authoring-meta",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "triage",
+        "new_skill_path":  "organized-skills/skill-authoring-meta/triage",
+        "old_skill_name":  "triage",
+        "new_skill_category":  "skill-authoring-meta",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "ubiquitous-language",
+        "new_skill_path":  "organized-skills/knowledge-learning-writing/ubiquitous-language",
+        "old_skill_name":  "ubiquitous-language",
+        "new_skill_category":  "knowledge-learning-writing",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "ui-styling",
+        "new_skill_path":  "organized-skills/frontend-ui-design/ui-styling",
+        "old_skill_name":  "ui-styling",
+        "new_skill_category":  "frontend-ui-design",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "ui-ux-pro-max-skill/.claude/skills/banner-design",
+        "new_skill_path":  "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/.claude/skills/banner-design",
+        "old_skill_name":  "banner-design",
+        "new_skill_category":  "frontend-ui-design",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "ui-ux-pro-max-skill/.claude/skills/brand",
+        "new_skill_path":  "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/.claude/skills/brand",
+        "old_skill_name":  "brand",
+        "new_skill_category":  "frontend-ui-design",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "ui-ux-pro-max-skill/.claude/skills/design-system",
+        "new_skill_path":  "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/.claude/skills/design-system",
+        "old_skill_name":  "design-system",
+        "new_skill_category":  "frontend-ui-design",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "ui-ux-pro-max-skill/.claude/skills/design",
+        "new_skill_path":  "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/.claude/skills/design",
+        "old_skill_name":  "design",
+        "new_skill_category":  "frontend-ui-design",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "ui-ux-pro-max-skill/.claude/skills/slides",
+        "new_skill_path":  "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/.claude/skills/slides",
+        "old_skill_name":  "slides",
+        "new_skill_category":  "frontend-ui-design",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "ui-ux-pro-max-skill/.claude/skills/ui-styling",
+        "new_skill_path":  "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/.claude/skills/ui-styling",
+        "old_skill_name":  "ui-styling",
+        "new_skill_category":  "frontend-ui-design",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max",
+        "new_skill_path":  "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max",
+        "old_skill_name":  "ui-ux-pro-max",
+        "new_skill_category":  "frontend-ui-design",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "ui-ux-pro-max-skill/cli/assets/skills/banner-design",
+        "new_skill_path":  "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/cli/assets/skills/banner-design",
+        "old_skill_name":  "banner-design",
+        "new_skill_category":  "frontend-ui-design",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "ui-ux-pro-max-skill/cli/assets/skills/brand",
+        "new_skill_path":  "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/cli/assets/skills/brand",
+        "old_skill_name":  "brand",
+        "new_skill_category":  "frontend-ui-design",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "ui-ux-pro-max-skill/cli/assets/skills/design-system",
+        "new_skill_path":  "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/cli/assets/skills/design-system",
+        "old_skill_name":  "design-system",
+        "new_skill_category":  "frontend-ui-design",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "ui-ux-pro-max-skill/cli/assets/skills/design",
+        "new_skill_path":  "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/cli/assets/skills/design",
+        "old_skill_name":  "design",
+        "new_skill_category":  "frontend-ui-design",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "ui-ux-pro-max-skill/cli/assets/skills/slides",
+        "new_skill_path":  "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/cli/assets/skills/slides",
+        "old_skill_name":  "slides",
+        "new_skill_category":  "frontend-ui-design",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "ui-ux-pro-max-skill/cli/assets/skills/ui-styling",
+        "new_skill_path":  "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/cli/assets/skills/ui-styling",
+        "old_skill_name":  "ui-styling",
+        "new_skill_category":  "frontend-ui-design",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "ui-ux-pro-max",
+        "new_skill_path":  "organized-skills/frontend-ui-design/ui-ux-pro-max",
+        "old_skill_name":  "ui-ux-pro-max",
+        "new_skill_category":  "frontend-ui-design",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "vanilla-js-safe-menu",
+        "new_skill_path":  "organized-skills/brand-content-creation/vanilla-js-safe-menu",
+        "old_skill_name":  "vanilla-js-safe-menu",
+        "new_skill_category":  "brand-content-creation",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "writing-beats",
+        "new_skill_path":  "organized-skills/brand-content-creation/writing-beats",
+        "old_skill_name":  "writing-beats",
+        "new_skill_category":  "brand-content-creation",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "writing-fragments",
+        "new_skill_path":  "organized-skills/brand-content-creation/writing-fragments",
+        "old_skill_name":  "writing-fragments",
+        "new_skill_category":  "brand-content-creation",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "writing-great-skills",
+        "new_skill_path":  "organized-skills/knowledge-learning-writing/writing-great-skills",
+        "old_skill_name":  "writing-great-skills",
+        "new_skill_category":  "knowledge-learning-writing",
+        "status":  "migrated",
+        "verification":  "migrated"
+    },
+    {
+        "old_skill_path":  "writing-shape",
+        "new_skill_path":  "organized-skills/brand-content-creation/writing-shape",
+        "old_skill_name":  "writing-shape",
+        "new_skill_category":  "brand-content-creation",
+        "status":  "migrated",
+        "verification":  "migrated"
+    }
+]

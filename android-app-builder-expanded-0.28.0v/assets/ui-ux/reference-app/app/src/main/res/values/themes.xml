@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Window theme only: the actual colors/typography come from Compose (ThreadlineTheme).
+     A light window background avoids the white flash before the first Compose frame. -->
+<resources>
+    <style name="Theme.Threadline" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+    </style>
+</resources>

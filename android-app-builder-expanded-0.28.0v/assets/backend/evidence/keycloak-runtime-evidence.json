@@ -1,0 +1,161 @@
+{
+  "generatedAt": "2026-12-12T01:44:36.658659+00:00",
+  "keycloak": {
+    "url": "http://localhost:8081",
+    "realm": "saas-reference",
+    "reproRealm": "saas-reference-repro"
+  },
+  "api": "http://localhost:3100",
+  "summary": {
+    "total": 12,
+    "passed": 12,
+    "failed": 0
+  },
+  "checks": [
+    {
+      "check": "discovery",
+      "status": "pass",
+      "detail": {
+        "issuer": "http://localhost:8081/realms/saas-reference",
+        "pkce": [
+          "plain",
+          "S256"
+        ],
+        "grant_types": [
+          "authorization_code",
+          "client_credentials",
+          "implicit",
+          "password",
+          "refresh_token",
+          "urn:ietf:params:oauth:grant-type:device_code",
+          "urn:ietf:params:oauth:grant-type:jwt-bearer",
+          "urn:ietf:params:oauth:grant-type:token-exchange",
+          "urn:ietf:params:oauth:grant-type:uma-ticket",
+          "urn:openid:params:grant-type:ciba"
+        ],
+        "endpoints": {
+          "authorization_endpoint": "http://localhost:8081/realms/saas-reference/protocol/openid-connect/auth",
+          "token_endpoint": "http://localhost:8081/realms/saas-reference/protocol/openid-connect/token",
+          "jwks_uri": "http://localhost:8081/realms/saas-reference/protocol/openid-connect/certs",
+          "introspection_endpoint": "http://localhost:8081/realms/saas-reference/protocol/openid-connect/token/introspect"
+        }
+      }
+    },
+    {
+      "check": "client_credentials_signature_and_claims",
+      "status": "pass",
+      "detail": {
+        "aud": [
+          "saas-api",
+          "account"
+        ],
+        "tenant_id": "tenant-a",
+        "roles": [
+          "tenant-admin",
+          "offline_access",
+          "uma_authorization",
+          "default-roles-saas-reference"
+        ],
+        "sub": "dbf53dbc-6e9a-452a-9b00-bd0531aa178b"
+      }
+    },
+    {
+      "check": "user_token_claims",
+      "status": "pass",
+      "detail": {
+        "tenant_id": "tenant-a",
+        "roles": [
+          "offline_access",
+          "member",
+          "uma_authorization",
+          "default-roles-saas-reference"
+        ],
+        "preferred_username": "user-1"
+      }
+    },
+    {
+      "check": "token_introspection",
+      "status": "pass",
+      "detail": {
+        "active": true,
+        "tenant_id": "tenant-a",
+        "aud": [
+          "saas-api",
+          "account"
+        ],
+        "scope": "profile email"
+      }
+    },
+    {
+      "check": "pkce_s256_accepted",
+      "status": "pass",
+      "detail": {
+        "status": 302,
+        "redirect": "app://callback",
+        "error": "login_required"
+      }
+    },
+    {
+      "check": "pkce_plain_rejected",
+      "status": "pass",
+      "detail": {
+        "status": 302,
+        "error": "invalid_request"
+      }
+    },
+    {
+      "check": "android_public_client_config",
+      "status": "pass",
+      "detail": {
+        "publicClient": true,
+        "pkce": "S256",
+        "redirectUris": [
+          "app://callback",
+          "http://localhost:8080/callback"
+        ],
+        "directAccessGrantsEnabled": false
+      }
+    },
+    {
+      "check": "realm_isolation_issuer_mismatch",
+      "status": "pass",
+      "detail": {
+        "status": 401,
+        "expected": "401 because the API trusts only saas-reference",
+        "problem": "invalid_token"
+      }
+    },
+    {
+      "check": "nest_accepts_trusted_realm",
+      "status": "pass",
+      "detail": {
+        "status": 200,
+        "rateLimit": "60",
+        "total": 3
+      }
+    },
+    {
+      "check": "nest_tenant_mismatch",
+      "status": "pass",
+      "detail": {
+        "status": 403,
+        "code": "tenant_mismatch"
+      }
+    },
+    {
+      "check": "admin_api_requires_auth",
+      "status": "pass",
+      "detail": {
+        "status": 401
+      }
+    },
+    {
+      "check": "realm_hardening",
+      "status": "pass",
+      "detail": {
+        "bruteForceProtected": true,
+        "accessTokenLifespan": 300
+      }
+    }
+  ]
+}

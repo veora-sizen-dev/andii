@@ -1,0 +1,35 @@
+{
+ "version": "0.28.0",
+ "claims": [
+  {
+   "claim": "96 skills validate READY",
+   "evidence": "validate_skills_pack READY 96/96",
+   "status": "verified"
+  },
+  {
+   "claim": "386 tests pass (explicit-file run)",
+   "evidence": "pytest $(find tests -name test_*.py) -> 386 passed; directory collection under-collects in sandbox (258) \u2014 anomaly recorded",
+   "status": "verified"
+  },
+  {
+   "claim": "Zero loss vs 0.27 (0 missing)",
+   "evidence": "hash comparison vs baseline-027 (4626 files): identical 4516, changed 110, missing 0",
+   "status": "verified"
+  },
+  {
+   "claim": ".NET 10 LTS + Capacitor 8.7.2 verified from official sources",
+   "evidence": "dotnet releases-index.json (SDK 10.0.405, 9/8 EOL 2026-11-10); Capacitor releases (8.7.2 Latest, 9.2.1 line); MIT licenses",
+   "status": "verified"
+  },
+  {
+   "claim": "Live MAUI/Capacitor/iOS builds pass",
+   "evidence": "dotnet/macOS/Xcode absent in sandbox",
+   "status": "not-tested"
+  },
+  {
+   "claim": "Capacitor 9.x / .NET 11 pinned",
+   "evidence": "scored 72/65 review band; recorded only",
+   "status": "rejected-deferred"
+  }
+ ]
+}

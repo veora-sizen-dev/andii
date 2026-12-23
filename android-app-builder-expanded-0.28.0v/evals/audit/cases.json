@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "suite": "0.8.0-audit",
+  "description": "Offline checks for evidence classification and preservation metadata. These do not claim Android runtime or Play compliance.",
+  "cases": [
+    {"id":"AUD-001","title":"Evidence classes are explicit","checks":["audit/CLAIM-LEDGER-0.8.0.json parses","every claim has one allowed status","score.status is not calculated"]},
+    {"id":"AUD-002","title":"P0 gaps are not silently marked complete","checks":["G-01 through G-04 exist","each has closure evidence","none is runtime-verified in the ledger"]},
+    {"id":"AUD-003","title":"Research anchors are traceable","checks":["four official research URLs are present","each URL has a used_for field"]},
+    {"id":"AUD-004","title":"Preservation is additive","checks":["uploaded archive SHA-256 matches recorded input SHA","all input ZIP members remain byte-identical in output package","source archive members are not rewritten"]}
+  ]
+}

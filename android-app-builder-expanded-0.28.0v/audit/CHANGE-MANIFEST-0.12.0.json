@@ -1,0 +1,43 @@
+{
+  "version": "0.12.0",
+  "mode": "additive",
+  "input": "android-app-builder-expanded-0.11.0v.skill",
+  "added": [
+    "references/ai-gateway/",
+    "references/ai-gateway/contracts/",
+    "scripts/ai_gateway/",
+    "tests/ai_gateway/",
+    "audit/CHANGE-MANIFEST-0.12.0.json",
+    "audit/CLAIM-LEDGER-0.12.0.json"
+  ],
+  "modified": [
+    "CHANGELOG.md",
+    "EVOLUTION.md",
+    "manifest.json"
+  ],
+  "preserved": [
+    "references/agent-intelligence/adapters/",
+    "references/agent-intelligence/registry.json",
+    "assets/agent-intelligence/examples/",
+    "scripts/agent_intelligence/",
+    "tests/agent_intelligence/",
+    "all other input archive members byte-for-byte"
+  ],
+  "research_sources": [
+    "https://docs.litellm.ai/",
+    "https://github.com/BerriAI/litellm",
+    "https://github.com/Portkey-AI/gateway",
+    "https://github.com/Helicone/helicone",
+    "https://docs.helicone.ai/"
+  ],
+  "verification": [
+    "AI gateway schema/policy offline validator",
+    "AI gateway offline unittest suite",
+    "existing agent-intelligence tests",
+    "existing agent integration example dry-runs",
+    "existing architecture/backend/UI-UX package validators",
+    "ZIP integrity",
+    "all input member bytes preserved except declared continuity files",
+    "no live provider calls; no Android build; no deployment"
+  ]
+}

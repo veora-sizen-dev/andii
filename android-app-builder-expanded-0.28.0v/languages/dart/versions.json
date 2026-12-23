@@ -1,0 +1,15 @@
+{
+ "language_pack": "dart",
+ "name": "Dart",
+ "pinned": {
+  "language": "Dart 3.14.4 (Flutter 3.50.4 stable, 21 Dec 2026)",
+  "package_manager": "pub",
+  "linters": [
+   "dart analyze (analysis_options.yaml)"
+  ],
+  "formatters": [
+   "dart format"
+  ]
+ },
+ "note": "Do NOT bundle compilers/SDKs/IDEs. Bootstrap scripts install user-local toolchains only with explicit user action; verify-env only checks."
+}

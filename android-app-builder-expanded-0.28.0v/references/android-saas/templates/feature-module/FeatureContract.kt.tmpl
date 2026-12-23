@@ -1,0 +1,21 @@
+package __PACKAGE__.feature.__FEATURE__
+
+import androidx.compose.runtime.Immutable
+
+@Immutable
+data class __FEATURE__UiState(
+    val isLoading: Boolean = true,
+    val items: List<__ITEM__> = emptyList(),
+    val error: __FEATURE__Error? = null,
+) {
+    val isEmpty: Boolean get() = !isLoading && error == null && items.isEmpty()
+}
+
+sealed interface __FEATURE__Action {
+    data object Retry : __FEATURE__Action
+    data class Select(val id: String) : __FEATURE__Action
+}
+
+sealed interface __FEATURE__Effect {
+    data class ShowMessage(val message: String) : __FEATURE__Effect
+}

@@ -1,0 +1,15 @@
+{
+ "language_pack": "csharp",
+ "name": "C# (.NET MAUI, optional/deferred)",
+ "pinned": {
+  "language": "C# on .NET 10 LTS (SDK 10.0.405); .NET 11.0 tracked, not pinned; .NET 9/8 EOL 2026-11-10",
+  "package_manager": "NuGet / dotnet CLI",
+  "linters": [
+   "dotnet format + StyleCop/analyzers (Directory.Build.props)"
+  ],
+  "formatters": [
+   "dotnet format"
+  ]
+ },
+ "note": "Do NOT bundle compilers/SDKs/IDEs. Bootstrap scripts install user-local toolchains only with explicit user action; verify-env only checks."
+}

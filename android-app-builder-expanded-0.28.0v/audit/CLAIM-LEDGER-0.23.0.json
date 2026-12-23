@@ -1,0 +1,30 @@
+{
+ "version": "0.23.0",
+ "claims": [
+  {
+   "claim": "49 skills exist with template sections + run.py + tests",
+   "evidence": "scripts/skills/validate_skills_pack.py",
+   "status": "verified-offline"
+  },
+  {
+   "claim": "132 new tests pass",
+   "evidence": "pytest tests/skills -q",
+   "status": "verified-offline"
+  },
+  {
+   "claim": "85 pre-existing tests pass (no regressions)",
+   "evidence": "pytest tests --ignore=tests/skills",
+   "status": "verified-offline"
+  },
+  {
+   "claim": "Android app builds / iOS compiles live",
+   "evidence": "none in sandbox",
+   "status": "unverified-live"
+  },
+  {
+   "claim": "Store deployment works",
+   "evidence": "dry-run lanes only",
+   "status": "unverified-live"
+  }
+ ]
+}

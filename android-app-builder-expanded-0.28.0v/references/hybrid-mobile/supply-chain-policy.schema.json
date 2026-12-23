@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Android App Builder Supply Chain Policy",
+  "type": "object",
+  "required": [
+    "schema",
+    "allowed_sbom_formats",
+    "allowed_license_ids",
+    "denied_license_ids",
+    "min_slsa_build_level"
+  ],
+  "properties": {
+    "schema": {
+      "const": "android-app-builder-supply-chain-policy/1"
+    },
+    "allowed_sbom_formats": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "allowed_license_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "denied_license_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "min_slsa_build_level": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "require_artifact_sbom_digest_match": {
+      "type": "boolean"
+    },
+    "require_cyclonedx_serial": {
+      "type": "boolean"
+    }
+  }
+}

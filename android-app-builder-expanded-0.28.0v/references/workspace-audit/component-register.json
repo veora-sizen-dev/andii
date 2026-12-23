@@ -1,0 +1,156 @@
+[
+  {
+    "source": "ECC-main (1).zip",
+    "decision": "KEEP-CANDIDATE",
+    "purpose": "Android/SaaS capability, skill engineering, UX, verification, orchestration, or token/context optimization donor; integrate only through scoped interfaces and provenance.",
+    "evidence": {
+      "sha256": "e645365300f68ed49e07a49196e2e1a5aec4073f4015bb88d6a7a183b40dd656",
+      "zip_test": "PASS",
+      "files": 4951,
+      "skills": 1089
+    }
+  },
+  {
+    "source": "Global_AI_SaaS_FullStack_Expanded",
+    "decision": "KEEP-CANDIDATE",
+    "purpose": "Android/SaaS capability, skill engineering, UX, verification, orchestration, or token/context optimization donor; integrate only through scoped interfaces and provenance.",
+    "evidence": {
+      "sha256": "c83576c2abdb25426f056d6dbc90621b9c986e20123ddc567d6bec1575af7442",
+      "zip_test": "PASS",
+      "files": 611,
+      "skills": 60
+    }
+  },
+  {
+    "source": "android-app-builder-expanded-0.15",
+    "decision": "KEEP-CANDIDATE",
+    "purpose": "Android/SaaS capability, skill engineering, UX, verification, orchestration, or token/context optimization donor; integrate only through scoped interfaces and provenance.",
+    "evidence": {
+      "sha256": "4a691682bd87f88b8b755caa1fd15e4f5b917f15551a62cf52df68451b8328f8",
+      "zip_test": "PASS",
+      "files": 3961,
+      "skills": 515
+    }
+  },
+  {
+    "source": "craft-anything-main.zip",
+    "decision": "REFERENCE-ONLY",
+    "purpose": "Preserve as workspace source; no direct injection until an Android-specific requirement and license/compatibility review justify it.",
+    "evidence": {
+      "sha256": "efe53ae6068d3aa9807b6891b07073e7a9794ba301696a23889b5689575123ac",
+      "zip_test": "PASS",
+      "files": 1338,
+      "skills": 0
+    }
+  },
+  {
+    "source": "find-skills.skill",
+    "decision": "REFERENCE-ONLY",
+    "purpose": "Preserve as workspace source; no direct injection until an Android-specific requirement and license/compatibility review justify it.",
+    "evidence": {
+      "sha256": "d1933e5967f27075bc70f913518d4a7f8f94cdf783b39dbbe9a87790a5b62f2a",
+      "zip_test": "PASS",
+      "files": 4,
+      "skills": 1
+    }
+  },
+  {
+    "source": "gstack-main.zip",
+    "decision": "REFERENCE-ONLY",
+    "purpose": "Preserve as workspace source; no direct injection until an Android-specific requirement and license/compatibility review justify it.",
+    "evidence": {
+      "sha256": "6f9b76ffffb2984bc5adeabd31c49cea705e9e21074231108095bb6129013166",
+      "zip_test": "PASS",
+      "files": 5726,
+      "skills": 75
+    }
+  },
+  {
+    "source": "manus-skills-main.zip",
+    "decision": "KEEP-CANDIDATE",
+    "purpose": "Android/SaaS capability, skill engineering, UX, verification, orchestration, or token/context optimization donor; integrate only through scoped interfaces and provenance.",
+    "evidence": {
+      "sha256": "8d189357db6fdc2f2f0b626b08459f61ed748202bd3b86703051036dde0aae32",
+      "zip_test": "PASS",
+      "files": 613,
+      "skills": 78
+    }
+  },
+  {
+    "source": "markitdown.skill",
+    "decision": "REFERENCE-ONLY",
+    "purpose": "Preserve as workspace source; no direct injection until an Android-specific requirement and license/compatibility review justify it.",
+    "evidence": {
+      "sha256": "56992716a3f36a560cb3262cae42d591f973afa0c5c5d30aa1758c1b20340f95",
+      "zip_test": "PASS",
+      "files": 208,
+      "skills": 1
+    }
+  },
+  {
+    "source": "playwright-main.zip",
+    "decision": "KEEP-CANDIDATE",
+    "purpose": "Android/SaaS capability, skill engineering, UX, verification, orchestration, or token/context optimization donor; integrate only through scoped interfaces and provenance.",
+    "evidence": {
+      "sha256": "686e14116f2f54978692078a2fa37968ea2187c4d7aa25ecca02742aaec7cd9c",
+      "zip_test": "PASS",
+      "files": 3178,
+      "skills": 11
+    }
+  },
+  {
+    "source": "rea-main.zip",
+    "decision": "KEEP-CANDIDATE",
+    "purpose": "Android/SaaS capability, skill engineering, UX, verification, orchestration, or token/context optimization donor; integrate only through scoped interfaces and provenance.",
+    "evidence": {
+      "sha256": "03481bfad4bd9224a4f26be9b13ba334e08d8d50994c1c7e6abe06d76945f23f",
+      "zip_test": "PASS",
+      "files": 10578,
+      "skills": 8
+    }
+  },
+  {
+    "source": "skill-main.zip",
+    "decision": "REFERENCE-ONLY",
+    "purpose": "Preserve as workspace source; no direct injection until an Android-specific requirement and license/compatibility review justify it.",
+    "evidence": {
+      "sha256": "37e6eaf31da7529d45fb2e6ef5add02b7f191cb07fccd5f1e96ca4634e8adea3",
+      "zip_test": "PASS",
+      "files": 52,
+      "skills": 3
+    }
+  },
+  {
+    "source": "skills-main (13).zip",
+    "decision": "KEEP-CANDIDATE",
+    "purpose": "Android/SaaS capability, skill engineering, UX, verification, orchestration, or token/context optimization donor; integrate only through scoped interfaces and provenance.",
+    "evidence": {
+      "sha256": "0d948754d073e55cfcde4ab636fc68675dadc5bcd8ae024ce760ec3abc93d9de",
+      "zip_test": "PASS",
+      "files": 506,
+      "skills": 44
+    }
+  },
+  {
+    "source": "tokeneconomizer.skill",
+    "decision": "KEEP-CANDIDATE",
+    "purpose": "Android/SaaS capability, skill engineering, UX, verification, orchestration, or token/context optimization donor; integrate only through scoped interfaces and provenance.",
+    "evidence": {
+      "sha256": "b3075f238ca2e5c8d808d1323cfa4ba7250357bba83cefc9bd20bebde3785369",
+      "zip_test": "PASS",
+      "files": 300,
+      "skills": 6
+    }
+  },
+  {
+    "source": "ui-ux-pro-max-skill-main (1).zip",
+    "decision": "KEEP-CANDIDATE",
+    "purpose": "Android/SaaS capability, skill engineering, UX, verification, orchestration, or token/context optimization donor; integrate only through scoped interfaces and provenance.",
+    "evidence": {
+      "sha256": "e81f9d269684bb613ebdd5728bfd70c16d494416700ebede87fbbc8595393964",
+      "zip_test": "PASS",
+      "files": 792,
+      "skills": 13
+    }
+  }
+]

@@ -1,0 +1,6 @@
+{
+ "kind": "androidfeature",
+ "id": "B-04",
+ "name": "android-feature-module-scaffolder",
+ "arch": "scaffold"
+}

@@ -1,0 +1,30 @@
+{
+  "version": "0.13.0",
+  "input": "android-app-builder-expanded-0.12.0v.skill",
+  "scope": "Add optional Android hybrid inference as isolated additive guidance/templates.",
+  "added": [
+    "references/android-hybrid-inference/README.md",
+    "references/android-hybrid-inference/evidence/runtime-assessment-2026-12-12.md",
+    "references/android-hybrid-inference/templates/InferenceContracts.kt",
+    "references/android-hybrid-inference/templates/InferenceRouterTest.kt",
+    "audit/CLAIM-LEDGER-0.13.0.json"
+  ],
+  "continuity_updates": [
+    "SKILL.md",
+    "CHANGELOG.md",
+    "EVOLUTION.md",
+    "manifest.json"
+  ],
+  "excluded": [
+    "runtime dependency",
+    "model weights",
+    "credentials",
+    "Android build",
+    "device benchmark"
+  ],
+  "verification": [
+    "ZIP CRC and structural validity",
+    "all prior members byte-preserved except declared continuity updates",
+    "metadata JSON parsed"
+  ]
+}

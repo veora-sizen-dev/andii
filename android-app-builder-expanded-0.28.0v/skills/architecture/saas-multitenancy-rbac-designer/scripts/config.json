@@ -1,0 +1,6 @@
+{
+ "kind": "multitenancy",
+ "id": "X-10",
+ "name": "saas-multitenancy-rbac-designer",
+ "arch": "generate"
+}

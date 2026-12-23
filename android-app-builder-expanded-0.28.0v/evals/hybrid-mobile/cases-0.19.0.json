@@ -1,0 +1,25 @@
+{
+  "version": "0.19.0",
+  "cases": [
+    {
+      "id": "project-detection",
+      "assert": "tool detects Android, iOS, and shared signals without executing project code"
+    },
+    {
+      "id": "plan-order",
+      "assert": "planner emits contract, shared, Android, iOS, evidence, release sequence"
+    },
+    {
+      "id": "evidence-separation",
+      "assert": "platform evidence remains separate"
+    },
+    {
+      "id": "secret-boundary",
+      "assert": "planner warns that signing secrets stay external"
+    },
+    {
+      "id": "ci-template",
+      "assert": "CI template has independent Android and iOS jobs"
+    }
+  ]
+}

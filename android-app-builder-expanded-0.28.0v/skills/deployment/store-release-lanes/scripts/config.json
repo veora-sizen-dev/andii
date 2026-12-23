@@ -1,0 +1,6 @@
+{
+ "kind": "fastlane",
+ "id": "F-01",
+ "name": "store-release-lanes",
+ "arch": "scaffold"
+}

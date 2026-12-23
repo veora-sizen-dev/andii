@@ -1,0 +1,6 @@
+{
+ "kind": "tokenpipeline",
+ "id": "P-24-08",
+ "name": "design-token-pipeline",
+ "arch": "generate"
+}

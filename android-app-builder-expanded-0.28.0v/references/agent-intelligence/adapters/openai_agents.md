@@ -1,0 +1,11 @@
+# OpenAI Agents SDK adapter
+
+## Reviewed facts (2026-12-12)
+
+Registry pins stable published `openai-agents==0.27.0`, MIT, Python `>=3.10,<4.0`. GitHub v1.0.0-alpha.6 is a separate prerelease line and is not substituted for the stable wheel; the alpha's `max_turns` default is unlimited. Pin versions and test minor upgrades because stable 0.x minor releases may change APIs.
+
+The SDK exposes `Agent`, `Runner`, function tools, handoffs, input/output/tool guardrails, sessions, tracing and human approval. The example uses a blocking `input_guardrail(run_in_parallel=False)`, handoff, file-backed `SQLiteSession`, finite `max_turns`, and a `needs_approval=True` tool. On `result.interruptions`, it converts to `RunState`, rejects by default, and approves/resumes only when the local operator-supplied ID matches the exact pending tool argument. That tool only returns a dry-run proposal; it cannot release or publish. SDK guardrails are not authorization. Input guardrails run concurrently by default, so blocking mode is required when the check must precede model/tool work. A local CLI approval is a runnable demonstration, not production actor/resource/tenant-bound approval.
+
+Tools execute with host permissions. Isolate them, authorize every resource/tenant, use finite turns and rate/spend limits, and redact tracing payloads; tracing is enabled by default. Keep OpenAI credentials server-side.
+
+Sources: [stable release](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0), [alpha release](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6), [PyPI](https://pypi.org/project/openai-agents/), [quickstart](https://openai.github.io/openai-agents-python/quickstart/), [tools/approval](https://openai.github.io/openai-agents-python/tools/), [human-in-the-loop resume](https://openai.github.io/openai-agents-python/human_in_the_loop/), [sessions](https://openai.github.io/openai-agents-python/sessions/), [guardrails](https://openai.github.io/openai-agents-python/guardrails/), [tracing](https://openai.github.io/openai-agents-python/tracing/), [release notes](https://openai.github.io/openai-agents-python/release/), [security policy](https://raw.githubusercontent.com/openai/openai-agents-python/main/SECURITY.md).

@@ -1,0 +1,4 @@
+app/build/reports/lint-results-debug.txt: 0 errors, 5 warnings
+core/designsystem/build/reports/lint-results-debug.txt: No issues found.
+core/ui/build/reports/lint-results-debug.txt: 0 errors, 1 warning
+feature/inbox/build/reports/lint-results-debug.txt: No issues found.

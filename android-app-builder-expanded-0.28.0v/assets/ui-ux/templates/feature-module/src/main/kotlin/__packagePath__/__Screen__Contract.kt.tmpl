@@ -1,0 +1,30 @@
+// Copyright 2026 __ProjectName__. Licensed under the Apache License, Version 2.0.
+package __PACKAGE__
+
+import androidx.compose.runtime.Immutable
+
+/**
+ * Single immutable UI state for the __feature__ screen (MVI).
+ * Replace `items` with the domain model of this feature; keep the class immutable and
+ * annotate it with @Immutable so Compose can skip recomposition.
+ */
+@Immutable
+data class __Screen__UiState(
+    val isLoading: Boolean = true,
+    val items: List<String> = emptyList(),
+    val error: Boolean = false,
+) {
+    val isEmpty: Boolean get() = !isLoading && !error && items.isEmpty()
+    val hasContent: Boolean get() = !isLoading && !error && items.isNotEmpty()
+}
+
+/** Every user intent on this screen. */
+sealed interface __Screen__Action {
+    data object Refresh : __Screen__Action
+    data object Retry : __Screen__Action
+}
+
+/** One-shot events that must not be replayed on configuration change. */
+sealed interface __Screen__Effect {
+    data object ShowError : __Screen__Effect
+}

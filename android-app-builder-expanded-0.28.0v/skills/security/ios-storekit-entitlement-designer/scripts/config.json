@@ -1,0 +1,6 @@
+{
+ "kind": "storekit",
+ "id": "X-07",
+ "name": "ios-storekit-entitlement-designer",
+ "arch": "generate"
+}

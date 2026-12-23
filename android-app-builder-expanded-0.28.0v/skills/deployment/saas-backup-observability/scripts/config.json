@@ -1,0 +1,6 @@
+{
+ "kind": "backupobs",
+ "id": "X-14",
+ "name": "saas-backup-observability",
+ "arch": "generate"
+}

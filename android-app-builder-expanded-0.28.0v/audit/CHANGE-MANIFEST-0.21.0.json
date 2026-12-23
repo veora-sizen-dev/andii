@@ -1,0 +1,35 @@
+{
+  "version": "0.21.0",
+  "input_version": "0.20.0",
+  "mode": "additive",
+  "added": [
+    "scripts/hybrid_mobile/supply_chain_policy.py",
+    "references/hybrid-mobile/supply-chain-policy.schema.json",
+    "references/hybrid-mobile/supply-chain-policy.md",
+    "references/hybrid-mobile/supply-chain-source-evidence.md",
+    "templates/hybrid-mobile/supply-chain.example.json",
+    "templates/hybrid-mobile/supply-chain.policy.json",
+    "tests/hybrid_mobile/test_supply_chain_policy.py",
+    "evals/hybrid-mobile/cases-0.21.0.json",
+    "CAPABILITY_REGISTRY.md",
+    "EVOLUTION_LEDGER.md",
+    "PERMISSIONS.md",
+    "audit/BASELINE-0.21.0.md"
+  ],
+  "modified_continuity": [
+    "SKILL.md",
+    "CHANGELOG.md",
+    "EVOLUTION.md",
+    "LEDGER.md",
+    "GOVERNANCE.md",
+    "HANDOFF.md",
+    "CHECKPOINT.md",
+    "manifest.json"
+  ],
+  "research_sources": [
+    "https://docs.github.com/en/actions/concepts/security/artifact-attestations",
+    "https://spdx.dev/specifications/",
+    "https://cyclonedx.org/docs/1.6/",
+    "https://slsa.dev/spec/v1.0/provenance"
+  ]
+}

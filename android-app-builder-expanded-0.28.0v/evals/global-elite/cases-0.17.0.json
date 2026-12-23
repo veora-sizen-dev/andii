@@ -1,0 +1,25 @@
+{
+  "version": "0.17.0",
+  "cases": [
+    {
+      "id": "coverage",
+      "assert": "every ordinary workspace file appears as a node and every readable archive has member records"
+    },
+    {
+      "id": "integrity",
+      "assert": "all readable archives report ZIP PASS"
+    },
+    {
+      "id": "query",
+      "assert": "query returns nodes matching requested capability labels"
+    },
+    {
+      "id": "planning",
+      "assert": "planner returns at least five deterministic synergy recipes"
+    },
+    {
+      "id": "safety",
+      "assert": "tool performs no imports, subprocesses, network calls, or archive extraction to disk"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "policy_version": "1",
+  "provider_keys_source": "server_secret_manager_only",
+  "android_provider_access": false,
+  "logical_models": {
+    "assistant.standard": {
+      "allowed": true,
+      "task_allowlist": ["assistant.reply"],
+      "prompt_versions": ["assistant.reply@3"],
+      "deployments": ["approved-primary", "approved-backup"],
+      "required_capabilities": ["text"],
+      "data_classes": ["public", "internal"],
+      "residency": ["EU"],
+      "max_output_tokens": 2048,
+      "timeout_ms": 20000,
+      "max_provider_attempts": 2,
+      "max_fallbacks": 1,
+      "retryable_classes": ["connect_timeout", "rate_limited", "selected_5xx"],
+      "retry_after_max_ms": 1500
+    }
+  },
+  "limits": {
+    "principal_requests_per_minute": 10,
+    "tenant_requests_per_minute": 120,
+    "tenant_concurrent_requests": 8,
+    "daily_input_tokens": 500000,
+    "daily_output_tokens": 200000,
+    "daily_spend": {"amount": 25.0, "currency": "USD", "enforcement": "atomic_pre_dispatch_reservation"},
+    "global_spend": {"amount": 500.0, "currency": "USD", "enforcement": "atomic_pre_dispatch_reservation"},
+    "unknown_price_action": "deny_or_route_known_price_only"
+  },
+  "streaming": {
+    "enabled_by_model_capability": true,
+    "cancel_on_disconnect": "best_effort_propagate_and_record",
+    "retry_after_first_delta": false,
+    "terminal_events_exactly_one": true
+  },
+  "privacy": {
+    "log_prompt_or_output_by_default": false,
+    "redact_secrets_before_telemetry": true,
+    "tenant_identifier_in_ledger": "pseudonymous",
+    "provider_raw_errors_to_client": false,
+    "retention_policy_reference": "APPLICATION_DATA_RETENTION_POLICY"
+  },
+  "retry_ownership": "gateway_or_litellm_router_exactly_one",
+  "ledger": {
+    "append_only": true,
+    "reservation_finalization_idempotent": true,
+    "cost_provenance_required": true
+  }
+}

@@ -1,0 +1,6 @@
+{
+ "kind": "push",
+ "id": "G-03",
+ "name": "push-notification-coordinator",
+ "arch": "scaffold"
+}

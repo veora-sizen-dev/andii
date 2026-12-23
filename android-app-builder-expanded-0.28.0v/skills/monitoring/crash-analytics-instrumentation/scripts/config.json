@@ -1,0 +1,6 @@
+{
+ "kind": "instrumentation",
+ "id": "G-01",
+ "name": "crash-analytics-instrumentation",
+ "arch": "scaffold"
+}

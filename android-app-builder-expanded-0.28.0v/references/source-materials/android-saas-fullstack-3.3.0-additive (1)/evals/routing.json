@@ -1,0 +1,19 @@
+{
+  "cases": [
+    {
+      "description": "compose excludes database unless required",
+      "expected": "PASS"
+    },
+    {
+      "description": "canva selects canva-design",
+      "expected": "PASS"
+    },
+    {
+      "description": "unsupported request proposes review, never install",
+      "expected": "PASS"
+    }
+  ],
+  "evidence": [],
+  "name": "routing",
+  "status": "NOT RUN"
+}

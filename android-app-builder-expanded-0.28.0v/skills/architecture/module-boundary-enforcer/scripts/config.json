@@ -1,0 +1,6 @@
+{
+ "kind": "boundary",
+ "id": "B-05",
+ "name": "module-boundary-enforcer",
+ "arch": "validate"
+}

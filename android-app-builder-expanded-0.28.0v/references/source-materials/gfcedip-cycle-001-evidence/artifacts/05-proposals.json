@@ -1,0 +1,60 @@
+{
+  "cycle_id": "GFCEDIP-2026-12-11-001",
+  "proposals": [
+    {
+      "id": "ledger.schema-and-append-log",
+      "type": "local-artifact",
+      "component": "expansion-ledger.json + cycle record",
+      "purpose": "Track cycle IDs, hashes, approvals, rejections, provenance, and deferred items across releases",
+      "source": "orchestrator lifecycle requirements; no external dependency",
+      "install_required": false,
+      "credentials_required": false,
+      "permission_expansion_required": false,
+      "side_effect": "local_change"
+    },
+    {
+      "id": "capability-evidence-registry",
+      "type": "local-artifact",
+      "component": "capability-inventory.json schema/adapter documentation",
+      "purpose": "Persist separate availability, authentication, permission, and callable-state evidence",
+      "source": "live capability-discovery guidance and observed MCP registry",
+      "install_required": false,
+      "credentials_required": false,
+      "permission_expansion_required": false,
+      "side_effect": "local_change"
+    },
+    {
+      "id": "android-toolchain-probe",
+      "type": "local-script",
+      "component": "non-installing Android SDK/Gradle availability probe",
+      "purpose": "Report exact toolchain availability without installing dependencies or claiming builds",
+      "source": "target SKILL.md Phase 7 requirements",
+      "install_required": false,
+      "credentials_required": false,
+      "permission_expansion_required": false,
+      "side_effect": "local_change"
+    },
+    {
+      "id": "host-orchestration-adapter",
+      "type": "local-reference",
+      "component": "adapter note for native workflow/subagents when package MCP coordinator is absent",
+      "purpose": "Prevent false claims and define serial fallback evidence",
+      "source": "live MCP discovery plus orchestrator reference",
+      "install_required": false,
+      "credentials_required": false,
+      "permission_expansion_required": false,
+      "side_effect": "local_change"
+    },
+    {
+      "id": "external-skill-pack-or-plugin",
+      "type": "installation",
+      "component": "none recommended this cycle",
+      "purpose": "Avoid duplicate or quarantined components already present in the package",
+      "source": "package inventory, lock, and resource audit",
+      "install_required": true,
+      "credentials_required": "unknown",
+      "permission_expansion_required": true,
+      "side_effect": "external_change"
+    }
+  ]
+}

@@ -1,0 +1,1208 @@
+{
+  "evidence": [
+    {
+      "path": "BACKEND-VALIDATION-REPORT.md",
+      "sha256": "76c2db916fce7736540ff10cc24d40c05165b5dd6f2b3ef0e01219457aa3d8a3",
+      "size_bytes": 17811
+    },
+    {
+      "path": "VALIDATION-REPORT.md",
+      "sha256": "8354ad3973e597bff687a999a39474c3db1a9eb41f48de4e9cd9d378156dd207",
+      "size_bytes": 10680
+    },
+    {
+      "path": "assets/backend/evidence/backend-tool-tests.txt",
+      "sha256": "0a8ade52ab1dfc197f2cdceb3293bdbee9b186b778734a2c20924261d4fdec9e",
+      "size_bytes": 99
+    },
+    {
+      "path": "assets/backend/evidence/jwt-conformance.json",
+      "sha256": "4939ab9fdf51b0f79c72f17073b6cac83281744b94740bfbf6461147b15d786b",
+      "size_bytes": 937
+    },
+    {
+      "path": "assets/backend/evidence/keycloak-runtime-evidence.json",
+      "sha256": "460e49538d89310f0a91d0f3ed935f0fe1181158d388a08fea89321efb5acddf",
+      "size_bytes": 4009
+    },
+    {
+      "path": "assets/backend/evidence/live-idempotency-check.json",
+      "sha256": "57689d9169442d0e1ea568e1c7bb400c944de6998cf1a25f05b57bbe2499cbc6",
+      "size_bytes": 164
+    },
+    {
+      "path": "assets/backend/evidence/live-rate-limit-check.json",
+      "sha256": "760db38943a97396738edfe309bc1a20d20728cae99783ae0ac1a02791b28b3e",
+      "size_bytes": 158
+    },
+    {
+      "path": "assets/backend/evidence/live-service-checks.json",
+      "sha256": "a7e1d9fb8d5bdcd5db3fe34ce7babe196e460171e3a2609d3529527b61ac6071",
+      "size_bytes": 874
+    },
+    {
+      "path": "assets/backend/evidence/nest-vitest.txt",
+      "sha256": "b55cefa97734fe89d0a695767aa9db5ac1165aab12e467f623494da5958b4d02",
+      "size_bytes": 912
+    },
+    {
+      "path": "assets/backend/evidence/npm-audit.json",
+      "sha256": "f4aee60efed39bf3d7be7d17b49f2d7b6b18f4777f57357384e1376a360c0bdc",
+      "size_bytes": 365
+    },
+    {
+      "path": "assets/backend/evidence/openapi-lint.json",
+      "sha256": "9801681f26511c9b773df23b499dd760fb6a51393358258dc18f42d321ca0318",
+      "size_bytes": 70
+    },
+    {
+      "path": "assets/backend/evidence/policy-lint.json",
+      "sha256": "0ef8a54cae984a35c2b64b45f5d975bfe85dbea5ddf86f3b80b4c27d39eb873f",
+      "size_bytes": 337
+    },
+    {
+      "path": "assets/backend/evidence/repository-evidence-verification.json",
+      "sha256": "d3d71af018558ffc5771d201ffe12f060e1257a17ff67ce176209f9c8f94ab42",
+      "size_bytes": 9266
+    },
+    {
+      "path": "assets/backend/evidence/rls-tests.txt",
+      "sha256": "362b455bdbf5322f24b0ba084c55e1f3dafbb7a9e5da162674d96b6eaee818ef",
+      "size_bytes": 729
+    },
+    {
+      "path": "assets/backend/keycloak/runtime-evidence.json",
+      "sha256": "460e49538d89310f0a91d0f3ed935f0fe1181158d388a08fea89321efb5acddf",
+      "size_bytes": 4009
+    },
+    {
+      "path": "assets/backend/reference-service/evidence/build.txt",
+      "sha256": "6f049392110e19813681d521b62941ffc0c65f11449121b7e3c863c0968725a7",
+      "size_bytes": 68
+    },
+    {
+      "path": "assets/backend/reference-service/evidence/npm-audit.json",
+      "sha256": "f4aee60efed39bf3d7be7d17b49f2d7b6b18f4777f57357384e1376a360c0bdc",
+      "size_bytes": 365
+    },
+    {
+      "path": "assets/backend/reference-service/evidence/vitest.txt",
+      "sha256": "b55cefa97734fe89d0a695767aa9db5ac1165aab12e467f623494da5958b4d02",
+      "size_bytes": 912
+    },
+    {
+      "path": "assets/backend/reference-service/test/helpers.ts",
+      "sha256": "9ef830c2ea8519be4a38f589c40ea0539aac24c54dfb941724746f2509f54a4c",
+      "size_bytes": 3643
+    },
+    {
+      "path": "assets/backend/reference-service/test/jwt-verifier.spec.ts",
+      "sha256": "f17c11ef7ad7fc366876c4b7dc057a223e91f14b1824da6ef4c8eeb519c7254f",
+      "size_bytes": 3354
+    },
+    {
+      "path": "assets/backend/reference-service/vitest.config.mts",
+      "sha256": "ac608aa0d85a632b14f0cc81c133e579b9163194d893efea577267d27e34c61e",
+      "size_bytes": 527
+    },
+    {
+      "path": "assets/backend/reference-sql/evidence/rls-tests.txt",
+      "sha256": "362b455bdbf5322f24b0ba084c55e1f3dafbb7a9e5da162674d96b6eaee818ef",
+      "size_bytes": 729
+    },
+    {
+      "path": "assets/source-archives/gfcedip-cycle-001-evidence.skill",
+      "sha256": "d19e0c03a77311f7268f360006216e318858dcf27eef42cadf98ab5f11a9a7f5",
+      "size_bytes": 14271
+    },
+    {
+      "path": "assets/ui-ux/agents/compose-test-engineer.md",
+      "sha256": "c185013a8b4c24475c173affa6c019cea7db636c4afa45d0233024c8f2f8cc1a",
+      "size_bytes": 1694
+    },
+    {
+      "path": "assets/ui-ux/reference-app/app/src/test/kotlin/com/threadline/app/ThreadlineAppTest.kt",
+      "sha256": "2df5bd4a600cf2b2a77cacc70e8b5c7c43efb150041f38bfccd930b0130cc10c",
+      "size_bytes": 3555
+    },
+    {
+      "path": "assets/ui-ux/reference-app/core/data/src/test/kotlin/com/threadline/core/data/FakeMessageRepositoryTest.kt",
+      "sha256": "adaadb390990a997b57fd71dd33238b2330ccce9d986bfcb53692ddcdb3f7add",
+      "size_bytes": 2104
+    },
+    {
+      "path": "assets/ui-ux/reference-app/core/designsystem/src/test/kotlin/com/threadline/core/designsystem/theme/ColorSchemeContrastTest.kt",
+      "sha256": "2660a683185baa2c40b464d0c3f0ca735e103ab42f1c38160d6ca5faee774973",
+      "size_bytes": 5363
+    },
+    {
+      "path": "assets/ui-ux/reference-app/evidence/compose-report.csv",
+      "sha256": "10606fa490a9328b2d8c8a23bacc44dcac2a95a2252964cb67d25e7e2f13cd21",
+      "size_bytes": 183
+    },
+    {
+      "path": "assets/ui-ux/reference-app/evidence/compose-report.txt",
+      "sha256": "482c520ad286262c05a20c191ce43f6915406a679086e50b280737ae24fee23c",
+      "size_bytes": 310
+    },
+    {
+      "path": "assets/ui-ux/reference-app/evidence/final-gradle-run.txt",
+      "sha256": "170754cff78f63c5797ff6f14da5d5cb3f7a818bfbe21603cb0d5802a318374f",
+      "size_bytes": 289
+    },
+    {
+      "path": "assets/ui-ux/reference-app/evidence/lint-summary.txt",
+      "sha256": "21f5315f187ed9ae81eee21ace82768e6e0f53d077bc83c50e52881bb8c76cbf",
+      "size_bytes": 271
+    },
+    {
+      "path": "assets/ui-ux/reference-app/evidence/test-summary.txt",
+      "sha256": "6b3d97d021ddb05b8e6e4f95aaf125e43d7a7a6800e6c16dd15de4e69c5ffc4b",
+      "size_bytes": 436
+    },
+    {
+      "path": "assets/ui-ux/reference-app/feature/inbox/src/test/kotlin/com/threadline/feature/inbox/InboxScreenTest.kt",
+      "sha256": "73f3fdad4fcc3b8c59599da6551501e271c473ba05051c1e4bbb649d6b6652f0",
+      "size_bytes": 9078
+    },
+    {
+      "path": "assets/ui-ux/reference-app/feature/inbox/src/test/kotlin/com/threadline/feature/inbox/InboxScreenshotTest.kt",
+      "sha256": "6426f3b956f65b0f31e890b8441d2321f3170f5f236925c679bc438ad96c9ffe",
+      "size_bytes": 6497
+    },
+    {
+      "path": "assets/ui-ux/reference-app/feature/inbox/src/test/kotlin/com/threadline/feature/inbox/InboxViewModelTest.kt",
+      "sha256": "a053f16666e04994375ea042c6116708063350b5c051d41c87df99aa379d4065",
+      "size_bytes": 4812
+    },
+    {
+      "path": "assets/ui-ux/reference-app/feature/inbox/src/test/kotlin/com/threadline/feature/inbox/MainDispatcherRule.kt",
+      "sha256": "321367f49272460536dc873f3a9cdf0f76909437ad8491c3139be76e0afd0587",
+      "size_bytes": 942
+    },
+    {
+      "path": "assets/ui-ux/templates/feature-module/src/test/kotlin/__packagePath__/MainDispatcherRule.kt.tmpl",
+      "sha256": "aa5fcf240ded6785366085076ae92f3c8ec7f40cc78ce985e7ed78005cabc1f4",
+      "size_bytes": 787
+    },
+    {
+      "path": "assets/ui-ux/templates/feature-module/src/test/kotlin/__packagePath__/__Screen__ScreenTest.kt.tmpl",
+      "sha256": "4494b6378ef4300544972ee0d97388f23bf4e82b658f62447399615cb403d4db",
+      "size_bytes": 1727
+    },
+    {
+      "path": "assets/ui-ux/templates/feature-module/src/test/kotlin/__packagePath__/__Screen__ViewModelTest.kt.tmpl",
+      "sha256": "68543553dceba87b18f8cf4fe831d8de2a603b3b7dca632f786c1b2cdd65fe6e",
+      "size_bytes": 1673
+    },
+    {
+      "path": "assets/ui-ux/tokens/threadline/contrast-report.md",
+      "sha256": "eceb9c99069a053f599f8ead09df71a324d0540dace3610d81233a2dcc7aab31",
+      "size_bytes": 8603
+    },
+    {
+      "path": "references/backend/13-security-testing.md",
+      "sha256": "7037187d3f928430ade8a7c2eff8895b841d1da1e2f630c5fb636c8f9c762783",
+      "size_bytes": 9162
+    },
+    {
+      "path": "references/backend/evidence/README.md",
+      "sha256": "7b1fe35a810fe1d1baf1925249051845e51175bf801acebb6b64a3c277d18109",
+      "size_bytes": 2476
+    },
+    {
+      "path": "references/backend/evidence/backend-baseline.json",
+      "sha256": "c5aaa66f2a71cc7178cc13f92f497cbd28cd0b49fa65afdcfb33be57a8b6aa01",
+      "size_bytes": 995548
+    },
+    {
+      "path": "references/backend/evidence/preservation-audit.json",
+      "sha256": "bd62d84c8266de8d211bc5c13f4b4b5035f59cbb24675054a1b7375701572573",
+      "size_bytes": 7730
+    },
+    {
+      "path": "references/backend/evidence/repository-research-notes.md",
+      "sha256": "dc856ab7c45cc8d04290b39539e5900afe883520e7c21c0a3404e6996133b61c",
+      "size_bytes": 16210
+    },
+    {
+      "path": "references/backend/repositories/evidence.json",
+      "sha256": "498adefebb5d3bad6ab6d09a463ebc69262a3c8882f67e3f50bb992b72b6dd83",
+      "size_bytes": 3979
+    },
+    {
+      "path": "references/source-materials/AI-Agent-Skills-Library-main (1)/AI-Agent-Skills-Library-main/model-specific-skills/claude/code-quality-testing/migrate-to-shoehorn-2.md",
+      "sha256": "b59e16c2b38fbe269db65a7cab38960717453fbacef8ff6d808a65e40066f146",
+      "size_bytes": 1308
+    },
+    {
+      "path": "references/source-materials/AI-Agent-Skills-Library-main (1)/AI-Agent-Skills-Library-main/model-specific-skills/claude/code-quality-testing/migrate-to-shoehorn.md",
+      "sha256": "f17f0c675cd1ce378894baf1b3f020389cc3788fbcbaeae23f577ea94d0dd126",
+      "size_bytes": 1428
+    },
+    {
+      "path": "references/source-materials/AI-Agent-Skills-Library-main (1)/AI-Agent-Skills-Library-main/model-specific-skills/claude/code-quality-testing/tdd-2.md",
+      "sha256": "96d85de6f901fb38e62a6e7251eaf90aa7fb13550d098834c2187b4621554c7c",
+      "size_bytes": 1214
+    },
+    {
+      "path": "references/source-materials/AI-Agent-Skills-Library-main (1)/AI-Agent-Skills-Library-main/model-specific-skills/claude/code-quality-testing/tdd.md",
+      "sha256": "b82888e2815b5295f5d25e4c561a66f9c55ff0207ac105c9d1f2434fb5c65fc9",
+      "size_bytes": 1362
+    },
+    {
+      "path": "references/source-materials/AI-Agent-Skills-Library-main (1)/AI-Agent-Skills-Library-main/model-specific-skills/glm/code-quality-testing/migrate-to-shoehorn-2.md",
+      "sha256": "ad76232592d384b1c55fb68d7f4ffdb9f30c6c3dc30d246561b22266ac3f72f6",
+      "size_bytes": 868
+    },
+    {
+      "path": "references/source-materials/AI-Agent-Skills-Library-main (1)/AI-Agent-Skills-Library-main/model-specific-skills/glm/code-quality-testing/migrate-to-shoehorn.md",
+      "sha256": "5337a0f4ea190843418d5e0134d7f8d92313d3aa5262a1919556477bf9f4b168",
+      "size_bytes": 988
+    },
+    {
+      "path": "references/source-materials/AI-Agent-Skills-Library-main (1)/AI-Agent-Skills-Library-main/model-specific-skills/glm/code-quality-testing/tdd-2.md",
+      "sha256": "27140139cfc6e43621df4003eec83729a50883e6b8e55c6e7d7b1cf27d9cef5b",
+      "size_bytes": 790
+    },
+    {
+      "path": "references/source-materials/AI-Agent-Skills-Library-main (1)/AI-Agent-Skills-Library-main/model-specific-skills/glm/code-quality-testing/tdd.md",
+      "sha256": "3fd62e3a1ba04b7d3ae1c4e77f8814c7a0c225b101378c41db84a997ae64bec6",
+      "size_bytes": 938
+    },
+    {
+      "path": "references/source-materials/AI-Agent-Skills-Library-main (1)/AI-Agent-Skills-Library-main/model-specific-skills/gpt-5-4-and-earlier/code-quality-testing/migrate-to-shoehorn-2.md",
+      "sha256": "c6882cb87e1ed4dff1c660c9eaa74ad7381dfa3f6559392cf367679b5271dae9",
+      "size_bytes": 1247
+    },
+    {
+      "path": "references/source-materials/AI-Agent-Skills-Library-main (1)/AI-Agent-Skills-Library-main/model-specific-skills/gpt-5-4-and-earlier/code-quality-testing/migrate-to-shoehorn.md",
+      "sha256": "cc6bc1bc42a6bcdbda25943602ce95877014734a1baadf6cee975f08922ce734",
+      "size_bytes": 1397
+    },
+    {
+      "path": "references/source-materials/AI-Agent-Skills-Library-main (1)/AI-Agent-Skills-Library-main/model-specific-skills/gpt-5-4-and-earlier/code-quality-testing/tdd-2.md",
+      "sha256": "8802cbf940ab91b4b7964555407fc2e720bf0ffa48fdc8e4d12db7412586415a",
+      "size_bytes": 1137
+    },
+    {
+      "path": "references/source-materials/AI-Agent-Skills-Library-main (1)/AI-Agent-Skills-Library-main/model-specific-skills/gpt-5-4-and-earlier/code-quality-testing/tdd.md",
+      "sha256": "f02e3b0839a5535c505bd873b6e8f9e7439755c1771cdfb11b10b8e7ecb231f2",
+      "size_bytes": 1322
+    },
+    {
+      "path": "references/source-materials/AI-Agent-Skills-Library-main (1)/AI-Agent-Skills-Library-main/model-specific-skills/gpt-5-5/code-quality-testing/migrate-to-shoehorn-2.md",
+      "sha256": "dfac43dc97a56e526d86560502fc1bef6074c0a83f2a6045b68e4df54b18cf1c",
+      "size_bytes": 951
+    },
+    {
+      "path": "references/source-materials/AI-Agent-Skills-Library-main (1)/AI-Agent-Skills-Library-main/model-specific-skills/gpt-5-5/code-quality-testing/migrate-to-shoehorn.md",
+      "sha256": "20927f5616d2afcfe0ca47fd8266f2f9d270d72d8b57f2eb7ed3a9eb4cd4657b",
+      "size_bytes": 1071
+    },
+    {
+      "path": "references/source-materials/AI-Agent-Skills-Library-main (1)/AI-Agent-Skills-Library-main/model-specific-skills/gpt-5-5/code-quality-testing/tdd-2.md",
+      "sha256": "80cc4cb7ab8b1717799f20b3cf6b24d4931e1ae7cc78067274fd86b1ed124a9d",
+      "size_bytes": 873
+    },
+    {
+      "path": "references/source-materials/AI-Agent-Skills-Library-main (1)/AI-Agent-Skills-Library-main/model-specific-skills/gpt-5-5/code-quality-testing/tdd.md",
+      "sha256": "4c7c6c249344730051616ab95dd10d0f32980b4d2bc73c08299ccb29c30264ef",
+      "size_bytes": 1021
+    },
+    {
+      "path": "references/source-materials/AI-Agent-Skills-Library-main (1)/AI-Agent-Skills-Library-main/organized-skills/code-quality-testing/README.md",
+      "sha256": "188aa8da4528869b6a1bca506a5a09203d9e597f3dcd5150148fc19f68ae9e64",
+      "size_bytes": 7367
+    },
+    {
+      "path": "references/source-materials/AI-Agent-Skills-Library-main (1)/AI-Agent-Skills-Library-main/organized-skills/code-quality-testing/diagnosing-bugs/SKILL.md",
+      "sha256": "7a0779480f323a66d109404646bcc1a14bf0232b45b3e3ea93b652a035718acb",
+      "size_bytes": 8536
+    },
+    {
+      "path": "references/source-materials/AI-Agent-Skills-Library-main (1)/AI-Agent-Skills-Library-main/organized-skills/code-quality-testing/git-guardrails-claude-code/SKILL.md",
+      "sha256": "03c4de7613c712aea336d64c467ea3ed14be2cbd52345925fe949c75c01c29f7",
+      "size_bytes": 2312
+    },
+    {
+      "path": "references/source-materials/AI-Agent-Skills-Library-main (1)/AI-Agent-Skills-Library-main/organized-skills/code-quality-testing/mattpocock-skills/skills/deprecated/request-refactor-plan/SKILL.md",
+      "sha256": "d59de4ba6cc1fe2dd267e8b9b5a1fd88e3e739e2130bc9dd78061d2a072830b8",
+      "size_bytes": 2711
+    },
+    {
+      "path": "references/source-materials/AI-Agent-Skills-Library-main (1)/AI-Agent-Skills-Library-main/organized-skills/code-quality-testing/mattpocock-skills/skills/engineering/tdd/README.md",
+      "sha256": "3543f60aca2e379832cd0d7e3dffa77d13291815468d4d9aef455880e3627584",
+      "size_bytes": 2293
+    },
+    {
+      "path": "references/source-materials/AI-Agent-Skills-Library-main (1)/AI-Agent-Skills-Library-main/organized-skills/code-quality-testing/mattpocock-skills/skills/engineering/tdd/SKILL.md",
+      "sha256": "13722957277ed4960061a2d254a0ed7d86f95693e88b40d1c68307e7fdc98287",
+      "size_bytes": 4345
+    },
+    {
+      "path": "references/source-materials/AI-Agent-Skills-Library-main (1)/AI-Agent-Skills-Library-main/organized-skills/code-quality-testing/mattpocock-skills/skills/engineering/tdd/mocking.md",
+      "sha256": "3ceb807fdf4a47d6a93d4d9a891e5ba6d362a6247bd08adc451feebfc17361ef",
+      "size_bytes": 1481
+    },
+    {
+      "path": "references/source-materials/AI-Agent-Skills-Library-main (1)/AI-Agent-Skills-Library-main/organized-skills/code-quality-testing/mattpocock-skills/skills/engineering/tdd/tests.md",
+      "sha256": "e12182f5c4c6a844b7c6ab4b8d2623b642aaaae5460fe58ed087efd4f3d5fb8a",
+      "size_bytes": 1640
+    },
+    {
+      "path": "references/source-materials/AI-Agent-Skills-Library-main (1)/AI-Agent-Skills-Library-main/organized-skills/code-quality-testing/mattpocock-skills/skills/in-progress/review/SKILL.md",
+      "sha256": "0f1c3edf07b730ae7644c68d716faaa43be0fd81a27c06e13baf6b55712e7edb",
+      "size_bytes": 4014
+    },
+    {
+      "path": "references/source-materials/AI-Agent-Skills-Library-main (1)/AI-Agent-Skills-Library-main/organized-skills/code-quality-testing/mattpocock-skills/skills/misc/migrate-to-shoehorn/README.md",
+      "sha256": "6646a98b73013216232f00b20b1bd421f5e6f6f9e0797e752bc6ff35b130fd7f",
+      "size_bytes": 2492
+    },
+    {
+      "path": "references/source-materials/AI-Agent-Skills-Library-main (1)/AI-Agent-Skills-Library-main/organized-skills/code-quality-testing/mattpocock-skills/skills/misc/migrate-to-shoehorn/SKILL.md",
+      "sha256": "de4da4c11d924fac79c924b2ee3d2db4a5cb98386eb490a599119463d036ae72",
+      "size_bytes": 2795
+    },
+    {
+      "path": "references/source-materials/AI-Agent-Skills-Library-main (1)/AI-Agent-Skills-Library-main/organized-skills/code-quality-testing/mattpocock-skills/skills/misc/setup-pre-commit/SKILL.md",
+      "sha256": "872f4037cb7e6e0e340d4175c086550072959925dffc87b160d1a30dc9f63bbd",
+      "size_bytes": 2261
+    },
+    {
+      "path": "references/source-materials/AI-Agent-Skills-Library-main (1)/AI-Agent-Skills-Library-main/organized-skills/code-quality-testing/migrate-to-shoehorn/README.md",
+      "sha256": "16212b39f09ce5b3c728dd2872f758d3b8f1bd3d8ca27259c73a6e58e7441c50",
+      "size_bytes": 2342
+    },
+    {
+      "path": "references/source-materials/AI-Agent-Skills-Library-main (1)/AI-Agent-Skills-Library-main/organized-skills/code-quality-testing/tdd/README.md",
+      "sha256": "574b5246b98c8ee56dde68ac825372d77b9899d6e4b321ff41de7b60201a5b74",
+      "size_bytes": 2108
+    },
+    {
+      "path": "references/source-materials/AI-Agent-Skills-Library-main (1)/AI-Agent-Skills-Library-main/organized-skills/engineering-workflows/improve-codebase-architecture/HTML-REPORT.md",
+      "sha256": "0b0936104158abeef7246ff6cbabefa4dc055f17589f2833f2d93001421910a1",
+      "size_bytes": 6685
+    },
+    {
+      "path": "references/source-materials/AI-Agent-Skills-Library-main (1)/AI-Agent-Skills-Library-main/organized-skills/frontend-ui-design/ui-styling/scripts/tests/test_shadcn_add.py",
+      "sha256": "4012b1efe1e51a5dcf31078b0d9069f92cfe2045e9a35dd52fdd4631b1815150",
+      "size_bytes": 9920
+    },
+    {
+      "path": "references/source-materials/AI-Agent-Skills-Library-main (1)/AI-Agent-Skills-Library-main/organized-skills/frontend-ui-design/ui-styling/scripts/tests/test_tailwind_config_gen.py",
+      "sha256": "2a8b7b3e8b9ff081532551f2168dd08a8471e71c17747ae8d6026e1273068dc8",
+      "size_bytes": 12158
+    },
+    {
+      "path": "references/source-materials/AI-Agent-Skills-Library-main (1)/AI-Agent-Skills-Library-main/organized-skills/product-planning-issues/.system/openai-docs/scripts/resolve-latest-model-info.js",
+      "sha256": "3fc420a12ab1a344ac49b852138f599d01e3ac561ec86426ba161f42a03d3e52",
+      "size_bytes": 3463
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/report.json",
+      "sha256": "b351c7f790813d1f150b592c72ec4b3891832ff8a52055d2eb8abd8a6903340a",
+      "size_bytes": 18548
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/ai-agent-engineering/a2a-protocol/scripts/a2a_roundtrip_test.py",
+      "sha256": "b16447abf63713bf062c29118dd412cc319a8956dae29ab14ee5ef7b96945e92",
+      "size_bytes": 23050
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/code-quality/clean-pro-review-gates/references/test-review-gate.md",
+      "sha256": "ad56617ebbc2efe853748c590c5aa10706b6d723d92259738cd9affbe1bfc44e",
+      "size_bytes": 4449
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/compliance-legal/ai-governance-iso-42001/scripts/evidence_pack.py",
+      "sha256": "bd08c028c8eec50ebf5075bec6987bd55deb1e093d593175eeba1ff77a64866f",
+      "size_bytes": 12050
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/data/dbt-data-transformation/scripts/dbt-test-runner.sh",
+      "sha256": "27e6f92f9af3dd5e392d60d1219eb848b951fbfd24195245af0f80ed02aaed63",
+      "size_bytes": 11234
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/development/nodejs-development/references/improvement-report.md",
+      "sha256": "cb0ee4ab1a8b20fc5b451f3d508748ec0d0cc24f4624a77dac3bc2596c9d32e4",
+      "size_bytes": 3313
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/frontend/ui-verification/references/exploratory-test.md",
+      "sha256": "1370367271fe7d4fff4c37ce83c4ed90881439ca634c65bc32d12aea832b470c",
+      "size_bytes": 4883
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/agent-evaluation/CHANGELOG.md",
+      "sha256": "c7f6577c5aa048930260e036862ae4e7e8ff97ca5d74b2321a4836b9fed1620b",
+      "size_bytes": 3151
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/agent-evaluation/SKILL.md",
+      "sha256": "6520b3a545b6addec6c3ae34a68613591d48293c7f0e810a2b56af70821630c8",
+      "size_bytes": 26274
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/agent-evaluation/evals/evals.json",
+      "sha256": "93eb09a7a6532c6a5e0ca324c036a45a49575dedcc059e440db40ca57bf89026",
+      "size_bytes": 4447
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/agent-evaluation/references/evaluation-metrics.md",
+      "sha256": "690528508a1a387bbc981ac640e0f1e9809dd39e800e4cb21f137d9202aebcc4",
+      "size_bytes": 4344
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/agent-evaluation/references/judge-design.md",
+      "sha256": "0789c0136a3ef3ec4916e832fad504fe29ffd654a922d3c55431a11c0d0e7f4c",
+      "size_bytes": 4671
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/agent-evaluation/references/tooling.md",
+      "sha256": "c5d9434a509ad2ac3c7f5bd9c982acb9e80ed33c6136f9928cbee120a644f1c9",
+      "size_bytes": 7273
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/agent-evaluation/scripts/eval_gate.py",
+      "sha256": "7ab4718f37d61db9e3b6fb46e933f438151e0a94a168780393d0932eb41315c0",
+      "size_bytes": 7491
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/agent-simulation-testing/CHANGELOG.md",
+      "sha256": "8ceee72885dd35f4a52f53b1e2f493f73ff6ecc2b84be9eb1b1648366eea05db",
+      "size_bytes": 1904
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/agent-simulation-testing/SKILL.md",
+      "sha256": "945534adb9fd34a4462448c9653e1f542fffd6458e11bd69ae9bcf601c99ea12",
+      "size_bytes": 20163
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/agent-simulation-testing/evals/evals.json",
+      "sha256": "f2d0c43b3d6a8c6d3ca283433fe41747ff82b0c9ac931c53be0329bb44945998",
+      "size_bytes": 5593
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/agent-simulation-testing/references/simulation-testing-guide.md",
+      "sha256": "b484f0f01f18b7635f8000add8b1d10cd1e7af2173958147e08d96fa551167fa",
+      "size_bytes": 10986
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/agent-simulation-testing/scripts/check_trajectories.py",
+      "sha256": "bd3abfabd61e38da29d971ab067be769a736b4e05742f3b18a8c9ebc375a1615",
+      "size_bytes": 6603
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/agent-simulation-testing/scripts/fixtures/suite.json",
+      "sha256": "7c43ab1325f8c6f48faaad90fc403de535996714e58bfd42fd18785c749ba092",
+      "size_bytes": 1846
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/agent-simulation-testing/scripts/simulate_conversation.py",
+      "sha256": "acf8bdceea031daf55117476ce7389e456ab689760b1c489218a21381714ee20",
+      "size_bytes": 18874
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/browser-automation/SKILL.md",
+      "sha256": "1ea5068e4fadc978f718546e5839cf4c6038f447115bdfbd06fbe93e8d433ee2",
+      "size_bytes": 23806
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/browser-automation/evals/evals.json",
+      "sha256": "9874fbf7b88f8941f7892cbf89979e24e8171709116f3fd53e233e6471288c7b",
+      "size_bytes": 5047
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/browser-automation/references/browser-testing-workflows.md",
+      "sha256": "e2564acd938100ed59ef9dccc61d94ed0170bef799af97ca5a2714cfe944386e",
+      "size_bytes": 23695
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/browser-automation/references/playwright-patterns.md",
+      "sha256": "133784c0fbd631920866d30ff66e81afa2f1a042985f46bd16defbb50faead51",
+      "size_bytes": 12425
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/browser-automation/scripts/playwright_setup.py",
+      "sha256": "cac5b270aadc16b23e452706e24191495a8da9381d8147fc537e621e2e01c56b",
+      "size_bytes": 8276
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/browser-testing-with-devtools/CHANGELOG.md",
+      "sha256": "4d3c1b69bdbdd76d578307cf5f86da7a54b501ceb4011ab76b605f13772f3a85",
+      "size_bytes": 377
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/browser-testing-with-devtools/SKILL.md",
+      "sha256": "3bd70783fee997d31c12ee80cd858d50624b19ee51cda3e3dd338d8bb47d652c",
+      "size_bytes": 9667
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/browser-testing-with-devtools/evals/evals.json",
+      "sha256": "488b57929ab53776e3bb8b5568773c4490ebb71194de483c2e13e405142c86f8",
+      "size_bytes": 2609
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/contract-testing/CHANGELOG.md",
+      "sha256": "987b55bc38f9a2ce98dcb78c52926df3f24a70f8130cf5c2d462f5bdaaa7a2d5",
+      "size_bytes": 2320
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/contract-testing/SKILL.md",
+      "sha256": "8ef4ea812fe96fd63239251df69261e06701dbfcfd38931fd0c1322763e167da",
+      "size_bytes": 23812
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/contract-testing/evals/evals.json",
+      "sha256": "18ea9104d425bc6d27cde005702cca263db1eaafef1376089edeb624e19c3a50",
+      "size_bytes": 2247
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/contract-testing/references/sources.md",
+      "sha256": "1d318d7264c017ad9ca1d28a8ee8b9cc6112c421daae7da63e02d882d45918ee",
+      "size_bytes": 5272
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/contract-testing/scripts/pact_ci_gate.sh",
+      "sha256": "4779d23f55ac3d7e1967638ff9c3ec6b19ac03f2efbfbc2b93e52c6e802b5c19",
+      "size_bytes": 2537
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/performance-testing/CHANGELOG.md",
+      "sha256": "4b13071e45f915a1080b742287ed5c2c4d21dfcaad276ffda58f406e5ab41cfb",
+      "size_bytes": 2312
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/performance-testing/SKILL.md",
+      "sha256": "d7961bcc9f5156d25e392985ff20818bb666a9148593dc0c6b6b72301600fa92",
+      "size_bytes": 20035
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/performance-testing/evals/evals.json",
+      "sha256": "3d75adb65c33f7fed2afaa4b6dd13c3d3f1bdc6facfc4106b7bc36835982e6fc",
+      "size_bytes": 2946
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/performance-testing/references/sources.md",
+      "sha256": "d3c695a004cff00c5d1224f5093e566774fd95a4c8b9bc439c5609a3755989b2",
+      "size_bytes": 4356
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/performance-testing/scripts/k6-helpers.js",
+      "sha256": "868a87036b53794fa139d5b4db9a2c5eb41f88c138921f32ced42039b7bc5d9e",
+      "size_bytes": 4118
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/playwright-e2e-testing/CHANGELOG.md",
+      "sha256": "6d4dacbd433982b6aaed84601c5c35382b3d882c9a7d488eae7b66ce5b8793b0",
+      "size_bytes": 2281
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/playwright-e2e-testing/SKILL.md",
+      "sha256": "cb165a8eab3545b786a5fe6803eb304f673d0dc65564763a0bf66026e4c49ee2",
+      "size_bytes": 23971
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/playwright-e2e-testing/evals/evals.json",
+      "sha256": "d09cac32fc6d2c80208bcd58eb9744911fcbeb5a3f5b24cae44c3b7a390dfbcd",
+      "size_bytes": 5449
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/playwright-e2e-testing/references/ci-cd-patterns.md",
+      "sha256": "bcb30ac555cfabed576fe30c6bde3744017bff4598cd26ee9c2102f5173ad778",
+      "size_bytes": 2559
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/playwright-e2e-testing/references/locator-strategies.md",
+      "sha256": "b5f0a56d64bf5af0840ac5d6f18ecd0b269f3870f90cdf5053fe29eb313c7ee5",
+      "size_bytes": 3084
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/playwright-e2e-testing/references/testing-types-matrix.md",
+      "sha256": "4b48d12db163615002e7602ef2d660298788a33d74a4edff5a65d465893f5f19",
+      "size_bytes": 3278
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/playwright-e2e-testing/scripts/flake-detector.sh",
+      "sha256": "4600de769a4d2c101a02b6816d1b534f525387d7d11b1b552736586eaaf73385",
+      "size_bytes": 2050
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/playwright-e2e-testing/scripts/generate-auth-profile.ts",
+      "sha256": "0fd39e45c65ef3db635d1e5c4e719f94deb2ed9aa94fce45df6124afebfe26d1",
+      "size_bytes": 3471
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/playwright-e2e-testing/scripts/validate-playwright-setup.sh",
+      "sha256": "6e3ebd48289bc000bd1be4f8f3b4eaaa2ccac7a4f6a7722c6c21c1d57d6a179c",
+      "size_bytes": 2204
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/test-driven-development/CHANGELOG.md",
+      "sha256": "0bc291d6b02f3c5385fe936450620472febd383f215ebabea5dff3ccead7cdb2",
+      "size_bytes": 406
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/test-driven-development/SKILL.md",
+      "sha256": "8005e4dc2612d3ae7194a01f9b26bc515d2cebc9211094255660db45da7c3d4f",
+      "size_bytes": 14498
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (7)/agent-skills-main/skills/qa-testing/test-driven-development/evals/evals.json",
+      "sha256": "800be7f800689acb67e298698c5c9cfe0ffdedf03d4cd5478b8eb639f892a778",
+      "size_bytes": 2231
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (8)/Agent-Skills-main/skills/data-analytics/report-generator/SKILL.md",
+      "sha256": "e35a6d2c14f61c7d24322bfd7f8d6746a1ac76f22967b3d921636b460e585048",
+      "size_bytes": 4254
+    },
+    {
+      "path": "references/source-materials/agent-skills-main (8)/Agent-Skills-main/skills/security/penetration-test-planner/SKILL.md",
+      "sha256": "0343a13fa8046bb183df20dadd0a8a7249e0ead938f3fc31d61a8d942caf5d6a",
+      "size_bytes": 4445
+    },
+    {
+      "path": "references/source-materials/android-saas-fullstack-3.3.0-additive (1)/AUDIT-REPORT.md",
+      "sha256": "0094f91e42edab5df10a6eaf43bff4d4d886bfdc5c58999c7368af1b7f8982e2",
+      "size_bytes": 6262
+    },
+    {
+      "path": "references/source-materials/android-saas-fullstack-3.3.0-additive (1)/FINAL-REPORT.md",
+      "sha256": "95c7b26862bb562d931c271a26a1e85c9f45b102b9727524e172079f8e1681eb",
+      "size_bytes": 4558
+    },
+    {
+      "path": "references/source-materials/android-saas-fullstack-3.3.0-additive (1)/REPORT.md",
+      "sha256": "252cbfcd0605d04df98c3ec129ebd65c2f6dfad70abf449e0c384fa85bd4a0db",
+      "size_bytes": 2972
+    },
+    {
+      "path": "references/source-materials/android-saas-fullstack-3.3.0-additive (1)/RESEARCH-REPORT.md",
+      "sha256": "0321dd63dea8dfb9395ed9d8b37e9c3323d9baac14fe9ecad7df00dd94b6f935",
+      "size_bytes": 5104
+    },
+    {
+      "path": "references/source-materials/android-saas-fullstack-3.3.0-additive (1)/agents/testing-release.md",
+      "sha256": "642818b2856685ebac2992f608f17aee7e0e308dfac0faed0713f1959e4c7e23",
+      "size_bytes": 629
+    },
+    {
+      "path": "references/source-materials/android-saas-fullstack-3.3.0-additive (1)/eval-report.json",
+      "sha256": "94f58534f2e6c4c704bdaf9359b6d01e56d814b8688cbc66d5e9ca6c597c0c65",
+      "size_bytes": 2810
+    },
+    {
+      "path": "references/source-materials/android-saas-fullstack-3.3.0-additive (1)/evals/eval-report.json",
+      "sha256": "e0bcbe117d7253f311cc5105f3907d4cf3d65934d8bbeed2d4956ca5cc77fe1e",
+      "size_bytes": 2849
+    },
+    {
+      "path": "references/source-materials/android-saas-fullstack-3.3.0-additive (1)/gate-report.json",
+      "sha256": "ee997b5847b19f606ed5db9949e11d55f1c4b1c1a314bb4948df349513485cd2",
+      "size_bytes": 814
+    },
+    {
+      "path": "references/source-materials/android-saas-fullstack-3.3.0-additive (1)/phase-7-validation.md",
+      "sha256": "31e0b4f04b06ade1f0d07d9073c80ef211923e4a27fa67879d6318dd390e1a52",
+      "size_bytes": 194
+    },
+    {
+      "path": "references/source-materials/android-saas-fullstack-3.3.0-additive (1)/references/backend-repository-evidence.md",
+      "sha256": "074e3b9278fa0aebeb8d73f89f38dc145097379f561bbac2d1153d678e8fd7ba",
+      "size_bytes": 13206
+    },
+    {
+      "path": "references/source-materials/android-saas-fullstack-3.3.0-additive (1)/references/capability-evidence-registry.md",
+      "sha256": "843aeabf3d419464a133d1bda2a52b582bd2c357c4eab20de5bc44357db88b29",
+      "size_bytes": 1075
+    },
+    {
+      "path": "references/source-materials/android-saas-fullstack-3.3.0-additive (1)/scripts/test_backend_extension.py",
+      "sha256": "ab9dc478d32ce8b850676281bb486b02c2acc0daae181716aa5c118474e80426",
+      "size_bytes": 2785
+    },
+    {
+      "path": "references/source-materials/android-saas-fullstack-3.3.0-additive (1)/skills/testing-qa/SKILL.md",
+      "sha256": "a60b8bb528dec96849b9b1c027acec55039c2ca0f4d9b2f60d1f51b66bc24e51",
+      "size_bytes": 762
+    },
+    {
+      "path": "references/source-materials/android-saas-fullstack-3.3.0-additive (1)/vendor/curated/better-design/better-design/references/validation.md",
+      "sha256": "0ac14cb7784f2c1b20e2c6efb57eed693760d251d0e39f51fcedaeae86f711ef",
+      "size_bytes": 11162
+    },
+    {
+      "path": "references/source-materials/android-saas-fullstack-3.3.0-additive (1)/vendor/curated/better-design/better-design/scripts/test_validate_design.py",
+      "sha256": "732bb4e6aa861ed80449e9f822d3ee6c6cb8b81e81c3107482f8a7fcf7c614ae",
+      "size_bytes": 29081
+    },
+    {
+      "path": "references/source-materials/android-saas-fullstack-3.3.0-additive (1)/vendor/curated/cuellar-design/accessibility-audit/references/testing-tools-and-techniques.md",
+      "sha256": "6436b9a42c2bde7682233a5f3ea9f6c55b1402b7d50ed0b21aa8deb1e6d2c364",
+      "size_bytes": 14221
+    },
+    {
+      "path": "references/source-materials/android-saas-fullstack-3.3.0-additive (1)/vendor/curated/cuellar-design/accessibility-audit/templates/audit-report-template.md",
+      "sha256": "500e30a10465ea9c6818ef9dbd6dcaea1a603341428f45c75ba6e05acad3d014",
+      "size_bytes": 5472
+    },
+    {
+      "path": "references/source-materials/android-saas-fullstack-3.3.0-additive (1)/vendor/curated/ui-ux-pro-max/ui-ux-pro-max/scripts/tests/fixtures/relevance-baseline.json",
+      "sha256": "0df200fc54c1cb97a52d6775e7f501509163cea8f8b73fd7268429bc1f835afe",
+      "size_bytes": 89426
+    },
+    {
+      "path": "references/source-materials/android-saas-fullstack-3.3.0-additive (1)/vendor/curated/ui-ux-pro-max/ui-ux-pro-max/scripts/tests/fixtures/relevance-cases.json",
+      "sha256": "eb2b79b3a3135089ce86af5d818c275e0098f2f6c717f006b9b1d3829cb40079",
+      "size_bytes": 57756
+    },
+    {
+      "path": "references/source-materials/android-saas-fullstack-3.3.0-additive (1)/vendor/curated/ui-ux-pro-max/ui-ux-pro-max/scripts/tests/test_catalog_summary_line_endings.py",
+      "sha256": "fa6ff09f0ec2c99013588c77397f5082dddebe8f467e94c5f8378ec9595f4989",
+      "size_bytes": 2947
+    },
+    {
+      "path": "references/source-materials/android-saas-fullstack-3.3.0-additive (1)/vendor/curated/ui-ux-pro-max/ui-ux-pro-max/scripts/tests/test_core.py",
+      "sha256": "d32381207e90207b085c873559b79e548259aa4eb07c19cd951b8a39137d1f17",
+      "size_bytes": 17695
+    },
+    {
+      "path": "references/source-materials/android-saas-fullstack-3.3.0-additive (1)/vendor/curated/ui-ux-pro-max/ui-ux-pro-max/scripts/tests/test_data_contracts.py",
+      "sha256": "6c819a2596520e47f4f459ed6b763fec5fb71e35a8074563f8c35432fc5c9ced",
+      "size_bytes": 19513
+    },
+    {
+      "path": "references/source-materials/android-saas-fullstack-3.3.0-additive (1)/vendor/curated/ui-ux-pro-max/ui-ux-pro-max/scripts/tests/test_design_system_mode.py",
+      "sha256": "63b28529bce7a07721ff58c02d26bdc90fd8154c87e8dc4b069bda6e18029921",
+      "size_bytes": 16326
+    },
+    {
+      "path": "references/source-materials/android-saas-fullstack-3.3.0-additive (1)/vendor/curated/ui-ux-pro-max/ui-ux-pro-max/scripts/tests/test_design_system_preview.py",
+      "sha256": "46b934abfc3eef00a0981276005033efa11b40cad9a7d0c897ca6f1ca7b242e5",
+      "size_bytes": 11813
+    },
+    {
+      "path": "references/source-materials/android-saas-fullstack-3.3.0-additive (1)/vendor/curated/ui-ux-pro-max/ui-ux-pro-max/scripts/tests/test_design_system_tokens.py",
+      "sha256": "a23e0207074079390caf5c4720b8f4c96d8d8c4dac18a448826553fb6561b4f7",
+      "size_bytes": 13259
+    },
+    {
+      "path": "references/source-materials/android-saas-fullstack-3.3.0-additive (1)/vendor/curated/ui-ux-pro-max/ui-ux-pro-max/scripts/tests/test_form_error_handling.py",
+      "sha256": "39ebda1e6d4f01e6d5a80f9143600af2cf78112cbb87c61e62aeb9cd28a29526",
+      "size_bytes": 4045
+    },
+    {
+      "path": "references/source-materials/android-saas-fullstack-3.3.0-additive (1)/vendor/curated/ui-ux-pro-max/ui-ux-pro-max/scripts/tests/test_ime_composition.py",
+      "sha256": "7d4fc32b18ccfca02835a48163c93a36f44f9a794d25aaca888bba0b2127c05e",
+      "size_bytes": 4702
+    },
+    {
+      "path": "references/source-materials/android-saas-fullstack-3.3.0-additive (1)/vendor/curated/ui-ux-pro-max/ui-ux-pro-max/scripts/tests/test_relevance_evaluator.py",
+      "sha256": "2fe56a4d6fe5fff15ff592274b0eeaba925146cefea6c0fa29d8f1b77c9aca1f",
+      "size_bytes": 8430
+    },
+    {
+      "path": "references/source-materials/android-saas-fullstack-3.3.0-additive (1)/vendor/curated/ui-ux-pro-max/ui-ux-pro-max/scripts/tests/test_search_cli_options.py",
+      "sha256": "f02d65ca968b82b43555e0b8bae80a3b70c4983ffd201513303be5fa4b98e82c",
+      "size_bytes": 6468
+    },
+    {
+      "path": "references/source-materials/android-saas-fullstack-3.3.0-additive (1)/vendor/curated/ui-ux-pro-max/ui-ux-pro-max/scripts/tests/test_skill_script_paths.py",
+      "sha256": "7cec24b94be771bc60bc84f8993e614bb16d4047930e1dd3d3bed91628311d44",
+      "size_bytes": 4305
+    },
+    {
+      "path": "references/source-materials/gfcedip-cycle-001-evidence/01-package-sha256.txt",
+      "sha256": "1ad22e76a43c4bbcfec065b2c9116b6fd91917fe0ceb8ccb59851407e9b253d9",
+      "size_bytes": 119
+    },
+    {
+      "path": "references/source-materials/gfcedip-cycle-001-evidence/02-baseline-audits.log",
+      "sha256": "14080de3edf4d978cbc32ce28edf395a86615bfc879f6480499360bbe9120391",
+      "size_bytes": 263
+    },
+    {
+      "path": "references/source-materials/gfcedip-cycle-001-evidence/02-baseline-validation-tests.log",
+      "sha256": "ff44b823a43b77db02be1d7cf94ab3488f52741c9bf3b1824ca7e8f416d378a1",
+      "size_bytes": 1582
+    },
+    {
+      "path": "references/source-materials/gfcedip-cycle-001-evidence/android-toolchain-probe.json",
+      "sha256": "6044c7255fb76941224f4659a467f7abee6faf8754525475747370b4d68fd348",
+      "size_bytes": 630
+    },
+    {
+      "path": "references/source-materials/gfcedip-cycle-001-evidence/artifacts/01-initialization.md",
+      "sha256": "eb202305bef5a15a36fb66f0b0631dab563453509c3f452494c2e35a52a57eb8",
+      "size_bytes": 1157
+    },
+    {
+      "path": "references/source-materials/gfcedip-cycle-001-evidence/artifacts/02-snapshot.json",
+      "sha256": "bbb3a960b1c8aa086d83f576571dcfb57d8da9aa0141ea661717fffe590fff88",
+      "size_bytes": 1069
+    },
+    {
+      "path": "references/source-materials/gfcedip-cycle-001-evidence/artifacts/03-capability-inventory.json",
+      "sha256": "1e7797a6e215382dcf043b98dcb6940cae6792837d5591121a3360973801c4ca",
+      "size_bytes": 5888
+    },
+    {
+      "path": "references/source-materials/gfcedip-cycle-001-evidence/artifacts/04-gap-analysis.md",
+      "sha256": "bb34df615fc847cdafcb51c5e0b5be0609f097d462904e88a3a3623d20f5eb6c",
+      "size_bytes": 2306
+    },
+    {
+      "path": "references/source-materials/gfcedip-cycle-001-evidence/artifacts/05-proposals.json",
+      "sha256": "25ce6ac301a58350b5ec9a59c57288eefa84f0c12b7429b2264bbb5ffc923222",
+      "size_bytes": 2473
+    },
+    {
+      "path": "references/source-materials/gfcedip-cycle-001-evidence/artifacts/06-screening.md",
+      "sha256": "dd6c2f1defec6c14166b23625e4ecc8f662a9329520fb1c1243beb151f5a477f",
+      "size_bytes": 1082
+    },
+    {
+      "path": "references/source-materials/gfcedip-cycle-001-evidence/artifacts/07-approval-request.md",
+      "sha256": "88ca3e75ba0a8fce915a5d32f298d90a985e2e8d98dd3866c8f0a7d839d8753c",
+      "size_bytes": 1512
+    },
+    {
+      "path": "references/source-materials/gfcedip-cycle-001-evidence/artifacts/08-evaluation-and-release-checks.log",
+      "sha256": "da5312cbc3af00bd8f581239c475db4b8df71a9358d96ddbcce9aea292385a89",
+      "size_bytes": 2527
+    },
+    {
+      "path": "references/source-materials/gfcedip-cycle-001-evidence/artifacts/09-final-regression.log",
+      "sha256": "04c94cd479c09539ba0490ad218e4a38ec76f694537c6ed84ebab1d6d1c12d54",
+      "size_bytes": 1649
+    },
+    {
+      "path": "references/source-materials/gfcedip-cycle-001-evidence/artifacts/10-release-report.md",
+      "sha256": "71e26d934b8c5c54cc42262970067a667a30eace474b84e6de0e15d4530f25e8",
+      "size_bytes": 1916
+    },
+    {
+      "path": "references/source-materials/gfcedip-cycle-001-evidence/artifacts/10-release-sha256.txt",
+      "sha256": "2118deb8427e7ab6c05b6415092ef64cd5fa0223fdc9e2711e246221df83abec",
+      "size_bytes": 141
+    },
+    {
+      "path": "references/source-materials/gfcedip-cycle-001-evidence/artifacts/11-final-verification.md",
+      "sha256": "b6757fcb22be773f7fe1a248b1c8d77f3d76e4f8ed3c328fb0a373af7bd2e1f5",
+      "size_bytes": 547
+    },
+    {
+      "path": "references/source-materials/gfcedip-cycle-001-evidence/artifacts/tool-execution-log.md",
+      "sha256": "6afa7144751a052ff7053cb29cf5cfba86848dbb9a9aa6d3f3c8c602dcdad59c",
+      "size_bytes": 865
+    },
+    {
+      "path": "references/source-materials/gfcedip-cycle-001-evidence/final-eval.json",
+      "sha256": "393a1ac635b1ac9092424be47f2692c10f9a3baf49f27b21a4d416a09ded2f60",
+      "size_bytes": 2849
+    },
+    {
+      "path": "references/source-materials/gfcedip-cycle-001-evidence/final-package-sha256.txt",
+      "sha256": "8d30926e2b3416507374303b4da35d159628bc1bd6552c21bf6c0f029a587eb5",
+      "size_bytes": 138
+    },
+    {
+      "path": "references/source-materials/manus-agency-skills-main/manus-agency-skills-main/agency-specialized-data-analytics-reporter/SKILL.md",
+      "sha256": "cfba15a69965105c34144e831885f8fc6bf942eda445d2490cad7ba72a9d3bd9",
+      "size_bytes": 3020
+    },
+    {
+      "path": "references/source-materials/manus-agency-skills-main/manus-agency-skills-main/agency-specialized-report-distribution-agent/SKILL.md",
+      "sha256": "74c66c2043ee4e78ab0acb596e2ac775bbd61638ca890373c8ad6b612ba20847",
+      "size_bytes": 2567
+    },
+    {
+      "path": "references/source-materials/manus-agency-skills-main/manus-agency-skills-main/agency-support-analytics-reporter/SKILL.md",
+      "sha256": "b660da0fc1cc8872fb2f7087e2cd82ca23dd159c78966f41013b2f11be0f1a59",
+      "size_bytes": 15709
+    },
+    {
+      "path": "references/source-materials/manus-agency-skills-main/manus-agency-skills-main/agency-testing-accessibility-auditor/SKILL.md",
+      "sha256": "89398d6277e3660902b3b415f521c53474958103e5cd79de459f5b52a34cfe96",
+      "size_bytes": 15221
+    },
+    {
+      "path": "references/source-materials/manus-agency-skills-main/manus-agency-skills-main/agency-testing-api-tester/SKILL.md",
+      "sha256": "64f55654a427f5f9a03d89616704bc3ba4af23398efe0da106719c11cf1768a0",
+      "size_bytes": 12470
+    },
+    {
+      "path": "references/source-materials/manus-agency-skills-main/manus-agency-skills-main/agency-testing-evidence-collector/SKILL.md",
+      "sha256": "9c775d4c56793e8d2f296a9e9fa6133d50aeae0d4565fc505c180613086d83ce",
+      "size_bytes": 8264
+    },
+    {
+      "path": "references/source-materials/manus-agency-skills-main/manus-agency-skills-main/agency-testing-performance-benchmarker/SKILL.md",
+      "sha256": "598e727d4612046cd07eb8a96437e9afc970d21f021cdd81c5b672776ebc3077",
+      "size_bytes": 12120
+    },
+    {
+      "path": "references/source-materials/manus-agency-skills-main/manus-agency-skills-main/agency-testing-reality-checker/SKILL.md",
+      "sha256": "1dbe98eee7ab35db81cf3bc889970c6aed9c1c2d3ee7326f3d438ff881e35d60",
+      "size_bytes": 10068
+    },
+    {
+      "path": "references/source-materials/manus-agency-skills-main/manus-agency-skills-main/agency-testing-test-results-analyzer/SKILL.md",
+      "sha256": "993516495f2e2691a5b70959149d3e6443b2e6fd15ede88f5b78986cb01732b7",
+      "size_bytes": 14510
+    },
+    {
+      "path": "references/source-materials/manus-agency-skills-main/manus-agency-skills-main/agency-testing-tool-evaluator/SKILL.md",
+      "sha256": "082bf4e33266a25e7a0124fdec362c1388212be90655cfa968a8dce03b815b18",
+      "size_bytes": 17436
+    },
+    {
+      "path": "references/source-materials/manus-agency-skills-main/manus-agency-skills-main/agency-testing-workflow-optimizer/SKILL.md",
+      "sha256": "080e5f8360afb45fba981b535050478e0708a07ed5d5b9e1666064d0728b1325",
+      "size_bytes": 21972
+    },
+    {
+      "path": "references/source-materials/manus-skills-main/manus-skills-main/ios-testflight-github-actions/SKILL.md",
+      "sha256": "1c31976a5c1049897014c76a17125bab9bd803cd6ade12d8d3f5f4897a38d5aa",
+      "size_bytes": 8624
+    },
+    {
+      "path": "references/source-materials/manus-skills-main/manus-skills-main/ios-testflight-github-actions/references/EXECUTION_LOG.md",
+      "sha256": "44ac9687fa25c04a48e9368c14a606f4448990ad1410a0122cd968ff1d208e86",
+      "size_bytes": 8994
+    },
+    {
+      "path": "references/source-materials/manus-skills-main/manus-skills-main/ios-testflight-github-actions/templates/GITHUB_ACTIONS_SETUP.md",
+      "sha256": "e297ce2553259bd5d45955e3c006187f6b5e2b070fa558e3da7a95bdd3990471",
+      "size_bytes": 7398
+    },
+    {
+      "path": "references/source-materials/manus-skills-main/manus-skills-main/ios-testflight-github-actions/templates/expo-testflight-workflow.yml",
+      "sha256": "c95ecc39a395214474fd0ab812f8b5a629e874a8e781317126d1833357e8695d",
+      "size_bytes": 2639
+    },
+    {
+      "path": "references/source-materials/manus-skills-main/manus-skills-main/ios-testflight-github-actions/templates/native-ios-testflight-workflow.yml",
+      "sha256": "eb44703a9ab73d14701c2d8bd043f0a1b886c80c719f30d6244fe7ddc0f6132a",
+      "size_bytes": 2160
+    },
+    {
+      "path": "references/source-materials/manus-skills-main/manus-skills-main/ios-testflight-github-actions/templates/react-native-testflight-workflow.yml",
+      "sha256": "5b186dbd0b00c37f5611c9b2894178f6e23b32a6cac6404008399592bedf2dc2",
+      "size_bytes": 2759
+    },
+    {
+      "path": "references/source-materials/manus-skills-main/manus-skills-main/skills/development-skills/multiplayer-game-builder/scripts/generate_test_suite.py",
+      "sha256": "9a02130a46c61c40ed13e89ab94185122a352f337fba70e0beaa1a989d088476",
+      "size_bytes": 1018
+    },
+    {
+      "path": "references/source-materials/manus-skills-main/manus-skills-main/skills/development-skills/multiplayer-game-builder/templates/test-suite-template.js",
+      "sha256": "693f90de864f8f564af04d9064349c21872eaf4619417b8e31e25801fcf29754",
+      "size_bytes": 206
+    },
+    {
+      "path": "references/source-materials/manus-skills-main/manus-skills-main/skills/development-skills/realistic-ai-persona-builder/references/anti-validation-safeguards.md",
+      "sha256": "e0c9d4191cb612e31bfe74f670ae9c677907a46f4168f7c55c413442efd14b4f",
+      "size_bytes": 7230
+    },
+    {
+      "path": "references/source-materials/manus-skills-main/manus-skills-main/skills/development-skills/realistic-ai-persona-builder/references/testing-methodology.md",
+      "sha256": "00198ee4aeb7b390159a4832920c334d4599b5a1c98ec5ad45256bbadcc6be6e",
+      "size_bytes": 16453
+    },
+    {
+      "path": "references/source-materials/manus-skills-main/manus-skills-main/skills/development-skills/serverless-debugging/references/evidence-checklist.md",
+      "sha256": "9c38a6dda2956155ac6ca3a4a9a5faaa4621aad71ce00b3d063edac5096dc592",
+      "size_bytes": 5079
+    },
+    {
+      "path": "references/source-materials/manus-skills-main/manus-skills-main/skills/integration-skills/mcp-connector-tester/SKILL.md",
+      "sha256": "09fef609fef59881f7b5894cab1c7801371433f2877b7ba2c87259d2ecd440ca",
+      "size_bytes": 7437
+    },
+    {
+      "path": "references/source-materials/manus-skills-main/manus-skills-main/skills/integration-skills/mcp-connector-tester/USAGE.md",
+      "sha256": "91b108f8ef316bb0132feadfeb53e9b46e85416ce43db84b1e71a96717b7b1da",
+      "size_bytes": 5237
+    },
+    {
+      "path": "references/source-materials/manus-skills-main/manus-skills-main/skills/integration-skills/mcp-connector-tester/templates/authentication_guide.md",
+      "sha256": "0c8e76d17bf72283b6c18fb1e7d208221e328d397535e6ff43a398261860cfa4",
+      "size_bytes": 3977
+    },
+    {
+      "path": "references/source-materials/manus-skills-main/manus-skills-main/skills/integration-skills/mcp-connector-tester/templates/connector_overview.md",
+      "sha256": "e6dd68f9efb336e160400992837cd5e1aede14bf8f9427ddc52d17d99579b762",
+      "size_bytes": 4284
+    },
+    {
+      "path": "references/source-materials/manus-skills-main/manus-skills-main/skills/integration-skills/mcp-connector-tester/templates/troubleshooting_guide.md",
+      "sha256": "758803980423a53101fe9c1404f2c7503ea060a92ef669488d9744059db01716",
+      "size_bytes": 7143
+    },
+    {
+      "path": "references/source-materials/manus-skills-main/manus-skills-main/skills/tier1-foundation/testing-framework/SKILL.md",
+      "sha256": "5f495c981e5512fb6a188d04ebca12ddcec38a3c018b3ce8997fd00c172f2f49",
+      "size_bytes": 15095
+    },
+    {
+      "path": "references/source-materials/manus-skills-main/manus-skills-main/skills/tier1-foundation/testing-framework/references/testing_patterns.md",
+      "sha256": "efb0eea3a80e309a73d2efbfb11eeca2ba36b42acf7670eff4385199fbdc750e",
+      "size_bytes": 14111
+    },
+    {
+      "path": "references/source-materials/manus-skills-main/manus-skills-main/skills/tier1-foundation/testing-framework/scripts/generate_tests.py",
+      "sha256": "a5a7593b3b532966d108141d9d6e0420050d1e6f66a74a7e9a0fcb749520cc30",
+      "size_bytes": 9982
+    },
+    {
+      "path": "references/source-materials/manus-skills-main/manus-skills-main/skills/tier1-foundation/testing-framework/templates/playwright_e2e.test.ts",
+      "sha256": "0802151208fe19950d9a05b04f736c4c442a64a4b59a462629d80a2445c3e240",
+      "size_bytes": 8738
+    },
+    {
+      "path": "references/source-materials/manus-skills-main/manus-skills-main/skills/tier1-foundation/testing-framework/templates/vitest_unit.test.ts",
+      "sha256": "254e93e5ece11b0861a81890912353538e37fc4491ff369945084e5e700c01d3",
+      "size_bytes": 6882
+    },
+    {
+      "path": "references/source-materials/manus-skills-main/manus-skills-main/skills/workflow-skills/feature-verification/templates/verification_report_template.md",
+      "sha256": "27f3d2814c909d8316f63c160215768b0b2356e92e55eb2125536a49bcbaa6c5",
+      "size_bytes": 2384
+    },
+    {
+      "path": "references/source-materials/manus-skills-main/manus-skills-main/skills/workflow-skills/systematic-debugging/test-academic.md",
+      "sha256": "fe2ba480d78ac0d686dc025f41c2a32a43d642bf533f91b0c6053a04d35d6486",
+      "size_bytes": 653
+    },
+    {
+      "path": "references/source-materials/manus-skills-main/manus-skills-main/skills/workflow-skills/systematic-debugging/test-pressure-1.md",
+      "sha256": "0b6a915db0054577819834c79be9eb614e97bddba10d73768e1fbe91cfed048a",
+      "size_bytes": 1900
+    },
+    {
+      "path": "references/source-materials/manus-skills-main/manus-skills-main/skills/workflow-skills/systematic-debugging/test-pressure-2.md",
+      "sha256": "b2030aeffba07050e8ad573ddf87486457c4a016a786bb326235bebd856f2016",
+      "size_bytes": 2283
+    },
+    {
+      "path": "references/source-materials/manus-skills-main/manus-skills-main/skills/workflow-skills/systematic-debugging/test-pressure-3.md",
+      "sha256": "96b50a52e2c7989c9cf20fb752c47c1e9a3a70dc362f8f7989f8f5b64dac7708",
+      "size_bytes": 2692
+    },
+    {
+      "path": "references/source-materials/manus-skills-main/manus-skills-main/skills/workflow-skills/systematic-feature-builder/references/testing-strategies.md",
+      "sha256": "d17c2e16a7943f4cff60e1b6dfb50b1fc3988d578b8546e1676eed45559d6430",
+      "size_bytes": 2545
+    },
+    {
+      "path": "references/source-materials/manus-skills-main/manus-skills-main/skills/workflow-skills/test-driven-development/SKILL.md",
+      "sha256": "7dee67b4af6bdccc7a914ca34533184d64592d0f5b23aeae631538168db14994",
+      "size_bytes": 9867
+    },
+    {
+      "path": "references/source-materials/manus-skills-main/manus-skills-main/skills/workflow-skills/test-driven-development/testing-anti-patterns.md",
+      "sha256": "bde453bc258f06543987477c837939afaa774ea2acbd9f308d702fc452bc4283",
+      "size_bytes": 8251
+    },
+    {
+      "path": "references/source-materials/skills-main (11)/skills-main/camera/camerax/references/testing.md",
+      "sha256": "c4ede48673354afcfb6433dfeddec8e741502e3dfd05e3d103dee2e0039ba7a9",
+      "size_bytes": 2605
+    },
+    {
+      "path": "references/source-materials/skills-main (11)/skills-main/device-ai/appfunctions/references/adb-interaction-testing.md",
+      "sha256": "e777be85478ac6eae4c905829410bf7f55c50cb47016a9f89c9cd0277db10d79",
+      "size_bytes": 4248
+    },
+    {
+      "path": "references/source-materials/skills-main (11)/skills-main/identity/restore-credentials/references/android/identity/sign-in/test-restore-credentials.md",
+      "sha256": "1188f2c25ec068e8712edaf09828e632247898d194e7ddbc412f5fef36c59a38",
+      "size_bytes": 9029
+    },
+    {
+      "path": "references/source-materials/skills-main (11)/skills-main/identity/restore-credentials/references/android/studio/preview/backup-restore-testing.md",
+      "sha256": "25d278ee84acc439a7996a9b737a34035690c4750c103ab83e1b0681008505c6",
+      "size_bytes": 33244
+    },
+    {
+      "path": "references/source-materials/skills-main (11)/skills-main/jetpack-compose/adaptive/references/android/studio/preview/compose-screenshot-testing-with-testsuites.md",
+      "sha256": "0761c0c972aa4e995b0ecf43b6d96bc2ff302529500705e6c4aff67fef52de5f",
+      "size_bytes": 7389
+    },
+    {
+      "path": "references/source-materials/skills-main (11)/skills-main/migration/ios-to-android/references/testing-unit-and-compose.md",
+      "sha256": "02689c9574522227ba157155f85da416c79f1277ba1bc24e3635e4091e154852",
+      "size_bytes": 7418
+    },
+    {
+      "path": "references/source-materials/skills-main (11)/skills-main/play/play-policy-insights/resources/compliance_report_template.md",
+      "sha256": "fedf8de0653f5887c2bfb0b6952c5fb8591b2fbfdae8a6c24c152707a79d3d2a",
+      "size_bytes": 3204
+    },
+    {
+      "path": "references/source-materials/skills-main (11)/skills-main/play/play-policy-insights/scripts/generate_report.py",
+      "sha256": "66a3536cf206ab883307c9410ff2154798f1f207b366d6b3ea562b60223c33c7",
+      "size_bytes": 28402
+    },
+    {
+      "path": "references/source-materials/skills-main (11)/skills-main/testing/testing-setup/SKILL.md",
+      "sha256": "c7ffbc1ed901d1c91e1414743d6db81a92dbbbde4b6a193c4246711d5a393021",
+      "size_bytes": 10232
+    },
+    {
+      "path": "references/source-materials/skills-main (11)/skills-main/testing/testing-setup/references/android/develop/ui/compose/testing/common-patterns.md",
+      "sha256": "2b57e8d851542e7a4a61148a7ad896f57b45b9381cbf36f10234976f79a3c147",
+      "size_bytes": 15171
+    },
+    {
+      "path": "references/source-materials/skills-main (11)/skills-main/testing/testing-setup/references/android/studio/preview/compose-screenshot-testing.md",
+      "sha256": "9b2ee46d0cdba5c3f832a3a7755cba7a70d4bfb4a64001beed715521873f6e8d",
+      "size_bytes": 12988
+    },
+    {
+      "path": "references/source-materials/skills-main (11)/skills-main/testing/testing-setup/references/android/training/dependency-injection/hilt-testing.md",
+      "sha256": "5e774a6ab09c0f469b4712ea8c468402b38dd4a19dce9570bacc49ad9af9c814",
+      "size_bytes": 14864
+    },
+    {
+      "path": "references/source-materials/skills-main (11)/skills-main/wear/wear-widgets/references/previews-and-testing.md",
+      "sha256": "3c3ea51bfc53dc722a34f15c7e0145d52ed9b445a5699aa2f304faa5b6eaca08",
+      "size_bytes": 5569
+    },
+    {
+      "path": "references/ui-ux/10-testing.md",
+      "sha256": "cd756cd1e65c5667fc41d63861955c63c1aff771b4d79faaa387b28379a6d773",
+      "size_bytes": 6919
+    },
+    {
+      "path": "references/ui-ux/13-repository-evidence.md",
+      "sha256": "f02738e4151fb02bc23706f26f4a8552c4b2e5942c2bcab535d24acb80b4e779",
+      "size_bytes": 8307
+    },
+    {
+      "path": "scripts/backend/verify_repository_evidence.py",
+      "sha256": "2a88ce4ca726d972cb957544e8421043ef9d8ec37dbe5ba567176596ceff7cd5",
+      "size_bytes": 3891
+    },
+    {
+      "path": "tests/backend/test_backend_tools.py",
+      "sha256": "4bd00f130024c903f1a162b2e6e9f88ba4e1b273e9ea954ab3ee73ff00672f99",
+      "size_bytes": 9966
+    },
+    {
+      "path": "tests/test_ui_ux_tooling.py",
+      "sha256": "3e78ac63ea9a5aaeb6c0400f4e73bad6e3dad563f0930bb36773ffc39632a048",
+      "size_bytes": 7176
+    }
+  ],
+  "notes": [
+    "Evidence files are recorded as claims/artifacts; no project tests were executed during static intake."
+  ],
+  "schema_version": "1.0"
+}

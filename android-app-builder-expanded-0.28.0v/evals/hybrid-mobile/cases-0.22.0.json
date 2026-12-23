@@ -1,0 +1,31 @@
+{
+  "version": "0.22.0",
+  "capability": "independent-technical-verification",
+  "cases": [
+    {
+      "id": "verified-artifact-sbom-components-signature-ready",
+      "fixture": "templates/hybrid-mobile/independent-verification.example.json",
+      "expect": "READY"
+    },
+    {
+      "id": "changed-artifact-blocked",
+      "mutation": "change artifact bytes without updating declared digest",
+      "expect": "BLOCKED"
+    },
+    {
+      "id": "changed-component-declaration-blocked",
+      "mutation": "change component path or digest without matching SBOM and ZIP member",
+      "expect": "BLOCKED"
+    },
+    {
+      "id": "changed-signature-bytes-blocked",
+      "mutation": "append or alter detached signature bytes",
+      "expect": "BLOCKED"
+    },
+    {
+      "id": "missing-public-key-or-file-blocked",
+      "mutation": "remove public key, SBOM, signature, artifact, or declared ZIP component",
+      "expect": "BLOCKED"
+    }
+  ]
+}

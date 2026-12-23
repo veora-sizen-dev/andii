@@ -1,0 +1,12 @@
+{
+  "version":2,
+  "suite":"0.9.0-audit",
+  "description":"Offline checks for the 0.9.0 evidence boundary and additive package construction; does not claim Android runtime or Play compliance.",
+  "cases":[
+    {"id":"AUD09-001","title":"Claim statuses are explicit","checks":["CLAIM-LEDGER-0.9.0.json parses","every claim uses one allowed evidence class","score.status is not-calculated"]},
+    {"id":"AUD09-002","title":"P0 gaps remain open","checks":["G-01 through G-04 exist","each has closure evidence","none is runtime-verified in ledger"]},
+    {"id":"AUD09-003","title":"Scoped research is traceable","checks":["Agent Skills, Scorecard, OSV-Scanner, Syft and Trivy URLs appear in GAP-MATRIX and decision register","tool roles are not conflated"]},
+    {"id":"AUD09-004","title":"Selective retrieval boundary is recorded","checks":["embedded archives are opaque","no broad SDK install or expensive build is claimed"]},
+    {"id":"AUD09-005","title":"Preservation is additive","checks":["every input ZIP member remains byte-identical in output except declared manifest/continuity files","new audit members are allowed"]}
+  ]
+}

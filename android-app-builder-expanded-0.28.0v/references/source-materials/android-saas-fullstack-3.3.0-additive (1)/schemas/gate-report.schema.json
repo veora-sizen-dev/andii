@@ -1,0 +1,19 @@
+{
+  "properties": {
+    "checks": {
+      "type": "array"
+    },
+    "evidence": {
+      "type": "array"
+    },
+    "status": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "status",
+    "checks",
+    "evidence"
+  ],
+  "type": "object"
+}

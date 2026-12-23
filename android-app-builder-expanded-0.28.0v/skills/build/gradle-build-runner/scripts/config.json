@@ -1,0 +1,10 @@
+{
+ "tool": "gradle",
+ "tasks_default": [
+  ":app:testDebugUnitTest",
+  ":app:assembleDebug"
+ ],
+ "id": "C-01",
+ "name": "gradle-build-runner",
+ "arch": "runner"
+}

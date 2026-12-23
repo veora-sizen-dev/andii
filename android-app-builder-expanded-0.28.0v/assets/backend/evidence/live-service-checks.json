@@ -1,0 +1,47 @@
+{
+  "base": "http://127.0.0.1:3100",
+  "results": [
+    {
+      "check": "user-1 tenant-a list",
+      "method": "GET",
+      "status": 200,
+      "expected": 200,
+      "ok": true
+    },
+    {
+      "check": "user-1 wrong tenant header",
+      "method": "GET",
+      "status": 403,
+      "expected": 403,
+      "ok": true
+    },
+    {
+      "check": "user-3 tenant-b list",
+      "method": "GET",
+      "status": 200,
+      "expected": 200,
+      "ok": true
+    },
+    {
+      "check": "no token",
+      "method": "GET",
+      "status": 401,
+      "expected": 401,
+      "ok": true
+    },
+    {
+      "check": "user-1 delete missing (not admin)",
+      "method": "DELETE",
+      "status": 403,
+      "expected": 403,
+      "ok": true
+    },
+    {
+      "check": "admin outbox",
+      "method": "GET",
+      "status": 200,
+      "expected": 200,
+      "ok": true
+    }
+  ]
+}

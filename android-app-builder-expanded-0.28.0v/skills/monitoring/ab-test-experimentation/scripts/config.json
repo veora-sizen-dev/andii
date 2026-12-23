@@ -1,0 +1,6 @@
+{
+ "kind": "experiment",
+ "id": "G-05",
+ "name": "ab-test-experimentation",
+ "arch": "generate"
+}

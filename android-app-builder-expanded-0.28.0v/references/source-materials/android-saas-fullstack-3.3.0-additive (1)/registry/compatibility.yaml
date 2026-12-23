@@ -1,0 +1,13 @@
+hosts:
+  claude-code:
+    plugin_manifest: verified-against-directive
+    hooks: verify-target-version-before-install
+  antigravity:
+    status: UNVERIFIED
+    fallback: run portable skills and Python engines manually
+  cursor:
+    status: UNVERIFIED
+    fallback: use SKILL.md routes and local scripts
+  codex:
+    status: UNVERIFIED
+    fallback: use SKILL.md routes and local scripts

@@ -1,0 +1,225 @@
+[
+  {
+    "url": "https://github.com/TerminalSkills/skills/blob/main/skills/nestjs/SKILL.md",
+    "raw": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/nestjs/SKILL.md",
+    "slug": "nestjs",
+    "status": "PASS_WITH_REVIEW_FLAGS",
+    "license": "FOUND at main/LICENSE",
+    "flags": [
+      "curl ",
+      "process.env",
+      "SECRET"
+    ],
+    "size": 10804
+  },
+  {
+    "url": "https://github.com/TerminalSkills/skills/blob/main/skills/fastapi/SKILL.md",
+    "raw": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/fastapi/SKILL.md",
+    "slug": "fastapi",
+    "status": "PASS_WITH_REVIEW_FLAGS",
+    "license": "FOUND at main/LICENSE",
+    "flags": [
+      "os.environ",
+      "API_KEY",
+      "SECRET",
+      "pip install"
+    ],
+    "size": 9864
+  },
+  {
+    "url": "https://github.com/TerminalSkills/skills/blob/main/skills/graphql/SKILL.md",
+    "raw": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/graphql/SKILL.md",
+    "slug": "graphql",
+    "status": "PASS_WITH_REVIEW_FLAGS",
+    "license": "FOUND at main/LICENSE",
+    "flags": [
+      "npm install"
+    ],
+    "size": 11042
+  },
+  {
+    "url": "https://github.com/TerminalSkills/skills/blob/main/skills/openapi-spec/SKILL.md",
+    "raw": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/openapi-spec/SKILL.md",
+    "slug": "openapi-spec",
+    "status": "PASS_WITH_REVIEW_FLAGS",
+    "license": "FOUND at main/LICENSE",
+    "flags": [
+      "process.env",
+      "npm install"
+    ],
+    "size": 9222
+  },
+  {
+    "url": "https://github.com/TerminalSkills/skills/blob/main/skills/supabase/SKILL.md",
+    "raw": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/supabase/SKILL.md",
+    "slug": "supabase",
+    "status": "PASS_WITH_REVIEW_FLAGS",
+    "license": "FOUND at main/LICENSE",
+    "flags": [
+      "curl ",
+      "process.env",
+      "API_KEY",
+      "SECRET",
+      "npm install"
+    ],
+    "size": 13700
+  },
+  {
+    "url": "https://github.com/TerminalSkills/skills/blob/main/skills/github-actions/SKILL.md",
+    "raw": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/github-actions/SKILL.md",
+    "slug": "github-actions",
+    "status": "PASS_WITH_REVIEW_FLAGS",
+    "license": "FOUND at main/LICENSE",
+    "flags": [
+      "SECRET",
+      "pip install"
+    ],
+    "size": 10862
+  },
+  {
+    "url": "https://github.com/TerminalSkills/skills/blob/main/skills/terraform-iac/SKILL.md",
+    "raw": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/terraform-iac/SKILL.md",
+    "slug": "terraform-iac",
+    "status": "PASS_WITH_REVIEW_FLAGS",
+    "license": "FOUND at main/LICENSE",
+    "flags": [
+      "SECRET"
+    ],
+    "size": 10516
+  },
+  {
+    "url": "https://github.com/TerminalSkills/skills/blob/main/skills/stripe-billing/SKILL.md",
+    "raw": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/stripe-billing/SKILL.md",
+    "slug": "stripe-billing",
+    "status": "PASS_WITH_REVIEW_FLAGS",
+    "license": "FOUND at main/LICENSE",
+    "flags": [
+      "process.env",
+      "SECRET",
+      "npm install"
+    ],
+    "size": 9205
+  },
+  {
+    "url": "https://github.com/TerminalSkills/skills/blob/main/skills/security-audit/SKILL.md",
+    "raw": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/security-audit/SKILL.md",
+    "slug": "security-audit",
+    "status": "PASS_WITH_REVIEW_FLAGS",
+    "license": "FOUND at main/LICENSE",
+    "flags": [
+      "os.environ",
+      "SECRET",
+      "npm install",
+      "pip install"
+    ],
+    "size": 9562
+  },
+  {
+    "url": "https://github.com/TerminalSkills/skills/blob/main/skills/better-auth/SKILL.md",
+    "raw": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/better-auth/SKILL.md",
+    "slug": "better-auth",
+    "status": "PASS_WITH_REVIEW_FLAGS",
+    "license": "FOUND at main/LICENSE",
+    "flags": [
+      "process.env",
+      "SECRET",
+      "npm install"
+    ],
+    "size": 6741
+  },
+  {
+    "url": "https://github.com/TerminalSkills/skills/blob/main/skills/database-schema-designer/SKILL.md",
+    "raw": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/database-schema-designer/SKILL.md",
+    "slug": "database-schema-designer",
+    "status": "PASS_WITH_REVIEW_FLAGS",
+    "license": "FOUND at main/LICENSE",
+    "flags": [],
+    "size": 8299
+  },
+  {
+    "url": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/aasb-aas-data-engineering-platform/skills/rag-engineer/SKILL.md",
+    "raw": "https://raw.githubusercontent.com/sickn33/agentic-awesome-skills/main/plugins/aasb-aas-data-engineering-platform/skills/rag-engineer/SKILL.md",
+    "slug": "rag-engineer",
+    "status": "PASS_WITH_REVIEW_FLAGS",
+    "license": "FOUND at main/LICENSE",
+    "flags": [],
+    "size": 10805
+  },
+  {
+    "url": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/aasb-aas-data-engineering-platform/skills/vector-database-engineer/SKILL.md",
+    "raw": "https://raw.githubusercontent.com/sickn33/agentic-awesome-skills/main/plugins/aasb-aas-data-engineering-platform/skills/vector-database-engineer/SKILL.md",
+    "slug": "vector-database-engineer",
+    "status": "PASS_WITH_REVIEW_FLAGS",
+    "license": "FOUND at main/LICENSE",
+    "flags": [],
+    "size": 2811
+  },
+  {
+    "url": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/aasb-aas-data-analytics/skills/postgres-best-practices/SKILL.md",
+    "raw": "https://raw.githubusercontent.com/sickn33/agentic-awesome-skills/main/plugins/aasb-aas-data-analytics/skills/postgres-best-practices/SKILL.md",
+    "slug": "postgres-best-practices",
+    "status": "PASS_WITH_REVIEW_FLAGS",
+    "license": "FOUND at main/LICENSE",
+    "flags": [],
+    "size": 2382
+  },
+  {
+    "url": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/aasb-aas-api-platform-builder/skills/api-security-best-practices/SKILL.md",
+    "raw": "https://raw.githubusercontent.com/sickn33/agentic-awesome-skills/main/plugins/aasb-aas-api-platform-builder/skills/api-security-best-practices/SKILL.md",
+    "slug": "api-security-best-practices",
+    "status": "PASS_WITH_REVIEW_FLAGS",
+    "license": "FOUND at main/LICENSE",
+    "flags": [
+      "SECRET"
+    ],
+    "size": 11293
+  },
+  {
+    "url": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/aasb-aas-security-engineer/skills/threat-modeling-expert/SKILL.md",
+    "raw": "https://raw.githubusercontent.com/sickn33/agentic-awesome-skills/main/plugins/aasb-aas-security-engineer/skills/threat-modeling-expert/SKILL.md",
+    "slug": "threat-modeling-expert",
+    "status": "PASS_WITH_REVIEW_FLAGS",
+    "license": "FOUND at main/LICENSE",
+    "flags": [],
+    "size": 2521
+  },
+  {
+    "url": "https://github.com/TerminalSkills/skills/blob/main/skills/observability-setup/SKILL.md",
+    "raw": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/observability-setup/SKILL.md",
+    "slug": "observability-setup",
+    "status": "PASS_WITH_REVIEW_FLAGS",
+    "license": "FOUND at main/LICENSE",
+    "flags": [
+      "npm install",
+      "pip install"
+    ],
+    "size": 9742
+  },
+  {
+    "url": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/aasb-web-app/skills/react-best-practices/SKILL.md",
+    "raw": "https://raw.githubusercontent.com/sickn33/agentic-awesome-skills/main/plugins/aasb-web-app/skills/react-best-practices/SKILL.md",
+    "slug": "react-best-practices",
+    "status": "PASS_WITH_REVIEW_FLAGS",
+    "license": "FOUND at main/LICENSE",
+    "flags": [],
+    "size": 6140
+  },
+  {
+    "url": "https://github.com/TerminalSkills/skills/blob/main/skills/accessibility-auditor/SKILL.md",
+    "raw": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/accessibility-auditor/SKILL.md",
+    "slug": "accessibility-auditor",
+    "status": "PASS_WITH_REVIEW_FLAGS",
+    "license": "FOUND at main/LICENSE",
+    "flags": [],
+    "size": 8733
+  },
+  {
+    "url": "https://github.com/TerminalSkills/skills/blob/main/skills/frontend-design/SKILL.md",
+    "raw": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/frontend-design/SKILL.md",
+    "slug": "frontend-design",
+    "status": "PASS_WITH_REVIEW_FLAGS",
+    "license": "FOUND at main/LICENSE",
+    "flags": [],
+    "size": 9564
+  }
+]

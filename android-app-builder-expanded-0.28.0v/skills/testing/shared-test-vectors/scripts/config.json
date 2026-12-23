@@ -1,0 +1,6 @@
+{
+ "kind": "vectors",
+ "id": "D-04",
+ "name": "shared-test-vectors",
+ "arch": "validate"
+}

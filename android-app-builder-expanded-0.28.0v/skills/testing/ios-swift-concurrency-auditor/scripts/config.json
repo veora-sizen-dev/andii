@@ -1,0 +1,6 @@
+{
+ "kind": "swiftconcurrency",
+ "id": "X-05",
+ "name": "ios-swift-concurrency-auditor",
+ "arch": "analyze"
+}

@@ -1,0 +1,18 @@
+{
+  "suite": "android-hybrid-inference",
+  "version": "0.13.0",
+  "cases": [
+    {"id":"cloud-baseline","assert":"No eligible local path means CLOUD_ALLOWED routes to cloud only when online."},
+    {"id":"local-all-gates","assert":"Local route occurs only if every device/model/license/privacy/consent/flag predicate passes."},
+    {"id":"local-only-never-cloud","assert":"LOCAL_ONLY returns local or unavailable and never calls cloud."},
+    {"id":"cloud-only-never-local","assert":"CLOUD_ONLY routes to cloud when online and never opens a local runtime."},
+    {"id":"integrity-before-open","assert":"Model hash/signature/size verification completes before runtime open."},
+    {"id":"bounded-fallback","assert":"Fallback is deterministic, policy-authorized, consent-covered and at most once."},
+    {"id":"offline","assert":"Offline eligible local model works; otherwise stable unavailable state with no privacy-mode mutation."},
+    {"id":"cache-lifecycle","assert":"Partial/corrupt downloads are removed and active model files are not evicted."},
+    {"id":"resource-gates","assert":"API/ABI, memory, accelerator, thermal and battery failures each independently block local selection."},
+    {"id":"no-apk-secrets-or-weights","assert":"Package contains no large weights or provider/model-host credentials."},
+    {"id":"optional-module","assert":"Existing Compose/backend tests pass with optional local-inference module disabled."},
+    {"id":"performance-evidence","assert":"Benchmark report records latency, memory, battery, quality, package footprint and exact device/model/runtime conditions."}
+  ]
+}

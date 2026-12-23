@@ -1,0 +1,6 @@
+{
+ "kind": "iosprivacy",
+ "id": "X-06",
+ "name": "ios-privacy-storage-release",
+ "arch": "validate"
+}

@@ -1,0 +1,6 @@
+{
+ "kind": "contracttest",
+ "id": "D-03",
+ "name": "contract-test-runner",
+ "arch": "validate"
+}

@@ -1,0 +1,6 @@
+{
+ "kind": "saasbilling",
+ "id": "X-11",
+ "name": "saas-billing-stripe-designer",
+ "arch": "generate"
+}

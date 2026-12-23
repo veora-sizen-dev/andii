@@ -1,0 +1,54 @@
+// Copyright 2026 __ProjectName__. Licensed under the Apache License, Version 2.0.
+package __PACKAGE__
+
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import kotlinx.coroutines.channels.Channel
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.receiveAsFlow
+import kotlinx.coroutines.flow.update
+import kotlinx.coroutines.launch
+
+/**
+ * MVI ViewModel: one StateFlow of __Screen__UiState, actions in, effects out.
+ *
+ * The `load` lambda is a seam for tests and previews; replace it with a repository
+ * interface from `core:data` in a real feature (and inject it with Hilt/Koin).
+ */
+class __Screen__ViewModel(
+    private val load: suspend () -> Result<List<String>> = { Result.success(emptyList()) },
+) : ViewModel() {
+
+    private val _uiState = MutableStateFlow(__Screen__UiState())
+    val uiState: StateFlow<__Screen__UiState> = _uiState.asStateFlow()
+
+    private val _effects = Channel<__Screen__Effect>(Channel.BUFFERED)
+    val effects: Flow<__Screen__Effect> = _effects.receiveAsFlow()
+
+    init {
+        refresh()
+    }
+
+    fun onAction(action: __Screen__Action) {
+        when (action) {
+            __Screen__Action.Refresh, __Screen__Action.Retry -> refresh()
+        }
+    }
+
+    private fun refresh() {
+        viewModelScope.launch {
+            _uiState.update { it.copy(isLoading = true, error = false) }
+            load()
+                .onSuccess { items ->
+                    _uiState.update { it.copy(isLoading = false, items = items) }
+                }
+                .onFailure {
+                    _uiState.update { it.copy(isLoading = false, error = true) }
+                    _effects.send(__Screen__Effect.ShowError)
+                }
+        }
+    }
+}

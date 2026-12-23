@@ -1,0 +1,6 @@
+{
+ "kind": "openapi",
+ "id": "B-01",
+ "name": "api-contract-first-designer",
+ "arch": "generate"
+}

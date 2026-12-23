@@ -1,0 +1,185 @@
+{
+  "embedded_source_tree": "references/source-materials/",
+  "generated_at_utc": "2026-12-12T03:07:25.265672+00:00",
+  "license_inventory": "references/license-version-index.json",
+  "notes": [
+    "Embedded archives are retained as audit/recovery inputs, not silently merged.",
+    "Repository claims require verification against their evidence files; this session did not re-clone or execute them."
+  ],
+  "purpose": "Additive source and provenance registry for android-app-builder; source contents remain preserved and independently identifiable.",
+  "repository_evidence": [
+    {
+      "commit": "c41036ec720ab13af26e03f25c2d765b0db3e008",
+      "evidencePaths": [
+        "README.md",
+        "app/controllers/shared/api.php",
+        "src/Appwrite/Abuse/Limit.php",
+        "src/Appwrite/Auth/OAuth2/PKCE.php",
+        "src/Appwrite/Auth/OAuth2/Oidc.php",
+        "src/Appwrite/Platform/Permission.php",
+        "src/Appwrite/Storage/Encryption.php",
+        "src/Appwrite/Platform/Modules/Functions/Workers/Jobs.php",
+        "app/realtime.php",
+        "src/Appwrite/Realtime/Message/Handlers/Authentication.php",
+        "src/Appwrite/SDK/Specification/Format/OpenAPI3.php",
+        "src/Appwrite/Platform/Modules/GraphQL/Http/GraphQL/Create.php",
+        "phpunit.xml"
+      ],
+      "latestRelease": "2.8.0",
+      "license": "BSD-3-Clause",
+      "licenseFile": "LICENSE",
+      "licenseNeedle": "Redistribution and use in source and binary forms",
+      "name": "appwrite",
+      "releaseDate": "2026-12-08",
+      "remote": "https://github.com/appwrite/appwrite.git"
+    },
+    {
+      "commit": "6cf74b7e208c3682e80d6fc0046357675a48177d",
+      "evidencePaths": [
+        "README.md",
+        "docker/docker-compose.yml",
+        "apps/docs/content/guides/auth/rate-limits.mdx",
+        "apps/docs/content/guides/database/postgres/row-level-security.mdx",
+        "apps/docs/content/guides/database/postgres/row-level-security-performance.mdx",
+        "apps/docs/content/guides/database/postgres/testing-row-level-security.mdx",
+        "apps/docs/content/guides/realtime/authorization.mdx",
+        "apps/docs/content/guides/realtime/architecture.mdx",
+        "apps/docs/content/guides/functions/auth-headers.mdx",
+        "examples/product-sample-supabase-kt/build.gradle",
+        "supabase/config.toml"
+      ],
+      "latestRelease": "v1.26.08",
+      "license": "Apache-2.0",
+      "licenseFile": "LICENSE",
+      "licenseNeedle": "Apache License",
+      "name": "supabase",
+      "releaseDate": "2026-08-07",
+      "remote": "https://github.com/supabase/supabase.git"
+    },
+    {
+      "commit": "bfebc75880b4b90f7e869a3bf3e691a6a1986783",
+      "evidencePaths": [
+        "Readme.md",
+        "packages/core/injector/module.ts",
+        "packages/common/enums/version-type.enum.ts",
+        "packages/core/nest-application.ts",
+        "packages/microservices/enums/transport.enum.ts",
+        "packages/websockets",
+        "sample/19-auth-jwt/src/auth/auth.guard.ts",
+        "sample/02-gateways/src/events/events.gateway.ts",
+        "sample/37-outbox/README.md"
+      ],
+      "latestRelease": "v12.6.3",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "licenseNeedle": "The MIT License",
+      "name": "nest",
+      "releaseDate": "2026-11-26",
+      "remote": "https://github.com/nestjs/nest.git"
+    },
+    {
+      "commit": "8e7f0ca5fe7ff65e724d0ac5ce2cd1a0d2ecefdc",
+      "evidencePaths": [
+        "README.md",
+        "services/src/main/java/org/keycloak/protocol/oidc/endpoints/AuthorizationEndpoint.java",
+        "services/src/main/java/org/keycloak/protocol/oidc/endpoints/TokenEndpoint.java",
+        "services/src/main/java/org/keycloak/protocol/oidc/endpoints/TokenIntrospectionEndpoint.java",
+        "services/src/main/java/org/keycloak/protocol/oidc/endpoints/TokenRevocationEndpoint.java",
+        "services/src/main/java/org/keycloak/protocol/oidc/endpoints/UserInfoEndpoint.java",
+        "server-spi/src/main/java/org/keycloak/models/RealmModel.java",
+        "server-spi/src/main/java/org/keycloak/models/OrganizationModel.java",
+        "authz/policy/common/src/main/java/org/keycloak/authorization/policy/provider",
+        "tests"
+      ],
+      "latestRelease": "26.8.2",
+      "license": "Apache-2.0",
+      "licenseFile": "LICENSE.txt",
+      "licenseNeedle": "Apache License",
+      "name": "keycloak",
+      "releaseDate": "2026-11-05",
+      "remote": "https://github.com/keycloak/keycloak.git"
+    }
+  ],
+  "repository_evidence_manifest": "references/backend/repositories/evidence.json",
+  "schema_version": "1.0",
+  "source_archives": [
+    {
+      "path": "assets/source-archives/AI-Agent-Skills-Library-main (1).zip",
+      "sha256": "aace88bb996a5c8a7a8b3056fcddabcdec2191855cccadc8a665a3026430f85d",
+      "size_bytes": 10736289,
+      "status": "preserved-source-archive"
+    },
+    {
+      "path": "assets/source-archives/agent-skills-main (7).zip",
+      "sha256": "0f7a67a3823617273715eb32f5ed6bc0b313fb709890505d7238af7e5a8a0312",
+      "size_bytes": 2437254,
+      "status": "preserved-source-archive"
+    },
+    {
+      "path": "assets/source-archives/agent-skills-main (8).zip",
+      "sha256": "ef3eb235356341a4c14d762b600a8d2295849b473eefd911d3aa3cba3f4b9ea1",
+      "size_bytes": 191721,
+      "status": "preserved-source-archive"
+    },
+    {
+      "path": "assets/source-archives/android-apps-builder-skills.zip",
+      "sha256": "229b8576894b4b2a92887628ef203be0714f1e7211aecd10a6bef6152f88d2b1",
+      "size_bytes": 23022673,
+      "status": "preserved-source-archive"
+    },
+    {
+      "path": "assets/source-archives/android-saas-fullstack-3.3.0-additive (1).skill",
+      "sha256": "e19d759cb0601e3b0164460b2e9be2aa69b505b1cbf6d67958fa23d150c11a63",
+      "size_bytes": 2961635,
+      "status": "preserved-source-archive"
+    },
+    {
+      "path": "assets/source-archives/cursor-skill-fullstack-native-app-builder-main (1).zip",
+      "sha256": "573aa689857676be1f1fed1011547f7d278ce50b0302c7579ebd9a37e0fa5c22",
+      "size_bytes": 78991,
+      "status": "preserved-source-archive"
+    },
+    {
+      "path": "assets/source-archives/gfcedip-cycle-001-evidence.skill",
+      "sha256": "d19e0c03a77311f7268f360006216e318858dcf27eef42cadf98ab5f11a9a7f5",
+      "size_bytes": 14271,
+      "status": "preserved-source-archive"
+    },
+    {
+      "path": "assets/source-archives/manus-agency-skills-main.zip",
+      "sha256": "4b9da9fb81d4bc35707aad147ef6af4dc02daa7ea2d4dab2a6b709d089508d48",
+      "size_bytes": 320091,
+      "status": "preserved-source-archive"
+    },
+    {
+      "path": "assets/source-archives/manus-skills-main.zip",
+      "sha256": "8d189357db6fdc2f2f0b626b08459f61ed748202bd3b86703051036dde0aae32",
+      "size_bytes": 4120178,
+      "status": "preserved-source-archive"
+    },
+    {
+      "path": "assets/source-archives/manus-skills-marketplace-main.zip",
+      "sha256": "6701dd86990dbaf7dc0fbf6e8bbdebbdf068d023e47507b7f512225fc0ceee85",
+      "size_bytes": 189787,
+      "status": "preserved-source-archive"
+    },
+    {
+      "path": "assets/source-archives/skills-library-main.zip",
+      "sha256": "8cba71eb7e521c1d44acc276bc548bddee2a3de50faf3ecd5a8f7d30043ea3b3",
+      "size_bytes": 124284,
+      "status": "preserved-source-archive"
+    },
+    {
+      "path": "assets/source-archives/skills-main (11).zip",
+      "sha256": "0d948754d073e55cfcde4ab636fc68675dadc5bcd8ae024ce760ec3abc93d9de",
+      "size_bytes": 1715985,
+      "status": "preserved-source-archive"
+    },
+    {
+      "path": "assets/source-archives/skills-main (13).zip",
+      "sha256": "0d948754d073e55cfcde4ab636fc68675dadc5bcd8ae024ce760ec3abc93d9de",
+      "size_bytes": 1715985,
+      "status": "preserved-source-archive"
+    }
+  ]
+}

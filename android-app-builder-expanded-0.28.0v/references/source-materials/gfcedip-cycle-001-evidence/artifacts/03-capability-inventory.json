@@ -1,0 +1,187 @@
+{
+  "schema_version": "1.0",
+  "cycle_id": "GFCEDIP-2026-12-11-001",
+  "observed_at": "2026-12-11T14:34:00+01:00",
+  "host": {
+    "surface": "Manus API session",
+    "environment": "sandbox",
+    "platform": "Linux",
+    "local_files": true
+  },
+  "capabilities": [
+    {
+      "id": "host.file.read",
+      "provider": "native-runtime",
+      "kind": "host",
+      "surface": "sandbox",
+      "capabilities": [
+        "file.read"
+      ],
+      "availability": "available",
+      "auth_state": "not_required",
+      "permission": "read",
+      "side_effect": "none",
+      "evidence": "functions.read and extracted archive inspection",
+      "constraints": "read-only evidence unless explicitly writing cycle artifacts"
+    },
+    {
+      "id": "host.shell.execute",
+      "provider": "native-runtime",
+      "kind": "host",
+      "surface": "sandbox",
+      "capabilities": [
+        "shell.execute"
+      ],
+      "availability": "available",
+      "auth_state": "not_required",
+      "permission": "write",
+      "side_effect": "local_change",
+      "evidence": "baseline commands executed successfully",
+      "constraints": "scoped to sandbox; no external writes claimed"
+    },
+    {
+      "id": "host.agent.delegate",
+      "provider": "native-runtime",
+      "kind": "agent",
+      "surface": "sandbox",
+      "capabilities": [
+        "agent.delegate"
+      ],
+      "availability": "available",
+      "auth_state": "not_required",
+      "permission": "write",
+      "side_effect": "local_change",
+      "evidence": "native agent facility documented by host",
+      "constraints": "subagents cannot use Parent-only MCP servers"
+    },
+    {
+      "id": "mcp.manus-tools",
+      "provider": "manus-tools",
+      "kind": "mcp",
+      "surface": "Cascade",
+      "capabilities": [
+        "mcp.call",
+        "browser.automation",
+        "media.generation"
+      ],
+      "availability": "available",
+      "auth_state": "not_required",
+      "permission": "write",
+      "side_effect": "external_change",
+      "evidence": "live server.list and tool.list",
+      "constraints": "generation and browser actions have separate confirmation/policy constraints; not needed for this cycle"
+    },
+    {
+      "id": "mcp.webdev-mcp",
+      "provider": "webdev-mcp",
+      "kind": "mcp",
+      "surface": "Cascade",
+      "capabilities": [
+        "mcp.call",
+        "mobile.project"
+      ],
+      "availability": "available",
+      "auth_state": "not_required",
+      "permission": "write",
+      "side_effect": "external_change",
+      "evidence": "live server.list and tool.list",
+      "constraints": "project init/attach writes managed project state; no project action authorized"
+    },
+    {
+      "id": "mcp.workflow",
+      "provider": "workflow",
+      "kind": "mcp",
+      "surface": "Cascade",
+      "capabilities": [
+        "agent.delegate",
+        "orchestration.run"
+      ],
+      "availability": "available",
+      "auth_state": "not_required",
+      "permission": "write",
+      "side_effect": "local_change",
+      "evidence": "live server.list, tool.list, and tool.get(run)",
+      "constraints": "for deterministic multi-agent fan-out; no run started because this cycle has not requested broad independent research"
+    },
+    {
+      "id": "mcp.triggers",
+      "provider": "triggers",
+      "kind": "mcp",
+      "surface": "Cascade",
+      "capabilities": [
+        "automation.configure"
+      ],
+      "availability": "available",
+      "auth_state": "not_required",
+      "permission": "write",
+      "side_effect": "external_change",
+      "evidence": "live server.list and tool.list",
+      "constraints": "not relevant; trigger creation requires explicit approval"
+    },
+    {
+      "id": "installed.skill-creator",
+      "provider": "/home/ubuntu/skills/skill-creator",
+      "kind": "skill",
+      "surface": "local filesystem",
+      "capabilities": [
+        "skill.author",
+        "skill.validate",
+        "skill.package"
+      ],
+      "availability": "available",
+      "auth_state": "not_required",
+      "permission": "write",
+      "side_effect": "local_change",
+      "evidence": "SKILL.md read at cycle start",
+      "constraints": "requires validation before release; cloud delivery normally links SKILL.md"
+    },
+    {
+      "id": "installed.orchestrator",
+      "provider": "/home/ubuntu/skills/multi-agent-skill-development-orchestrator",
+      "kind": "skill",
+      "surface": "local filesystem",
+      "capabilities": [
+        "skill.audit",
+        "capability.discovery",
+        "evaluation.run",
+        "package.build"
+      ],
+      "availability": "available",
+      "auth_state": "not_required",
+      "permission": "write",
+      "side_effect": "local_change",
+      "evidence": "SKILL.md and references read",
+      "constraints": "documented MCP coordinator not present in live registry"
+    },
+    {
+      "id": "package.local-plugin",
+      "provider": "target archive/.claude-plugin",
+      "kind": "plugin",
+      "surface": "package data",
+      "capabilities": [
+        "plugin.manifest"
+      ],
+      "availability": "discovered_not_installed",
+      "auth_state": "unknown",
+      "permission": "write",
+      "side_effect": "external_change",
+      "evidence": "registry/plugins.index.yaml and .claude-plugin/plugin.json",
+      "constraints": "approval required; not registered on current host"
+    },
+    {
+      "id": "android.sdk.gradle",
+      "provider": "local-executable-probe",
+      "kind": "tool",
+      "surface": "sandbox",
+      "capabilities": [
+        "android.build"
+      ],
+      "availability": "unknown",
+      "auth_state": "not_required",
+      "permission": "write",
+      "side_effect": "local_change",
+      "evidence": "not observed in permitted executable probe",
+      "constraints": "must be probed in target build environment before claiming APK/AAB validation"
+    }
+  ]
+}

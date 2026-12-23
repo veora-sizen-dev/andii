@@ -1,0 +1,43 @@
+{
+  "schema": "android-app-builder-claim-ledger/1",
+  "release": "0.15.0",
+  "evidence_file": "references/backend/nestjs-production/SOURCE-EVIDENCE.md",
+  "claims": [
+    {
+      "id": "C15-01",
+      "claim": "The existing NestJS reference uses in-memory order/idempotency/outbox/rate-limit storage and is not a production persistence implementation.",
+      "kind": "observed package source",
+      "evidence": "assets/backend/reference-service/ and references/backend/nestjs-production/README.md",
+      "limit": "No runtime deployment was inspected."
+    },
+    {
+      "id": "C15-02",
+      "claim": "BullMQ is selected over Temporal for the ordinary asynchronous jobs in the TypeScript/NestJS modular-monolith reference; the Temporal candidate was Java SDK.",
+      "kind": "architecture decision",
+      "evidence": "references/backend/nestjs-production/ADR-001-job-runtime.md and job-runtime-comparison.md",
+      "limit": "This is a scoped fit judgment, not comparative benchmark evidence."
+    },
+    {
+      "id": "C15-03",
+      "claim": "The new SQL/test assets encode tenant RLS, durable idempotency/job/outbox relations, leases/fencing, and guarded test contracts.",
+      "kind": "package artifact/static check",
+      "evidence": "references/backend/nestjs-production/migrations/, tests/, scripts/",
+      "limit": "No PostgreSQL server was available or contacted; SQL was not executed."
+    },
+    {
+      "id": "C15-04",
+      "claim": "The additive package retains all prior archive members except the explicitly declared continuity/navigation and manifest files.",
+      "kind": "verification result",
+      "evidence": "audit/PRESERVATION-REPORT-0.15.0.md",
+      "limit": "Comparison is archive-member byte equality and does not certify application runtime behavior."
+    }
+  ],
+  "connector_and_cost_record": {
+    "openrouter": "Bounded API cross-check succeeded; 46 prompt tokens and 100 completion tokens; reported cost $0.0001784. OpenRouter MCP research call also used; its billing was not reported.",
+    "gemini_api": "Unavailable for this request; HTTP 403. No successful generation and no reported charge.",
+    "github_repositories_connector": "No activated GitHub Repositories connector appeared in the available MCP catalog; GitHits source review was used instead.",
+    "craft_anything": "Unavailable in the tool catalog.",
+    "markitdown": "--check could not complete because magika is missing; no installation attempted.",
+    "privacy": "No keys or tenant/customer data were included in research requests or package artifacts."
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "cycle_id": "GFCEDIP-2026-12-11-001",
+  "archive_sha256": "62eb85fed03449c69bdd0f20354204628f4427d76cb13868f18a00fa1d841db9",
+  "archive_size_bytes": 2956728,
+  "extracted_file_count": 526,
+  "canonical_skill_name": "android-saas-fullstack",
+  "frontmatter_version": "not_declared",
+  "plugin_version": "3.0.0-additive",
+  "lock_pinned_ref": "sha256:2bc505f038a2b7405c15af100089f28bfe6f04f17b96011a3a61f885ebcac75",
+  "baseline": {
+    "validate": "PASS",
+    "validate_expansion": "PASS",
+    "packaged_evals": "PASS (7 cases)",
+    "unit_tests": "PASS (7 tests)",
+    "inventory": "PASS (526 files, 12 categories)",
+    "repository_inspector": "PASS (526 files, 317 imports, 18 architecture nodes)",
+    "resource_audit": "PASS (installation disabled; 1 quarantined record)"
+  },
+  "preservation_constraints": [
+    "preserve SKILL.md identity and existing paths/contracts/tests",
+    "do not alter evaluation cases or thresholds",
+    "do not install/connect/authorize without separate approval",
+    "do not expose secrets"
+  ],
+  "ledger": "missing/unknown"
+}

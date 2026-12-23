@@ -1,0 +1,6 @@
+{
+ "kind": "signing",
+ "id": "F-02",
+ "name": "signing-key-manager",
+ "arch": "generate"
+}

@@ -1,0 +1,47 @@
+# openai-docs
+
+## Purpose
+Use when the user asks how to build with OpenAI products or APIs, asks about Codex itself or choosing Codex surfaces, needs up-to-date official documentation with citations, help choosing the latest model for a use case, or model upgrade and prompt-upgrade guidance; use OpenAI docs MCP tools for non-Codex docs questions, use the Codex manual helper first for broad Codex self-knowledge, and restrict fallback browsing to official OpenAI domains.
+
+## When to Use
+Use this skill when a task matches the purpose above, when the original `SKILL.md` trigger language applies, or when an agent needs the preserved behavior from `.system/openai-docs`.
+
+## Inputs
+- User request, task brief, codebase context, content brief, design brief, issue/PRD, or files relevant to this skill.
+- Any additional inputs, commands, scripts, API keys, assets, or references named in the preserved `SKILL.md`.
+
+## Outputs
+- The concrete artifact requested by the skill: code, analysis, design guidance, documentation, issue plan, review, generated content, or operational instructions.
+- Any files, reports, scripts, checklists, or structured decisions required by the original skill instructions.
+
+## Core Behavior
+1. Read and follow the preserved `SKILL.md` as the source of truth.
+2. Use the related files copied with this skill for references, templates, scripts, and data.
+3. Preserve the original behavior, constraints, safety notes, edge cases, and workflow ordering.
+4. When the skill references another skill or tool, use the dependency list and the original documentation to decide whether to invoke or adapt that behavior.
+5. Do not remove or simplify technical details that affect correctness.
+
+## Files
+- `.system/openai-docs/SKILL.md`
+- `.system/openai-docs/references/latest-model.md`
+- `.system/openai-docs/references/prompting-guide.md`
+- `.system/openai-docs/references/upgrade-guide.md`
+- `.system/openai-docs/scripts/fetch-codex-manual.mjs`
+- `.system/openai-docs/scripts/resolve-latest-model-info.js`
+
+## Dependencies
+- design
+- implement
+- review
+
+## Notes
+- This README was generated from the migration manifest and is intentionally descriptive rather than replacing `SKILL.md`.
+- The copied `SKILL.md` remains the authoritative operational prompt for the skill.
+- Original folder contents were preserved before old paths were removed.
+- If a referenced external command, package, API, or environment variable is mentioned in the skill files, treat it as required for that specific workflow.
+
+## Original Sources
+- Original skill path: `.system/openai-docs`
+- Original skill file: `.system/openai-docs/SKILL.md`
+- Organized skill path: `organized-skills/product-planning-issues/.system/openai-docs`
+- Category: `product-planning-issues`

@@ -1,0 +1,7 @@
+{
+  "description": "Fail-safe additive protection hooks; commands receive JSON on stdin and return non-zero to block.",
+  "hooks": {
+    "PreToolUse": [{"matcher": "Write|Edit|Delete|Move|Bash", "hooks": [{"type": "command", "command": "${CLAUDE_PLUGIN_ROOT}/hooks/pre_tool_guard.py", "timeout": 10}]}],
+    "Stop": [{"hooks": [{"type": "command", "command": "${CLAUDE_PLUGIN_ROOT}/hooks/stop_gate.py", "timeout": 10}]}]
+  }
+}

@@ -1,0 +1,6 @@
+{
+ "kind": "hiltdi",
+ "id": "X-01",
+ "name": "android-hilt-di-wiring",
+ "arch": "generate"
+}

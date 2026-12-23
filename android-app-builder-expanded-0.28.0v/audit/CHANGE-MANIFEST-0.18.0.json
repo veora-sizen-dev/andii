@@ -1,0 +1,21 @@
+{
+  "version": "0.18.0",
+  "input_version": "0.17.0",
+  "mode": "additive",
+  "added": [
+    "references/hybrid-mobile/README.md",
+    "references/hybrid-mobile/architecture.md",
+    "references/hybrid-mobile/source-evidence.md",
+    "references/hybrid-mobile/compatibility-matrix.json",
+    "scripts/hybrid_mobile/validate_contract.py",
+    "evals/hybrid-mobile/cases-0.18.0.json",
+    "tests/hybrid_mobile/test_contract.py"
+  ],
+  "modified_continuity": [
+    "SKILL.md",
+    "manifest.json",
+    "CHANGELOG.md",
+    "EVOLUTION.md",
+    "HANDOFF.md"
+  ]
+}

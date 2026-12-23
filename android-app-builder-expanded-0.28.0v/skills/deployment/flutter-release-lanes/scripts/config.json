@@ -1,0 +1,6 @@
+{
+ "kind": "flutterlanes",
+ "id": "P-24-27",
+ "name": "flutter-release-lanes",
+ "arch": "generate"
+}

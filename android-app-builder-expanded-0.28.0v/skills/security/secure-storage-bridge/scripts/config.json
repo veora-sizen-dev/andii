@@ -1,0 +1,6 @@
+{
+ "kind": "securestorage",
+ "id": "E-06",
+ "name": "secure-storage-bridge",
+ "arch": "generate"
+}

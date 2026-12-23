@@ -1,0 +1,19 @@
+{
+  "properties": {
+    "approvals": {
+      "type": "array"
+    },
+    "order": {
+      "type": "array"
+    },
+    "routes": {
+      "type": "array"
+    }
+  },
+  "required": [
+    "routes",
+    "order",
+    "approvals"
+  ],
+  "type": "object"
+}

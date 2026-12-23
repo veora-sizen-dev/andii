@@ -1,0 +1,6 @@
+{
+ "kind": "hardening",
+ "id": "E-01",
+ "name": "mobile-hardening-checker",
+ "arch": "analyze"
+}

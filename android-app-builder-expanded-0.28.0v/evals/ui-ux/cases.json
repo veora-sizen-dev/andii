@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "suite": "ui-ux",
+  "description": "Behavioral evaluation cases for the Frontend & UI/UX domain. Each case names the prompt, the artifacts that must exist, and the machine-checkable assertions. Run manually or with an agent harness; the reference-app cases can be reproduced in this repository.",
+  "cases": [
+    {
+      "id": "UX-001",
+      "title": "Generate a Material 3 theme from a seed",
+      "prompt": "Create a Material 3 color scheme for brand seed #6750A4 named Acme, with six schemes (light/dark x standard/medium/high contrast), and prove every text pair passes WCAG.",
+      "artifacts": [
+        "Color.kt",
+        "ColorScheme.kt",
+        "Theme.kt",
+        "color-tokens.json",
+        "contrast-report.md"
+      ],
+      "checks": [
+        "generate_theme.py exits 0",
+        "contrast-report.md contains no FAIL lines",
+        "ColorScheme.kt defines 6 schemes",
+        "color-tokens.json parses and contains 37 roles per scheme"
+      ],
+      "reference": "assets/ui-ux/tokens/threadline/"
+    },
+    {
+      "id": "UX-002",
+      "title": "Scaffold a feature module with UDF contract",
+      "prompt": "Add a Profile feature module with a screen, ViewModel, contract, route, strings and tests to the Threadline app.",
+      "artifacts": [
+        "feature/profile/build.gradle.kts",
+        "feature/profile/src/main/kotlin/**/ProfileScreen.kt",
+        "feature/profile/src/main/kotlin/**/ProfileViewModel.kt",
+        "feature/profile/src/main/kotlin/**/ProfileContract.kt",
+        "feature/profile/src/test/kotlin/**/ProfileViewModelTest.kt"
+      ],
+      "checks": [
+        "scaffold_screen.py exits 0",
+        "gradle :app:assembleDebug succeeds after wiring the module",
+        "gradle :feature:profile:testDebugUnitTest passes",
+        "generated screen has no __PACKAGE__ placeholders"
+      ],
+      "reference": "assets/ui-ux/templates/feature-module/"
+    },
+    {
+      "id": "UX-003",
+      "title": "MVI ViewModel with state, effects and process-death restore",
+      "prompt": "Implement the inbox ViewModel with a sealed contract, SavedStateHandle-backed selection, coalesced reloads and one-off effects.",
+      "artifacts": ["InboxContract.kt", "InboxViewModel.kt", "InboxViewModelTest.kt"],
+      "checks": [
+        "state is a single immutable data class",
+        "selection survives SavedStateHandle recreation",
+        "concurrent reloads are coalesced (test asserts one repository call)",
+        "effects are emitted on a Channel and collected once"
+      ],
+      "reference": "assets/ui-ux/reference-app/feature/inbox/src/main/kotlin/com/threadline/feature/inbox/InboxViewModel.kt"
+    },
+    {
+      "id": "UX-004",
+      "title": "Adaptive list-detail with navigation container",
+      "prompt": "Show a two-pane inbox on expanded windows, a bottom bar on compact and a rail on medium; back clears selection in compact.",
+      "artifacts": ["ThreadlineApp.kt", "AdaptiveTwoPane.kt", "ContentType.kt"],
+      "checks": [
+        "ContentType uses 600dp and 840dp thresholds",
+        "compact back press clears selection before exiting",
+        "tablet screenshot shows list and detail simultaneously",
+        "navigation bar hidden when the rail is shown"
+      ],
+      "reference": "assets/ui-ux/reference-app/core/ui/src/main/kotlin/com/threadline/core/ui/AdaptiveTwoPane.kt"
+    },
+    {
+      "id": "UX-005",
+      "title": "RTL and Arabic localization",
+      "prompt": "Add Arabic translations including all plural forms and make the inbox mirror correctly in RTL.",
+      "artifacts": ["values-ar/strings.xml", "Arabic RTL screenshot"],
+      "checks": [
+        "values-ar defines all six Arabic plural categories used by the app",
+        "manifest declares supportsRtl",
+        "RTL screenshot exists and row order is mirrored",
+        "bidi text uses a direction-safe text primitive"
+      ],
+      "reference": "assets/ui-ux/reference-app/feature/inbox/src/main/res/values-ar/strings.xml"
+    },
+    {
+      "id": "UX-006",
+      "title": "Accessibility gate on screenshots",
+      "prompt": "Run the accessibility test framework against every screenshot state and fail on any finding.",
+      "artifacts": ["InboxScreenshotTest.kt", "ATF results"],
+      "checks": [
+        "ATF preset is LATEST and level Error",
+        "all screenshots pass with zero findings",
+        "static audit reports zero errors on the project"
+      ],
+      "reference": "assets/ui-ux/reference-app/feature/inbox/src/test/kotlin/com/threadline/feature/inbox/InboxScreenshotTest.kt"
+    },
+    {
+      "id": "UX-007",
+      "title": "48dp targets and 200% font scale",
+      "prompt": "Prove every inbox control is at least 48dp and the layout survives fontScale 2.0 without clipping.",
+      "artifacts": ["semantics test assertions", "font-scale screenshot"],
+      "checks": [
+        "touchBoundsInRoot assertions pass for row, star, back",
+        "fontScale 200 screenshot recorded and verified",
+        "no text is ellipsized to nothing"
+      ],
+      "reference": "assets/ui-ux/reference-app/feature/inbox/src/test/kotlin/com/threadline/feature/inbox/InboxScreenTest.kt"
+    },
+    {
+      "id": "UX-008",
+      "title": "Navigation 3 back stack with entry-scoped ViewModels",
+      "prompt": "Use Navigation 3 with serializable keys, entry decorators and per-entry ViewModels; tab switches must not grow the stack.",
+      "artifacts": ["ThreadlineApp.kt", "navigation test"],
+      "checks": [
+        "keys implement NavKey and are @Serializable",
+        "NavDisplay receives both entry decorators",
+        "switching tabs twice leaves backStack.size at 1",
+        "process-death restore keeps the selected tab"
+      ],
+      "reference": "assets/ui-ux/reference-app/app/src/main/kotlin/com/threadline/app/ThreadlineApp.kt"
+    },
+    {
+      "id": "UX-009",
+      "title": "Static accessibility audit on a project",
+      "prompt": "Audit an Android project for RTL, hard-coded text, touch-target and contrast risks and fail CI on errors.",
+      "artifacts": ["audit report"],
+      "checks": [
+        "a11y_static_audit.py --fail-on error exits non-zero on a fixture with findings",
+        "exits zero on the reference app",
+        "every finding has rule id, file and line"
+      ],
+      "reference": "scripts/ui_ux/a11y_static_audit.py"
+    },
+    {
+      "id": "UX-010",
+      "title": "Design-token parity with Material Color Utilities",
+      "prompt": "Verify the generated palette matches the official Material Color Utilities output within tolerance.",
+      "artifacts": ["parity report"],
+      "checks": [
+        "at least 90% of 4440 role colors are within +/-2 sRGB channels",
+        "remaining differences are listed with role and scheme",
+        "the parity script is reproducible from the repo"
+      ],
+      "reference": "tests/test_material_color.py"
+    }
+  ]
+}

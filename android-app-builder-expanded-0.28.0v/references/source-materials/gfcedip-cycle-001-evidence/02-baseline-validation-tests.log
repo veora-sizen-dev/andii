@@ -1,0 +1,31 @@
+=== validate.py ===
+backend.md: 99 unique URLs
+frontend-ui-ux.md: 77 unique URLs
+database.md: 68 unique URLs
+ai-agent-layer.md: 52 unique URLs
+connectors.md: 55 unique URLs
+devops-qa.md: 83 unique URLs
+injected specialized skills: 20 SKILL.md files, 20 bundles
+curated repository skills: 17 SKILL.md files, 17 bundles
+PASS: package structure, frontmatter, vendor files, and catalog thresholds validated
+exit=0
+=== validate_expansion.py ===
+PASS: additive validation, 15 new skills, 12 agents; preserved legacy config skills exempt
+exit=0
+=== evals/run_evals.py ===
+PASS: 7 evaluation cases
+exit=0
+=== unittest ===
+test_checkpoint_increments_attempts (test_contracts.ContractAndRecoveryTests.test_checkpoint_increments_attempts) ... ok
+test_delegation_contract_accepts_ready_record (test_contracts.ContractAndRecoveryTests.test_delegation_contract_accepts_ready_record) ... ok
+test_orchestrator_records_agent_hash_and_dependency (test_contracts.ContractAndRecoveryTests.test_orchestrator_records_agent_hash_and_dependency) ... ok
+test_state_rejects_unknown_property_when_schema_disallows_it (test_contracts.ContractAndRecoveryTests.test_state_rejects_unknown_property_when_schema_disallows_it) ... ok
+test_inspection_and_audit (test_expansion.ExpansionTests.test_inspection_and_audit) ... ok
+test_pipeline_and_contracts (test_expansion.ExpansionTests.test_pipeline_and_contracts) ... ok
+test_validators_and_evals (test_expansion.ExpansionTests.test_validators_and_evals) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.404s
+
+OK
+exit=0

@@ -1,0 +1,6 @@
+{
+ "kind": "rollout",
+ "id": "F-06",
+ "name": "rollout-experiment-manager",
+ "arch": "generate"
+}

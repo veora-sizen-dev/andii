@@ -1,0 +1,6 @@
+{
+ "kind": "syncproto",
+ "id": "H-04",
+ "name": "offline-sync-conflict-coordinator",
+ "arch": "generate"
+}

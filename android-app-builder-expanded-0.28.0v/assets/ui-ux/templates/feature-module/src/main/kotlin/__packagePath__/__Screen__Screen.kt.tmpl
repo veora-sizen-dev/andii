@@ -1,0 +1,82 @@
+// Copyright 2026 __ProjectName__. Licensed under the Apache License, Version 2.0.
+package __PACKAGE__
+
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.material3.TopAppBar
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
+import com.threadline.core.designsystem.components.EmptyState
+import com.threadline.core.designsystem.components.ErrorState
+import com.threadline.core.designsystem.components.LoadingState
+import com.threadline.core.designsystem.theme.ThreadlineTheme
+import com.threadline.core.ui.asHeading
+
+/**
+ * Stateless __feature__ screen. Render it from state, report every interaction through
+ * [onAction]; it must not know about ViewModels, navigation or data sources.
+ */
+@Composable
+fun __Screen__Screen(
+    state: __Screen__UiState,
+    onAction: (__Screen__Action) -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    Column(modifier.fillMaxSize()) {
+        TopAppBar(
+            title = {
+                Text(
+                    text = stringResource(R.string.__feature___title),
+                    modifier = Modifier.asHeading(),
+                )
+            },
+        )
+        when {
+            state.isLoading -> LoadingState(message = stringResource(R.string.__feature___loading))
+
+            state.error -> ErrorState(
+                title = stringResource(R.string.__feature___error),
+                body = stringResource(R.string.__feature___error_body),
+                retryLabel = stringResource(R.string.__feature___retry),
+                onRetry = { onAction(__Screen__Action.Retry) },
+            )
+
+            state.isEmpty -> EmptyState(
+                title = stringResource(R.string.__feature___empty_title),
+                body = stringResource(R.string.__feature___empty_body),
+            )
+
+            else -> LazyColumn(Modifier.fillMaxSize()) {
+                items(state.items, key = { it }) { item ->
+                    Text(
+                        text = item,
+                        style = MaterialTheme.typography.bodyLarge,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(horizontal = 16.dp, vertical = 12.dp),
+                    )
+                }
+            }
+        }
+    }
+}
+
+@Preview(name = "Phone", device = "spec:width=411dp,height=891dp,dpi=420", showBackground = true)
+@Composable
+private fun __Screen__ScreenPreview() {
+    ThreadlineTheme {
+        __Screen__Screen(
+            state = __Screen__UiState(isLoading = false, items = listOf("First item", "Second item")),
+            onAction = {},
+        )
+    }
+}

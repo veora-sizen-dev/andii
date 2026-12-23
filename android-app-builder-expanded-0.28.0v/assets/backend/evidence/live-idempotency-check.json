@@ -1,0 +1,8 @@
+{
+  "first_status": 201,
+  "second_status": 201,
+  "replay_header": "true",
+  "same_id": true,
+  "conflict_status": 409,
+  "conflict_code": "idempotency_conflict"
+}

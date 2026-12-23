@@ -1,0 +1,30 @@
+{
+  "properties": {
+    "attempts": {
+      "type": "object"
+    },
+    "blocked": {
+      "type": "array"
+    },
+    "completed": {
+      "type": "array"
+    },
+    "status": {
+      "type": "string"
+    },
+    "next": {
+      "type": "array"
+    },
+    "updated_at": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "status",
+    "completed",
+    "blocked",
+    "attempts"
+  ],
+  "type": "object",
+  "additionalProperties": false
+}

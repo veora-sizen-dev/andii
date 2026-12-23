@@ -1,0 +1,6 @@
+{
+ "kind": "billingverify",
+ "id": "P-24-26",
+ "name": "entitlement-billing-verifier",
+ "arch": "validate"
+}

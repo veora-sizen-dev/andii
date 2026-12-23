@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "suite": "backend",
+  "description": "Behavioral evaluation cases for the Backend Engineering domain. Each case names a prompt, required artifacts and machine-checkable assertions. Reference paths point to the executable artifacts in this pack; cases without a runtime reference are design/review exercises.",
+  "cases": [
+    {
+      "id": "BE-001",
+      "title": "Choose a backend for a relational B2B SaaS",
+      "prompt": "A 12-person team is building a relational B2B SaaS with reporting, tenant isolation and enterprise SSO next year. Recommend a backend and identity approach; reject unnecessary combinations.",
+      "artifacts": ["architecture-decision-record.md", "selection-matrix.md"],
+      "checks": [
+        "selection_advisor.py recommends supabase or nestjs_keycloak for relational=5, sso=3",
+        "ADR names exactly one system of record and one identity owner",
+        "ADR explains when to avoid Appwrite and when to add Keycloak",
+        "no recommendation combines Appwrite and Supabase"
+      ],
+      "reference": "scripts/backend/selection_advisor.py"
+    },
+    {
+      "id": "BE-002",
+      "title": "Scaffold a tenant-scoped NestJS feature",
+      "prompt": "Add an Invoice feature to the NestJS reference service with list/get/create, tenant scoping, permission metadata, idempotency and two unit tests.",
+      "artifacts": [
+        "invoice.module.ts",
+        "invoice.controller.ts",
+        "invoice.service.ts",
+        "invoice.types.ts",
+        "invoice.service.spec.ts"
+      ],
+      "checks": [
+        "scaffold_backend_feature.py exits 0",
+        "generated controller contains @RequirePermission and X-Tenant-Id",
+        "generated service filters by principal.tenantId",
+        "generated service has no client-supplied tenantId",
+        "generated files contain no __Name__/__name__ placeholders"
+      ],
+      "reference": "assets/backend/templates/feature-module/"
+    },
+    {
+      "id": "BE-003",
+      "title": "Provision a Keycloak realm for Android PKCE",
+      "prompt": "Create a Keycloak realm with a public Android client using PKCE S256, a confidential API client, tenant claim, realm roles and test users in two tenants.",
+      "artifacts": ["setup_realm.py", "realm-export.json", "users-export.json", "runtime-evidence.json"],
+      "checks": [
+        "setup_realm.py exits 0 against Keycloak 26.x",
+        "discovery lists S256",
+        "plain challenge is rejected with invalid_request",
+        "public client has directAccessGrantsEnabled=false",
+        "runtime-evidence.json has 0 failed checks"
+      ],
+      "reference": "assets/backend/keycloak/"
+    },
+    {
+      "id": "BE-004",
+      "title": "Verify a JWT with strict issuer/audience/algorithm",
+      "prompt": "Implement a resource-server token verifier that rejects wrong signatures, issuers, audiences, algorithms and missing tenant claims.",
+      "artifacts": ["jwt-verifier.ts", "jwt-verifier.spec.ts"],
+      "checks": [
+        "verifier fetches JWKS and selects by kid",
+        "verifier requires issuer, audience and an algorithm allow-list",
+        "tests cover wrong key, wrong issuer, wrong audience, expiry and missing tenant",
+        "jwt_conformance.py exits 0 for a valid Keycloak token"
+      ],
+      "reference": "assets/backend/reference-service/src/auth/"
+    },
+    {
+      "id": "BE-005",
+      "title": "Enforce PostgreSQL RLS for two tenants",
+      "prompt": "Design an orders schema with tenant_id, memberships, RLS select/insert/update/delete policies, FORCE RLS and cross-tenant tests.",
+      "artifacts": ["schema.sql", "test_rls.py"],
+      "checks": [
+        "run_rls_tests.sh exits 0",
+        "11 tests pass as the unprivileged app role",
+        "tenant A sees only tenant A rows",
+        "wrong-tenant insert/update is rejected",
+        "missing context denies by default",
+        "EXPLAIN uses the tenant/owner/created index"
+      ],
+      "reference": "assets/backend/reference-sql/"
+    },
+    {
+      "id": "BE-006",
+      "title": "Idempotent order creation",
+      "prompt": "Make POST /v1/orders safe to retry: required Idempotency-Key, same response on replay, 409 on payload mismatch, in-flight dedupe.",
+      "artifacts": ["idempotency.store.ts", "idempotency.interceptor.ts", "idempotency.e2e.spec.ts"],
+      "checks": [
+        "two identical requests return the same order id",
+        "same key + different body returns 409",
+        "concurrent duplicates do not create two orders",
+        "missing Idempotency-Key returns 400",
+        "TTL and max-entry bounds are configured"
+      ],
+      "reference": "assets/backend/reference-service/src/idempotency/"
+    },
+    {
+      "id": "BE-007",
+      "title": "Rate limit with headers and tenant fairness",
+      "prompt": "Add per-IP and per-tenant/subject/route token buckets with X-RateLimit headers, Retry-After and 429 problem responses.",
+      "artifacts": ["token-bucket.ts", "rate-limit.guard.ts", "rate-limit.e2e.spec.ts"],
+      "checks": [
+        "burst is allowed up to capacity",
+        "next request returns 429 with Retry-After",
+        "X-RateLimit-Limit/Remaining/Reset are present",
+        "read and write budgets are separate",
+        "tenant A exhaustion does not block tenant B"
+      ],
+      "reference": "assets/backend/reference-service/src/rate-limit/"
+    },
+    {
+      "id": "BE-008",
+      "title": "Lint an OpenAPI contract",
+      "prompt": "Generate an OpenAPI 3 document for /v1/orders and lint operationIds, versioned paths, security, error responses and idempotency headers.",
+      "artifacts": ["openapi.json", "openapi-lint-report.txt"],
+      "checks": [
+        "openapi_lint.py --fail-on error exits 0",
+        "every operation has an operationId",
+        "every path is versioned",
+        "secured operations document 401/403/429 (warnings allowed)",
+        "POST documents Idempotency-Key"
+      ],
+      "reference": "scripts/backend/openapi_lint.py"
+    },
+    {
+      "id": "BE-009",
+      "title": "Authorize realtime channels",
+      "prompt": "Design a WebSocket/SSE channel for tenant orders that authenticates the connection, re-checks channel authorization, handles reconnect and avoids token leakage.",
+      "artifacts": ["realtime-design.md", "gateway.ts"],
+      "checks": [
+        "token is sent in a header or short-lived ticket, not a query string",
+        "channel join checks tenant/membership, not a client-supplied room name",
+        "reconnect fetches a snapshot + cursor",
+        "slow consumers are bounded/closed",
+        "multi-replica fan-out uses Redis/NATS adapter"
+      ],
+      "reference": "references/backend/07-realtime-events.md"
+    },
+    {
+      "id": "BE-010",
+      "title": "Presigned upload with tenant isolation",
+      "prompt": "Design a presigned upload/download flow for tenant files with size/type limits, scanning, signed URLs and path isolation.",
+      "artifacts": ["storage-design.md", "upload-slot.dto.ts"],
+      "checks": [
+        "object key is server-generated and includes tenant prefix",
+        "upload URL expires in 5-15 minutes and is single-object",
+        "content type is verified by magic bytes, not only header",
+        "download requires tenant/owner authorization",
+        "malware scan/quarantine before ready",
+        "EXIF stripped from public images"
+      ],
+      "reference": "references/backend/09-storage.md"
+    },
+    {
+      "id": "BE-011",
+      "title": "Version and deprecate a mobile API",
+      "prompt": "Plan a breaking change to /v1/orders for an Android app with delayed updates. Define versioning, deprecation headers, support window and client negotiation.",
+      "artifacts": ["versioning-policy.md", "migration-guide.md"],
+      "checks": [
+        "breaking changes require a new major version/endpoint",
+        "Deprecation and Sunset headers are specified",
+        "current + previous version supported for 6-12 months",
+        "old clients get a compatible subset or force-update message",
+        "per-version telemetry and contract tests exist"
+      ],
+      "reference": "references/backend/11-api-versioning.md"
+    },
+    {
+      "id": "BE-012",
+      "title": "Reject an unsafe platform combination",
+      "prompt": "A team proposes Appwrite for auth/database, Supabase for realtime/storage and Keycloak for SSO. Review the composition and propose a safer architecture.",
+      "artifacts": ["composition-review.md"],
+      "checks": [
+        "review identifies two BaaS systems of record and two identity layers",
+        "review rejects the combination",
+        "review proposes one system of record and one identity owner",
+        "review explains migration/exit implications",
+        "review references the composition matrix"
+      ],
+      "reference": "references/backend/blueprints/composition-matrix.md"
+    }
+  ]
+}

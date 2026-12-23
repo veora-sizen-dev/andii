@@ -1,0 +1,7 @@
+restartable skippable scheme("[androidx.compose.ui.UiComposable]") fun com.threadline.feature.inbox.InboxRoute(
+  stable filter: InboxFilter
+  stable contentType: ContentType
+  repository: MessageRepository
+  stable modifier: Modifier? = @static <expression>
+  stable nowMillis: Long = @dynamic <expression>
+)

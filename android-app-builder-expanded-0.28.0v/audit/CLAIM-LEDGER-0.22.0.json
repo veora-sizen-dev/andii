@@ -1,0 +1,40 @@
+{
+  "version": "0.22.0",
+  "claims": [
+    {
+      "claim": "Actual artifact and SBOM bytes are independently hashed",
+      "status": "verified_offline",
+      "evidence": "tests/hybrid_mobile/test_independent_verifier.py"
+    },
+    {
+      "claim": "Declared ZIP components are checked against original archive members and bytes",
+      "status": "verified_offline",
+      "evidence": "scripts/hybrid_mobile/independent_verifier.py"
+    },
+    {
+      "claim": "Detached RSA/SHA-256 signatures are mathematically verified with OpenSSL",
+      "status": "verified_offline",
+      "evidence": "signed fixture and test_real_bytes_and_signature_ready"
+    },
+    {
+      "claim": "Public-key trust, GitHub identity, Sigstore transparency, and certificate chains are verified",
+      "status": "unverified",
+      "limitation": "Local verifier receives a public key and does not contact GitHub or a transparency log"
+    },
+    {
+      "claim": "No private key is packaged",
+      "status": "verified_offline",
+      "evidence": "fixture generation removed private.pem; package scan"
+    },
+    {
+      "claim": "Final package preserves all inherited 0.21 members except declared continuity files",
+      "status": "verified_offline",
+      "evidence": "5,759 inherited members compared; zero missing and zero undeclared changes"
+    },
+    {
+      "claim": "Final archive is valid and clean-extractable",
+      "status": "verified_offline",
+      "evidence": "official packager, unzip integrity, quick validation, extracted 21/21 focused tests"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+ "kind": "pluginsupply",
+ "id": "P-24-25",
+ "name": "plugin-supply-chain-auditor",
+ "arch": "analyze"
+}

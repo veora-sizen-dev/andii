@@ -1,0 +1,89 @@
+{
+ "version": "0.24.0",
+ "base": "0.23.0",
+ "note": "Framework/language layer. Skill-level edges: references/skill-dependency-map.json.",
+ "frameworks": {
+  "ios-swift-swiftui": {
+   "module": "references/frameworks/ios-swift-swiftui.md",
+   "language_packs": [
+    "swift"
+   ]
+  },
+  "ios-uikit-objc": {
+   "module": "references/frameworks/ios-uikit-objc.md",
+   "language_packs": [
+    "swift",
+    "objective-c"
+   ]
+  },
+  "android-kotlin-compose": {
+   "module": "references/frameworks/android-kotlin-compose.md",
+   "language_packs": [
+    "kotlin"
+   ]
+  },
+  "android-views-legacy": {
+   "module": "references/frameworks/android-views-legacy.md",
+   "language_packs": [
+    "kotlin"
+   ]
+  },
+  "kmp-compose-multiplatform": {
+   "module": "references/frameworks/kmp-compose-multiplatform.md",
+   "language_packs": [
+    "kotlin"
+   ]
+  },
+  "flutter-dart": {
+   "module": "references/frameworks/flutter-dart.md",
+   "language_packs": [
+    "dart"
+   ]
+  },
+  "react-native-typescript": {
+   "module": "references/frameworks/react-native-typescript.md",
+   "language_packs": [
+    "typescript"
+   ]
+  },
+  "dotnet-maui": {
+   "module": "references/frameworks/dotnet-maui.md",
+   "language_packs": [
+    "csharp"
+   ]
+  },
+  "ionic-capacitor": {
+   "module": "references/frameworks/ionic-capacitor.md",
+   "language_packs": [
+    "typescript"
+   ]
+  }
+ },
+ "languages": {
+  "swift": {
+   "pack": "languages/swift"
+  },
+  "kotlin": {
+   "pack": "languages/kotlin"
+  },
+  "dart": {
+   "pack": "languages/dart"
+  },
+  "typescript": {
+   "pack": "languages/typescript"
+  },
+  "objective-c": {
+   "pack": "languages/objective-c"
+  },
+  "csharp": {
+   "pack": "languages/csharp"
+  }
+ },
+ "integration_docs": [
+  "decision-matrix.md",
+  "interop-contracts.md",
+  "shared-code-rules.md",
+  "consistency.md",
+  "compatibility-matrix.json"
+ ]
+}

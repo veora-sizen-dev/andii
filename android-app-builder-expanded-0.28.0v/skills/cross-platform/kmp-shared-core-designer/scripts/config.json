@@ -1,0 +1,6 @@
+{
+ "kind": "kmpcore",
+ "id": "X-09",
+ "name": "kmp-shared-core-designer",
+ "arch": "generate"
+}

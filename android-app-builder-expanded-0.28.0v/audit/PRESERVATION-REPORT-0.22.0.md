@@ -1,0 +1,3 @@
+# Preservation Report — 0.22.0
+
+The 0.21.0v archive is the input baseline. Final verification compared all 5,759 inherited members byte-for-byte: zero were missing and zero had undeclared changes. Only the declared continuity files changed; the independent verifier, signed fixture, references, tests, evaluations, and audit records are additive. No private signing key is included. The final 0.22 archive passed official packaging, ZIP integrity, clean extraction, quick validation, and the extracted 21/21 focused suite. Final SHA-256 is recorded in `/home/ubuntu/work/andii/android-app-builder-expanded-0.22.0v.sha256`.

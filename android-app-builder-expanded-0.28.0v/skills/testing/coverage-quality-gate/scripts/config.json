@@ -1,0 +1,6 @@
+{
+ "kind": "coverage",
+ "id": "D-08",
+ "name": "coverage-quality-gate",
+ "arch": "validate"
+}

@@ -1,0 +1,6 @@
+{
+ "kind": "sastdast",
+ "id": "E-04",
+ "name": "sast-dast-orchestrator",
+ "arch": "analyze"
+}

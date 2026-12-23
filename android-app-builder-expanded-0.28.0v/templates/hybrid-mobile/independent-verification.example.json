@@ -1,0 +1,37 @@
+{
+  "schema": "android-app-builder-independent-verification/1",
+  "records": [
+    {
+      "artifact_id": "android-release",
+      "artifact_path": "templates/hybrid-mobile/independent-verification-fixture/app-release.aab",
+      "artifact_sha256": "ee1665efeb17f390c9a4a27195424dbb39de062c26c75d3cb5faad9f62c7064d",
+      "sbom_path": "templates/hybrid-mobile/independent-verification-fixture/sbom.json",
+      "sbom_sha256": "7c33140e5e3ab5da5196312117b362ddb7361c8e876bc03dbcdd6e19d0efed60",
+      "signature_path": "templates/hybrid-mobile/independent-verification-fixture/app-release.aab.sig",
+      "signature_sha256": "66f85718c8e8f170476f385c3831e7a9c00f90915995dfeca33711992985444a",
+      "public_key_path": "templates/hybrid-mobile/independent-verification-fixture/public.pem",
+      "components": [
+        {
+          "name": "components/a.txt",
+          "verification_path": "components/a.txt",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "b6a98d9ce9a2d9149288fa3df42d377c3e42737afdcdaf714e33c0a100b51060"
+            }
+          ]
+        },
+        {
+          "name": "components/b.txt",
+          "verification_path": "components/b.txt",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "f2c82decdd7181cf98945929a62598db7e6b477e11f6e0eb0ae97020eff151ad"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

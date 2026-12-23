@@ -1,0 +1,8 @@
+# Template only — adapt to the host CI and never commit signing secrets
+name: hybrid-mobile-evidence
+on: [pull_request]
+jobs:
+  shared-contracts: {runs-on: ubuntu-latest, steps: [{run: common-tests}]}
+  android: {runs-on: ubuntu-latest, steps: [{run: gradle-checks}]}
+  ios: {runs-on: macos-latest, steps: [{run: xcode-checks}]}
+  release-evidence: {needs: [shared-contracts, android, ios], steps: [{run: collect-separate-artifacts}]}

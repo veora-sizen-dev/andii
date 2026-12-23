@@ -1,0 +1,23 @@
+package __PACKAGE__.feature.__FEATURE__
+
+import app.cash.turbine.test
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.test.runTest
+import org.junit.Test
+import kotlin.test.assertEquals
+
+class __FEATURE__ViewModelTest {
+    @Test
+    fun `repository values become content state`() = runTest {
+        val values = MutableStateFlow(listOf(__ITEM__(id = "1")))
+        val repository = object : __FEATURE__Repository {
+            override fun observe(tenantId: String) = values
+            override suspend fun refresh(tenantId: String) = Result.success(Unit)
+        }
+        val viewModel = __FEATURE__ViewModel(repository, tenantId = "tenant-1")
+        viewModel.state.test {
+            assertEquals(true, awaitItem().isLoading)
+            assertEquals(listOf(__ITEM__(id = "1")), awaitItem().items)
+        }
+    }
+}

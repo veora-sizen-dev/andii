@@ -1,0 +1,27 @@
+[
+  {
+    "claim": "AI gateway contract and usage-ledger schemas are syntactically valid JSON and meet the package offline boundary checks",
+    "evidence": "scripts/ai_gateway/validate_blueprint.py and tests/ai_gateway/test_blueprint.py",
+    "status": "verified offline: JSON parsing, structural invariants, and seven deterministic tests passed"
+  },
+  {
+    "claim": "Retry/fallback examples are bounded, policy-gated and do not retry after visible output",
+    "evidence": "scripts/ai_gateway/policy.py and tests/ai_gateway/test_blueprint.py",
+    "status": "verified offline: deterministic boundary tests passed"
+  },
+  {
+    "claim": "AI gateway blueprint preserves all existing six agent adapters and examples byte-for-byte",
+    "evidence": "scripts/audit/verify_preservation.py against uploaded 0.11.0 archive",
+    "status": "verified: 0 missing baseline members; 3 declared metadata changes; 0 unexpected changes"
+  },
+  {
+    "claim": "Blueprint is a live production gateway, enforces deployed quotas/spend ceilings, or has provider cancellation guarantees",
+    "evidence": "No live implementation or provider/deployment tests were run",
+    "status": "not claimed"
+  },
+  {
+    "claim": "LiteLLM public APIs are pinned/revalidated by this version",
+    "evidence": "No LiteLLM dependency or adapter API changes; existing 1.113.2 adapter was inspected; upstream behavior is version-specific",
+    "status": "not claimed"
+  }
+]

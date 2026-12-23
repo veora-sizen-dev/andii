@@ -1,0 +1,3 @@
+version: 1
+agents: [orchestrator, intake, product-architect, prompt-engineer, android-compose, backend-data, ai-rag, integrations, canva-design, security-reviewer, testing-release, research]
+shared_write: forbidden_without_orchestrator_scope

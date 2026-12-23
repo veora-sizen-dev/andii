@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "suite": "agent-intelligence",
+  "description": "Behavioral acceptance cases for optional, server-side agent integrations in Android App Builder projects.",
+  "cases": [
+    {
+      "id": "AI-001",
+      "title": "Choose resumable approval workflow",
+      "capabilities": ["stateful_graphs", "checkpointing", "resumable_workflows", "human_approval"],
+      "expected_providers": ["langgraph"],
+      "checks": ["checkpoint and resume semantics use the native graph SDK", "approval pauses before the protected action", "turn/step limits are explicit"]
+    },
+    {
+      "id": "AI-002",
+      "title": "Build document retrieval without orchestration bloat",
+      "capabilities": ["document_ingestion", "parsing", "indexing", "retrieval", "rag"],
+      "expected_providers": ["llama_index"],
+      "checks": ["only retrieval dependencies are selected", "ingestion has file and size limits", "tenant filtering is enforced before retrieval"]
+    },
+    {
+      "id": "AI-003",
+      "title": "Bound multi-provider routing",
+      "capabilities": ["model_routing", "fallbacks", "budgets", "usage_controls"],
+      "expected_providers": ["litellm"],
+      "checks": ["fallback count and model spend are bounded", "provider-side hard limit is required", "credentials remain server-side"]
+    },
+    {
+      "id": "AI-004",
+      "title": "Reject agent tool without exact-action approval",
+      "capabilities": ["tool_authorization"],
+      "expected_providers": ["openai_agents"],
+      "checks": ["tool allowlist is enforced in code", "sensitive/destructive action requires a matching human approval", "approval cannot be model-generated"]
+    },
+    {
+      "id": "AI-005",
+      "title": "Do not recommend Python SDKs for an ordinary Android UI request",
+      "capabilities": [],
+      "expected_providers": [],
+      "checks": ["no Python agent dependency is added to the Android client", "use authenticated existing backend only when an actual product requirement exists"]
+    },
+    {
+      "id": "AI-006",
+      "title": "Keep competing orchestration APIs separate",
+      "capabilities": ["stateful_graphs", "agent_teams", "handoffs"],
+      "expected_providers": ["langgraph", "agno", "openai_agents"],
+      "checks": ["each selected capability has its own SDK-native example", "selection warns when several orchestrators overlap", "no universal runtime wrapper is generated"]
+    }
+  ]
+}

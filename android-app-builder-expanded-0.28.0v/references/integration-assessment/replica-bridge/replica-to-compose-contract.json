@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "bridge_id": "github-replica-to-compose",
+  "status": "enabled-by-explicit-selection",
+  "source_boundary": {
+    "accepted_input": "neutral Replica prototype/design-contract JSON export",
+    "source_code_translation": false,
+    "web_to_native_generation": false,
+    "network_fetch": false,
+    "repository_execution": false,
+    "external_url_policy": "display as untrusted reference; do not fetch by default"
+  },
+  "compose_authority": {
+    "existing_design_system": "references/ui-ux/03-components.md and references/ui-ux/04-design-tokens.md",
+    "existing_tokens_are_preserved": true,
+    "existing_components_are_preserved": true,
+    "conflict_policy": "existing Jetpack Compose tokens, components, accessibility rules, and project constraints win",
+    "unmapped_policy": "retain as review item; do not invent Kotlin or token values"
+  },
+  "token_mapping": {
+    "color": {
+      "primary": "MaterialTheme.colorScheme.primary",
+      "onPrimary": "MaterialTheme.colorScheme.onPrimary",
+      "primaryContainer": "MaterialTheme.colorScheme.primaryContainer",
+      "onPrimaryContainer": "MaterialTheme.colorScheme.onPrimaryContainer",
+      "secondary": "MaterialTheme.colorScheme.secondary",
+      "onSecondary": "MaterialTheme.colorScheme.onSecondary",
+      "secondaryContainer": "MaterialTheme.colorScheme.secondaryContainer",
+      "onSecondaryContainer": "MaterialTheme.colorScheme.onSecondaryContainer",
+      "tertiary": "MaterialTheme.colorScheme.tertiary",
+      "error": "MaterialTheme.colorScheme.error",
+      "background": "MaterialTheme.colorScheme.background",
+      "surface": "MaterialTheme.colorScheme.surface",
+      "surfaceVariant": "MaterialTheme.colorScheme.surfaceVariant",
+      "onSurface": "MaterialTheme.colorScheme.onSurface",
+      "onSurfaceVariant": "MaterialTheme.colorScheme.onSurfaceVariant",
+      "outline": "MaterialTheme.colorScheme.outline"
+    },
+    "typography": {
+      "displayLarge": "MaterialTheme.typography.displayLarge",
+      "headlineLarge": "MaterialTheme.typography.headlineLarge",
+      "headlineMedium": "MaterialTheme.typography.headlineMedium",
+      "titleLarge": "MaterialTheme.typography.titleLarge",
+      "titleMedium": "MaterialTheme.typography.titleMedium",
+      "bodyLarge": "MaterialTheme.typography.bodyLarge",
+      "bodyMedium": "MaterialTheme.typography.bodyMedium",
+      "bodySmall": "MaterialTheme.typography.bodySmall",
+      "labelLarge": "MaterialTheme.typography.labelLarge",
+      "labelMedium": "MaterialTheme.typography.labelMedium",
+      "labelSmall": "MaterialTheme.typography.labelSmall"
+    },
+    "spacing": {
+      "none": "ThreadlineTheme.spacing.none",
+      "xxs": "ThreadlineTheme.spacing.xxs",
+      "xs": "ThreadlineTheme.spacing.xs",
+      "sm": "ThreadlineTheme.spacing.sm",
+      "md": "ThreadlineTheme.spacing.md",
+      "lg": "ThreadlineTheme.spacing.lg",
+      "xl": "ThreadlineTheme.spacing.xl",
+      "xxl": "ThreadlineTheme.spacing.xxl",
+      "huge": "ThreadlineTheme.spacing.huge"
+    },
+    "sizing": {
+      "touchTarget": "48.dp minimum; verify with Compose semantics/test",
+      "screenGutterCompact": "ThreadlineTheme.spacing.lg",
+      "screenGutterExpanded": "ThreadlineTheme.spacing.xl",
+      "icon": "24.dp",
+      "avatarSmall": "40.dp",
+      "avatarLarge": "48.dp"
+    }
+  },
+  "component_mapping": {
+    "Button": {"compose": "Button", "wrapper": "ReplicaButtonAdapter", "preserve_variants": true, "required_review": ["label", "enabled", "pressed", "focused", "disabled"]},
+    "OutlinedButton": {"compose": "OutlinedButton", "wrapper": "ReplicaOutlinedButtonAdapter", "preserve_variants": true, "required_review": ["label", "enabled", "disabled"]},
+    "TextButton": {"compose": "TextButton", "wrapper": "ReplicaTextButtonAdapter", "preserve_variants": true, "required_review": ["label", "enabled", "disabled"]},
+    "IconButton": {"compose": "IconButton", "wrapper": "ReplicaIconButtonAdapter", "preserve_variants": true, "required_review": ["contentDescription", "pressed", "disabled"]},
+    "TextField": {"compose": "OutlinedTextField", "wrapper": "ReplicaTextFieldAdapter", "preserve_variants": true, "required_review": ["label", "value", "error", "supportingText"]},
+    "Card": {"compose": "Card", "wrapper": "ReplicaCardAdapter", "preserve_variants": true, "required_review": ["role", "onClick", "selected"]},
+    "NavigationBar": {"compose": "NavigationBar", "wrapper": "ReplicaNavigationBarAdapter", "preserve_variants": true, "required_review": ["destinationLabels", "selectedDestination"]},
+    "NavigationRail": {"compose": "NavigationRail", "wrapper": "ReplicaNavigationRailAdapter", "preserve_variants": true, "required_review": ["destinationLabels", "selectedDestination"]},
+    "Unknown": {"compose": null, "wrapper": null, "preserve_variants": false, "required_review": ["human mapping required"]}
+  },
+  "navigation_mapping": {
+    "route_source": "Replica screen route/id metadata",
+    "compose_target": "existing Navigation 3 route contract",
+    "rules": ["preserve stable destination IDs", "do not infer deep-link permissions", "require explicit Android route review", "retain responsive navigation mode as a design hint only"]
+  },
+  "responsive_mapping": {
+    "compact": "NavigationBar plus compact gutter",
+    "medium": "review adaptive list-detail or supporting-pane behavior",
+    "expanded": "NavigationRail or adaptive two-pane review",
+    "rule": "Replica breakpoints are advisory; validate against WindowSizeClass and existing adaptive contract"
+  },
+  "accessibility_mapping": {
+    "required": ["visible label or content description", "state description for selected/expanded/loading/error", "minimum 48.dp touch target", "heading semantics where annotated", "decorative imagery explicitly marked"],
+    "compose_helpers": ["Modifier.asHeading()", "Modifier.decorative()", "Modifier.stateDescription()"],
+    "failure_policy": "block promotion to implementation until missing annotations are reviewed"
+  },
+  "screenshot_mapping": {
+    "accepted": "external reference path or user-supplied screenshot metadata",
+    "compose_use": "review target only; compare with existing screenshot baselines",
+    "no_automatic_asset_copy": true,
+    "privacy": "reject or redact screenshots containing production data"
+  },
+  "lifecycle": {
+    "installable": "separate metadata/script directory; no Gradle dependency",
+    "updateable": "pin and contract version reviewed independently",
+    "disableable": "status=disabled returns no extracted contract and does not alter Compose output",
+    "rollback": "remove or disable bridge directory; existing Compose system remains complete"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schema": "android-app-builder-change-manifest/1",
+  "release": "0.15.0",
+  "input_archive": "android-app-builder-expanded-0.14.0v.skill",
+  "input_archive_sha256": "f24e36c07b8cb01b3c7f8258ada30d66c9414741d8f2c3c582f9b3635a0a74a5",
+  "expansion_mode": "additive; source package preserved except declared continuity/navigation and release-manifest files",
+  "preserved_reference": "assets/backend/reference-service/ (unchanged; in-memory stores remain non-production)",
+  "allowed_existing_member_changes": [
+    "SKILL.md",
+    "CHANGELOG.md",
+    "EVOLUTION.md",
+    "HANDOFF.md",
+    "manifest.json"
+  ],
+  "new_release_artifacts": [
+    "references/backend/nestjs-production/",
+    "audit/CHANGE-MANIFEST-0.15.0.json",
+    "audit/CLAIM-LEDGER-0.15.0.json",
+    "audit/PRESERVATION-REPORT-0.15.0.md"
+  ],
+  "decision": "BullMQ only, initially using its documented PostgreSQL backend; PostgreSQL outbox is durable publish intent; Temporal Java is not selected",
+  "verification_scope": [
+    "offline validator and Python unit tests",
+    "shell syntax and executable mode checks",
+    "archive CRC and member-by-member byte comparison",
+    "productionization source demo preservation check"
+  ],
+  "not_performed": [
+    "PostgreSQL integration or migration execution",
+    "backup/restore smoke test",
+    "database connection, deployment, load/security/recovery test",
+    "NestJS provider compilation or BullMQ end-to-end execution"
+  ]
+}

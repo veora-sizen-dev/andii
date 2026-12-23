@@ -1,0 +1,47 @@
+// Copyright 2026 __ProjectName__. Licensed under the Apache License, Version 2.0.
+package __PACKAGE__
+
+import com.google.common.truth.Truth.assertThat
+import kotlinx.coroutines.ExperimentalCoroutinesApi
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.test.runTest
+import org.junit.Rule
+import org.junit.Test
+
+@OptIn(ExperimentalCoroutinesApi::class)
+class __Screen__ViewModelTest {
+
+    @get:Rule
+    val mainDispatcherRule = MainDispatcherRule()
+
+    @Test
+    fun `loads items and clears the loading flag`() = runTest {
+        val viewModel = __Screen__ViewModel(load = { Result.success(listOf("alpha", "beta")) })
+
+        assertThat(viewModel.uiState.value.isLoading).isFalse()
+        assertThat(viewModel.uiState.value.items).containsExactly("alpha", "beta").inOrder()
+    }
+
+    @Test
+    fun `failure exposes the error state and emits one effect`() = runTest {
+        val viewModel = __Screen__ViewModel(load = { Result.failure(IllegalStateException("offline")) })
+
+        assertThat(viewModel.uiState.value.error).isTrue()
+        assertThat(viewModel.effects.first()).isEqualTo(__Screen__Effect.ShowError)
+    }
+
+    @Test
+    fun `retry reloads after a failure`() = runTest {
+        var attempts = 0
+        val viewModel = __Screen__ViewModel(
+            load = {
+                attempts++
+                if (attempts == 1) Result.failure(IllegalStateException("offline")) else Result.success(listOf("recovered"))
+            },
+        )
+        viewModel.onAction(__Screen__Action.Retry)
+
+        assertThat(viewModel.uiState.value.items).containsExactly("recovered")
+        assertThat(viewModel.uiState.value.error).isFalse()
+    }
+}

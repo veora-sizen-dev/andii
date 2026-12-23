@@ -1,0 +1,78 @@
+{
+  "manifests": [
+    {
+      "path": "assets/backend/reference-service/package-lock.json",
+      "sha256": "b709136580ecf4a850d21594d901e122fd5d474785807e94dc4eb619b1995666",
+      "size_bytes": 129990
+    },
+    {
+      "path": "assets/backend/reference-service/package.json",
+      "sha256": "4046de18010d2c783a51a409c825f2290852e2b0575d39899f48d7ba75c40293",
+      "size_bytes": 929
+    },
+    {
+      "path": "assets/ui-ux/reference-app/app/build.gradle.kts",
+      "sha256": "36972c6ab464d2d57ab9c3335b65ddf7e50de08dd518b7a53707142fbda062e5",
+      "size_bytes": 2429
+    },
+    {
+      "path": "assets/ui-ux/reference-app/build.gradle.kts",
+      "sha256": "2121e1a536b0b4b51973721a43baa78f4fc9f7856bea5baf54d1519e881e889b",
+      "size_bytes": 903
+    },
+    {
+      "path": "assets/ui-ux/reference-app/core/data/build.gradle.kts",
+      "sha256": "b6c38275b6a12a476f2102b25a1cd76330334cc403889a111e44290d74d90607",
+      "size_bytes": 734
+    },
+    {
+      "path": "assets/ui-ux/reference-app/core/designsystem/build.gradle.kts",
+      "sha256": "41dd3e39ddb9dc40be2980ef7f843b2a4feca67f0588f0a7cfd63c7d830f881c",
+      "size_bytes": 1870
+    },
+    {
+      "path": "assets/ui-ux/reference-app/core/model/build.gradle.kts",
+      "sha256": "756f1a813eaad2b48c3d8afd37df03bddb3c0c4252fccd039111c070603874f2",
+      "size_bytes": 792
+    },
+    {
+      "path": "assets/ui-ux/reference-app/core/ui/build.gradle.kts",
+      "sha256": "b4aaae4201a3e9916824e4fd4bc1ad303db5a57909d198b0d9c0426e8ffe06d0",
+      "size_bytes": 1855
+    },
+    {
+      "path": "assets/ui-ux/reference-app/feature/inbox/build.gradle.kts",
+      "sha256": "fc70501a69ff6dd6e307e842824d0aa21c6be9efc9424d6423c8ff3fb26856e6",
+      "size_bytes": 2561
+    },
+    {
+      "path": "assets/ui-ux/reference-app/gradle/libs.versions.toml",
+      "sha256": "29f374fa4c0fe29700632d05c583ecc3f2c16c8e85565b15d9032faad956e3de",
+      "size_bytes": 4585
+    },
+    {
+      "path": "references/source-materials/AI-Agent-Skills-Library-main (1)/AI-Agent-Skills-Library-main/organized-skills/frontend-ui-design/ui-styling/scripts/requirements.txt",
+      "sha256": "09402d2d274248e18bb5fd0a0267fd7cbf99b7a2440e73e87f054aa8f259f9da",
+      "size_bytes": 444
+    },
+    {
+      "path": "references/source-materials/AI-Agent-Skills-Library-main (1)/AI-Agent-Skills-Library-main/organized-skills/frontend-ui-design/ui-styling/scripts/tests/requirements.txt",
+      "sha256": "80846c98ee02a7e9651ec4eee6709f840b785646b469aad5284ab7ab9b344f17",
+      "size_bytes": 52
+    },
+    {
+      "path": "references/source-materials/manus-skills-main/manus-skills-main/skills/integration-skills/mcp-builder/scripts/requirements.txt",
+      "sha256": "d5d7558b2368ecea9dfeed7d1fbc71ee9e0750bebd1282faa527d528a344c3c7",
+      "size_bytes": 29
+    },
+    {
+      "path": "references/source-materials/manus-skills-marketplace-main/manus-skills-marketplace-main/package.json",
+      "sha256": "2046e95efcb63f11625a2a49be6ae1a7058c9ff14421b6b7ef3a5f11099fc706",
+      "size_bytes": 3352
+    }
+  ],
+  "notes": [
+    "Static manifest discovery only; dependency resolution and builds were not run."
+  ],
+  "schema_version": "1.0"
+}

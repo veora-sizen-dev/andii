@@ -1,0 +1,23 @@
+{
+  "properties": {
+    "acceptance": {
+      "type": "array"
+    },
+    "features": {
+      "type": "array"
+    },
+    "product": {
+      "type": "object"
+    },
+    "stack": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "product",
+    "stack",
+    "features",
+    "acceptance"
+  ],
+  "type": "object"
+}

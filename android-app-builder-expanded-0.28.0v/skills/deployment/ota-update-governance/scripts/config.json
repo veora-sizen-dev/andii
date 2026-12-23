@@ -1,0 +1,6 @@
+{
+ "kind": "otagovernance",
+ "id": "P-24-30",
+ "name": "ota-update-governance",
+ "arch": "validate"
+}

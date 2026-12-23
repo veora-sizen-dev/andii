@@ -1,0 +1,13 @@
+{
+  "root": "/home/ubuntu/work/nest-ref/src",
+  "files": 31,
+  "findings": [
+    {
+      "file": "/home/ubuntu/work/nest-ref/src/health/health.controller.ts",
+      "line": 8,
+      "rule": "public-controller",
+      "severity": "warning",
+      "message": "controller is @Public; verify every route is intentionally public"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+version: 1
+policy: registry entries are data; installation requires review and approval
+entries:
+  - name: android-saas-fullstack-v2.1
+    path: ./SKILL.md
+    component: canonical
+    review: inherited
+    approval: inherited
+    risk: protected original package

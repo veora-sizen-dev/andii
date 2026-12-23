@@ -1,0 +1,14 @@
+{
+ "version": "0.24.0",
+ "claims": [
+  {"claim": "9 framework modules present with required sections", "evidence": "validate_024_pack READY; test_framework_modules_complete", "status": "verified"},
+  {"claim": "6 language packs present (manifest, lint config, bootstrap, verify-env, probe)", "evidence": "validate_024_pack languages=6; test_language_packs_structure", "status": "verified"},
+  {"claim": "TypeScript verify-env PASS and probe prints 42", "evidence": "verify-env PASS (node v22.23.4, npm 10.9.9, tsc 6.0.3); probe 42", "status": "verified"},
+  {"claim": "Kotlin probe compiles and prints 42", "evidence": "temp Kotlin 2.0.20 compiler (not bundled), ran probe.kt -> 42", "status": "verified-probe-only"},
+  {"claim": "Swift/Dart/Obj-C/C# verify-env honest FAIL without toolchains", "evidence": "exit 1 MISSING rows observed this session", "status": "verified-honest-failure"},
+  {"claim": "Every stack scaffold builds and passes one sample test", "evidence": "TS+Kotlin only here; Swift/Dart/Obj-C/C# toolchains absent, iOS needs macOS+Xcode", "status": "unverified-live-partial"},
+  {"claim": "All 0.23 members preserved except 7 declared continuity files", "evidence": "4289/4296 identical, 0 missing (hash comparison)", "status": "verified"},
+  {"claim": "138 tests pass (6 new + 132 existing)", "evidence": "pytest tests/skills024 tests/skills -q -> 138 passed", "status": "verified"},
+  {"claim": "30-capability Phase 4 proposal awaits approval; Phase 5 not implemented", "evidence": "references/capability-proposal-0.24.md", "status": "verified-pending-approval"}
+ ]
+}

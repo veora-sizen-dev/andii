@@ -1,0 +1,12 @@
+{
+  "version": "0.20.0",
+  "cases": [
+    {"id": "ready-requires-both-platforms", "assert": "READY requires shared, Android, and iOS required evidence plus valid artifacts and provenance"},
+    {"id": "failed-check-blocks", "assert": "a failed required check produces BLOCKED"},
+    {"id": "unverified-is-not-ready", "assert": "unverified or missing required evidence produces NEEDS_WORK"},
+    {"id": "platform-isolation", "assert": "Android evidence cannot satisfy an iOS category and cross-platform category claims are rejected"},
+    {"id": "digest-validation", "assert": "release artifacts require a 64-character hexadecimal SHA-256 digest"},
+    {"id": "attestation-limit", "assert": "provenance evidence is recorded separately and is not treated as a security or store-approval guarantee"},
+    {"id": "read-only", "assert": "the gate parses and reports without executing project commands or accessing credentials"}
+  ]
+}

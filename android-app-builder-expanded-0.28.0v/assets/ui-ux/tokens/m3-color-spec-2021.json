@@ -1,0 +1,568 @@
+{
+ "schemaVersion": 1,
+ "name": "m3-color-spec-2021",
+ "description": "Material 3 tonal-spot role tone curves (ColorSpec2021), sampled at contrast levels -1,-0.5,0,0.5,1 and linearly interpolated.",
+ "source": "material-color-utilities 0.4.0 (npm @material/material-color-utilities), ColorSpec2021 via SchemeTonalSpot",
+ "sourceUrl": "https://github.com/material-foundation/material-color-utilities",
+ "license": "Apache-2.0",
+ "derivedAt": "2026-12-11",
+ "derivationScript": "scripts/ui_ux/derive_spec_table.cjs",
+ "contrastLevels": [
+  -1,
+  -0.5,
+  0,
+  0.5,
+  1
+ ],
+ "paletteRules": {
+  "primary": {
+   "hueOffset": 0,
+   "chromaFromSeed": true
+  },
+  "secondary": {
+   "hueOffset": 0,
+   "chroma": 16
+  },
+  "tertiary": {
+   "hueOffset": 60,
+   "chroma": 24
+  },
+  "neutral": {
+   "hueOffset": 0,
+   "chroma": 6
+  },
+  "neutralVariant": {
+   "hueOffset": 0,
+   "chroma": 8
+  },
+  "error": {
+   "hue": 25,
+   "chroma": 84
+  }
+ },
+ "tolerance": "+/- 1 per 8-bit channel versus the official implementation",
+ "table": {
+  "dark": {
+   "primary": [
+    59.92,
+    61.4,
+    80.08,
+    87.8,
+    94.82
+   ],
+   "onPrimary": [
+    16.78,
+    8.62,
+    20.15,
+    14.99,
+    0
+   ],
+   "primaryContainer": [
+    24.6,
+    24.6,
+    29.91,
+    59.92,
+    78.63
+   ],
+   "onPrimaryContainer": [
+    55.15,
+    61.82,
+    89.98,
+    0,
+    3.08
+   ],
+   "secondary": [
+    60.0,
+    61.18,
+    79.84,
+    87.82,
+    94.82
+   ],
+   "onSecondary": [
+    16.95,
+    8.65,
+    19.89,
+    15.06,
+    0
+   ],
+   "secondaryContainer": [
+    24.43,
+    24.43,
+    30.14,
+    60.0,
+    78.75
+   ],
+   "onSecondaryContainer": [
+    55.25,
+    61.56,
+    89.94,
+    0,
+    3.02
+   ],
+   "tertiary": [
+    60.01,
+    61.28,
+    80.07,
+    87.77,
+    94.7
+   ],
+   "onTertiary": [
+    16.8,
+    8.73,
+    20.08,
+    14.83,
+    0
+   ],
+   "tertiaryContainer": [
+    24.36,
+    24.36,
+    30.03,
+    60.01,
+    78.63
+   ],
+   "onTertiaryContainer": [
+    55.21,
+    61.66,
+    90.06,
+    0,
+    3.01
+   ],
+   "error": [
+    59.96,
+    61.22,
+    80.09,
+    87.83,
+    94.8
+   ],
+   "onError": [
+    16.9,
+    8.68,
+    20.1,
+    14.91,
+    0
+   ],
+   "errorContainer": [
+    24.41,
+    24.41,
+    29.97,
+    59.96,
+    78.58
+   ],
+   "onErrorContainer": [
+    55.05,
+    61.7,
+    89.98,
+    0,
+    3.09
+   ],
+   "background": [
+    5.85,
+    5.85,
+    5.85,
+    5.85,
+    5.85
+   ],
+   "onBackground": [
+    41.62,
+    41.62,
+    89.87,
+    89.87,
+    89.87
+   ],
+   "surface": [
+    5.85,
+    5.85,
+    5.85,
+    5.85,
+    5.85
+   ],
+   "onSurface": [
+    66.87,
+    74.66,
+    89.87,
+    100,
+    100
+   ],
+   "surfaceVariant": [
+    29.97,
+    29.97,
+    29.97,
+    29.97,
+    29.97
+   ],
+   "onSurfaceVariant": [
+    54.69,
+    61.25,
+    79.92,
+    87.8,
+    100
+   ],
+   "surfaceTint": [
+    80.08,
+    80.08,
+    80.08,
+    80.08,
+    80.08
+   ],
+   "inverseSurface": [
+    89.87,
+    89.87,
+    89.87,
+    89.87,
+    89.87
+   ],
+   "inverseOnSurface": [
+    42.44,
+    35.8,
+    19.92,
+    17.01,
+    0
+   ],
+   "inversePrimary": [
+    53.73,
+    47.32,
+    39.99,
+    30.66,
+    30.66
+   ],
+   "shadow": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "scrim": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "outline": [
+    35.57,
+    46.68,
+    60.11,
+    72.54,
+    94.83
+   ],
+   "outlineVariant": [
+    24.54,
+    24.54,
+    29.97,
+    59.75,
+    78.47
+   ],
+   "surfaceDim": [
+    5.85,
+    5.85,
+    5.85,
+    5.85,
+    5.85
+   ],
+   "surfaceBright": [
+    24.02,
+    24.02,
+    24.02,
+    28.93,
+    34.07
+   ],
+   "surfaceContainerLowest": [
+    3.94,
+    3.94,
+    3.94,
+    2.06,
+    0
+   ],
+   "surfaceContainerLow": [
+    10.18,
+    10.18,
+    10.18,
+    11.17,
+    12.16
+   ],
+   "surfaceContainer": [
+    12.16,
+    12.16,
+    12.16,
+    16.06,
+    19.92
+   ],
+   "surfaceContainerHigh": [
+    17.01,
+    17.01,
+    17.01,
+    20.87,
+    24.95
+   ],
+   "surfaceContainerHighest": [
+    22.11,
+    22.11,
+    22.11,
+    25.84,
+    30.11
+   ]
+  },
+  "light": {
+   "primary": [
+    48.9,
+    45.29,
+    39.99,
+    22.79,
+    18.0
+   ],
+   "onPrimary": [
+    99.02,
+    100,
+    100,
+    100,
+    100
+   ],
+   "primaryContainer": [
+    86.58,
+    86.58,
+    89.98,
+    46.08,
+    31.08
+   ],
+   "onPrimaryContainer": [
+    51.22,
+    44.89,
+    29.91,
+    100,
+    100
+   ],
+   "secondary": [
+    48.95,
+    45.34,
+    40.03,
+    22.63,
+    17.99
+   ],
+   "onSecondary": [
+    99.02,
+    100,
+    100,
+    100,
+    100
+   ],
+   "secondaryContainer": [
+    86.65,
+    86.65,
+    89.94,
+    46.15,
+    31.05
+   ],
+   "onSecondaryContainer": [
+    51.05,
+    44.94,
+    30.14,
+    100,
+    100
+   ],
+   "tertiary": [
+    48.88,
+    45.2,
+    40.11,
+    22.72,
+    18.14
+   ],
+   "onTertiary": [
+    99.02,
+    100,
+    100,
+    100,
+    100
+   ],
+   "tertiaryContainer": [
+    86.52,
+    86.52,
+    90.06,
+    45.99,
+    31.04
+   ],
+   "onTertiaryContainer": [
+    51.19,
+    45.05,
+    30.03,
+    100,
+    100
+   ],
+   "error": [
+    48.96,
+    45.32,
+    40.0,
+    22.75,
+    17.9
+   ],
+   "onError": [
+    99.02,
+    100,
+    100,
+    100,
+    100
+   ],
+   "errorContainer": [
+    86.53,
+    86.53,
+    89.98,
+    45.92,
+    31.11
+   ],
+   "onErrorContainer": [
+    51.18,
+    45.02,
+    29.97,
+    100,
+    100
+   ],
+   "background": [
+    97.88,
+    97.88,
+    97.88,
+    97.88,
+    97.88
+   ],
+   "onBackground": [
+    59.66,
+    59.66,
+    10.18,
+    10.18,
+    10.18
+   ],
+   "surface": [
+    97.88,
+    97.88,
+    97.88,
+    97.88,
+    97.88
+   ],
+   "onSurface": [
+    40.36,
+    33.68,
+    10.18,
+    5.03,
+    0
+   ],
+   "surfaceVariant": [
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0
+   ],
+   "onSurfaceVariant": [
+    51.47,
+    45.16,
+    29.97,
+    22.74,
+    0
+   ],
+   "surfaceTint": [
+    39.99,
+    39.99,
+    39.99,
+    39.99,
+    39.99
+   ],
+   "inverseSurface": [
+    19.92,
+    19.92,
+    19.92,
+    19.92,
+    19.92
+   ],
+   "inverseOnSurface": [
+    62.99,
+    70.6,
+    95.1,
+    95.1,
+    100
+   ],
+   "inversePrimary": [
+    50.96,
+    57.5,
+    80.08,
+    80.08,
+    80.08
+   ],
+   "shadow": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "scrim": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "outline": [
+    72.54,
+    59.75,
+    49.97,
+    35.02,
+    18.13
+   ],
+   "outlineVariant": [
+    86.73,
+    86.73,
+    79.92,
+    45.88,
+    31.17
+   ],
+   "surfaceDim": [
+    87.01,
+    87.01,
+    87.01,
+    80.09,
+    75.03
+   ],
+   "surfaceBright": [
+    97.88,
+    97.88,
+    97.88,
+    97.88,
+    97.88
+   ],
+   "surfaceContainerLowest": [
+    100,
+    100,
+    100,
+    100,
+    100
+   ],
+   "surfaceContainerLow": [
+    96.15,
+    96.15,
+    96.15,
+    96.15,
+    95.1
+   ],
+   "surfaceContainer": [
+    94.06,
+    94.06,
+    94.06,
+    91.95,
+    89.87
+   ],
+   "surfaceContainerHigh": [
+    91.95,
+    91.95,
+    91.95,
+    88.07,
+    84.87
+   ],
+   "surfaceContainerHighest": [
+    89.87,
+    89.87,
+    89.87,
+    84.08,
+    80.09
+   ]
+  }
+ }
+}

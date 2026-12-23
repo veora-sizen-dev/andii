@@ -1,0 +1,22 @@
+# setup-pre-commit
+
+Use this skill to: Set up Husky pre-commit hooks with lint-staged (Prettier), type checking, and tests in the current repo. Use when user wants to add pre-commit hooks, set up Husky, configure lint-staged, or add commit-time formatting/typechecking/testing.
+
+Inputs: user request, project context, and files under `organized-skills/code-quality-testing/setup-pre-commit`.
+Outputs: the artifact requested by the skill and a concise validation summary.
+
+Steps:
+1. Read `organized-skills/code-quality-testing/setup-pre-commit/SKILL.md`.
+2. Use important files: `SKILL.md`.
+3. Apply detected dependencies: none detected.
+4. Execute the preserved workflow and produce the requested output.
+
+Rules:
+- Keep all original constraints and edge cases.
+- Do not summarize away technical details.
+- Report assumptions and validation.
+
+## Source Mapping
+- Original path: `setup-pre-commit`
+- Organized path: `organized-skills/code-quality-testing/setup-pre-commit`
+- Category: `code-quality-testing`

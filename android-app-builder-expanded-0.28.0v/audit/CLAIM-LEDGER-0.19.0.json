@@ -1,0 +1,20 @@
+{
+  "version": "0.19.0",
+  "claims": [
+    {
+      "claim": "Hybrid compatibility contract covers Android and iOS adapters",
+      "status": "to_verify",
+      "evidence": "references/hybrid-mobile/compatibility-matrix.json"
+    },
+    {
+      "claim": "Platform builds and signed releases work",
+      "status": "unverified",
+      "limitation": "no Android SDK/Xcode/signing/store environment used"
+    },
+    {
+      "claim": "Prior package members are byte-preserved except declared continuity files",
+      "status": "to_verify",
+      "evidence": "audit/PRESERVATION-REPORT-0.19.0.md"
+    }
+  ]
+}

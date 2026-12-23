@@ -1,0 +1,6 @@
+{
+ "kind": "package",
+ "id": "C-04",
+ "name": "artifact-packager",
+ "arch": "generate"
+}

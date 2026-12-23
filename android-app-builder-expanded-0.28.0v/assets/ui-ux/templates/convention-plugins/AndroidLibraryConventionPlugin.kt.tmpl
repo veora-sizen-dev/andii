@@ -1,0 +1,30 @@
+/*
+ * Base configuration for every :core:* and :feature:* Android library.
+ * Adapted from Now in Android build-logic (Apache-2.0).
+ */
+package __PACKAGE__
+
+import com.android.build.api.dsl.LibraryExtension
+import org.gradle.api.Plugin
+import org.gradle.api.Project
+import org.gradle.kotlin.dsl.apply
+import org.gradle.kotlin.dsl.configure
+
+class AndroidLibraryConventionPlugin : Plugin<Project> {
+    override fun apply(target: Project) {
+        with(target) {
+            apply(plugin = "com.android.library")
+
+            extensions.configure<LibraryExtension> {
+                configureKotlinAndroid(this)
+                // Robolectric 4.18 runs on API 36; keep the test target below compileSdk.
+                testOptions.targetSdk = 36
+                lint.targetSdk = 36
+                testOptions.animationsDisabled = true
+                // ":feature:inbox" -> "feature_inbox_"
+                resourcePrefix = path.split("""\W""".toRegex())
+                    .drop(1).distinct().joinToString("_").lowercase() + "_"
+            }
+        }
+    }
+}

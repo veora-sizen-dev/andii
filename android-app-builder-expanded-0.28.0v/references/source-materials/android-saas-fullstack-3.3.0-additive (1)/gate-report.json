@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "command": "python3 scripts/validate.py --root .",
+      "exit_code": 0,
+      "output": "backend.md: 99 unique URLs\nfrontend-ui-ux.md: 77 unique URLs\ndatabase.md: 68 unique URLs\nai-agent-layer.md: 52 unique URLs\nconnectors.md: 55 unique URLs\ndevops-qa.md: 83 unique URLs\ninjected specialized skills: 20 SKILL.md files, 20 bundles\ncurated repository skills: 17 SKILL.md files, 17 bundles\nPASS: package structure, frontmatter, vendor files, and catalog thresholds validated\n"
+    },
+    {
+      "command": "python3 scripts/validate_expansion.py --root .",
+      "exit_code": 0,
+      "output": "PASS: additive validation, 15 new skills, 12 agents; preserved legacy config skills exempt\n"
+    }
+  ],
+  "evidence": [
+    "quality gate executed locally"
+  ]
+}

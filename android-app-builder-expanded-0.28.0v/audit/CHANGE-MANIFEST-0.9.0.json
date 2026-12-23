@@ -1,0 +1,21 @@
+{
+  "schema_version":"android-app-builder-change-manifest/1",
+  "cycle":"0.9.0",
+  "input_archive":"android-app-builder-expanded-0.8.0.skill",
+  "input_sha256":"ea0df3393e5ee2a318071d9079ac88e4c25ca15e03b911b19e7db33985147d64",
+  "mode":"additive audit",
+  "new_files":[
+    "audit/GAP-MATRIX-0.9.0.md",
+    "audit/EXPANSION-BACKLOG-0.9.0.md",
+    "audit/DEPENDENCY-DECISION-REGISTER-0.9.0.md",
+    "audit/ACCEPTANCE-RUBRIC-0.9.0.md",
+    "audit/CLAIM-LEDGER-0.9.0.json",
+    "audit/BASELINE-INVENTORY-0.9.0.json",
+    "evals/audit/cases-0.9.0.json",
+    "scripts/audit/verify_preservation_0_9.py"
+  ],
+  "updated_continuity_files":["manifest.json","CHANGELOG.md","CHECKPOINT.md","EVOLUTION.md","HANDOFF.md"],
+  "preservation_rule":"Every input ZIP member must remain byte-identical except the five declared continuity files; embedded source archives remain byte-for-byte members.",
+  "score":"not-calculated",
+  "runtime_boundary":"No Android SDK/Gradle build, device, provider, deployment, or external scanner run."
+}

@@ -1,0 +1,6 @@
+{
+ "kind": "codegen",
+ "id": "C-03",
+ "name": "codegen-pipeline",
+ "arch": "generate"
+}

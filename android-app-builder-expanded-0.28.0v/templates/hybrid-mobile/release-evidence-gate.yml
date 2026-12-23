@@ -1,0 +1,28 @@
+# Template only. Keep Android and iOS evidence jobs independent.
+# The gate is read-only and must receive a generated JSON evidence bundle.
+name: hybrid-mobile-release-evidence
+on: [pull_request]
+jobs:
+  shared-contracts:
+    runs-on: ubuntu-latest
+    steps:
+      - run: common-tests
+  android:
+    runs-on: ubuntu-latest
+    steps:
+      - run: gradle-checks
+      - run: emit-android-evidence
+  ios:
+    runs-on: macos-latest
+    steps:
+      - run: xcode-checks
+      - run: emit-ios-evidence
+  release-evidence:
+    needs: [shared-contracts, android, ios]
+    runs-on: ubuntu-latest
+    steps:
+      - run: python3 scripts/hybrid_mobile/release_evidence_gate.py check evidence.json --output release-report.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release-evidence-report
+          path: release-report.json

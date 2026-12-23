@@ -1,0 +1,76 @@
+{
+  "capabilities": [
+    "skill-discovery",
+    "skill-loading",
+    "supporting-files",
+    "project-instructions",
+    "MCP-or-tool-connection",
+    "runtime-test-execution"
+  ],
+  "generated_at_utc": "2026-12-12T03:07:25.266031+00:00",
+  "hosts": [
+    {
+      "host": "Manus AI",
+      "mcp_or_tool_connection": "verified complementary MCP model",
+      "project_instructions": "verified via skill body/references",
+      "runtime_test_execution": "not tested in this session",
+      "skill_discovery": "verified-native",
+      "skill_loading": "verified-native .skill/.zip/folder + slash activation",
+      "source": "https://manus.im/docs/features/skills",
+      "supporting_files": "verified progressive disclosure"
+    },
+    {
+      "host": "Claude Code",
+      "mcp_or_tool_connection": "official docs support MCP/plugin surfaces; live install not tested",
+      "project_instructions": "verified via skill/plugin conventions; adapter metadata may be useful",
+      "runtime_test_execution": "not tested in this session",
+      "skill_discovery": "verified-native SKILL.md",
+      "skill_loading": "verified frontmatter + bundled resources",
+      "source": "https://code.claude.com/docs/en/skills",
+      "supporting_files": "verified"
+    },
+    {
+      "host": "Codex",
+      "mcp_or_tool_connection": "verified MCP capability",
+      "project_instructions": "verified AGENTS.md capability",
+      "runtime_test_execution": "not tested in this session",
+      "skill_discovery": "verified skills/plugins capability",
+      "skill_loading": "verified at platform capability level; package placement/adapter not tested",
+      "source": "https://learn.chatgpt.com/docs/codex/cli",
+      "supporting_files": "verified skills concept; exact package import path not tested"
+    },
+    {
+      "host": "Cursor",
+      "mcp_or_tool_connection": "verified platform docs surface; live config not tested",
+      "project_instructions": "verified rules capability",
+      "runtime_test_execution": "not tested in this session",
+      "skill_discovery": "verified platform support for skills/rules/plugins",
+      "skill_loading": "adapter-needed for this .skill archive; no direct import claim",
+      "source": "https://cursor.com/docs",
+      "supporting_files": "verified conceptually via skills/plugins docs; live import not tested"
+    },
+    {
+      "host": "OpenCode",
+      "mcp_or_tool_connection": "not claimed from this source review",
+      "project_instructions": "verified AGENTS.md/instructions capability",
+      "runtime_test_execution": "not tested in this session",
+      "skill_discovery": "verified-native SKILL.md in .opencode/skills and compatibility locations",
+      "skill_loading": "adapter-needed for placement; no archive installation claim",
+      "source": "https://opencode.ai/docs/skills/",
+      "supporting_files": "verified directory-local supporting files"
+    },
+    {
+      "host": "Google AI Studio",
+      "mcp_or_tool_connection": "verified Gemini Docs MCP and integrations for supported coding agents",
+      "project_instructions": "not claimed for this package",
+      "runtime_test_execution": "not tested in this session",
+      "skill_discovery": "verified Gemini Agent Skills and machine-readable docs",
+      "skill_loading": "direct consumption of this .skill package not verified; use adapter/mount path",
+      "source": "https://aistudio.google.com/docs/coding-agents",
+      "supporting_files": "verified for managed-agent repository sources at platform level"
+    }
+  ],
+  "policy": "Never advertise a host as fully supported until its native discovery/loading path and at least one representative Android workflow are executed and recorded.",
+  "schema_version": "1.0",
+  "scope": "Capability claims for using the android-app-builder skill across requested hosts. This is not a claim that live host runtimes were installed or tested."
+}

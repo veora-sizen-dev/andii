@@ -1,0 +1,6 @@
+{
+ "kind": "flags",
+ "id": "G-02",
+ "name": "feature-flag-client",
+ "arch": "scaffold"
+}

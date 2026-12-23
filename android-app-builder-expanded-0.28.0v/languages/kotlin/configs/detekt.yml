@@ -1,0 +1,4 @@
+# detekt baseline — enable rules per module
+complexity:
+  LongMethod:
+    threshold: 60

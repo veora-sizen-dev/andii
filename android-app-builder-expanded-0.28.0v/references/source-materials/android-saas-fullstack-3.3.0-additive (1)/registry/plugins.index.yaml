@@ -1,0 +1,8 @@
+version: 1
+plugins:
+  - name: android-saas-builder
+    manifest: ./.claude-plugin/plugin.json
+    enabled_by_default: false
+    review: local-build
+    approval: required
+    permissions: [file-read, scoped-file-write, local-validation]

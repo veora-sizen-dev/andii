@@ -1,0 +1,10 @@
+{
+ "tool": "xcode",
+ "tasks_default": [
+  "swift build",
+  "swift test"
+ ],
+ "id": "C-02",
+ "name": "xcode-build-runner",
+ "arch": "runner"
+}

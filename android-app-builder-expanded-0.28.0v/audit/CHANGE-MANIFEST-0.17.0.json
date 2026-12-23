@@ -1,0 +1,22 @@
+{
+  "version": "0.17.0",
+  "input_version": "0.16.0",
+  "mode": "additive",
+  "added": [
+    "scripts/global_elite/global_elite_tool.py",
+    "references/global-elite/README.md",
+    "references/global-elite/ARCHITECTURE.md",
+    "evals/global-elite/cases-0.17.0.json",
+    "tests/global_elite/test_tool.py",
+    "audit/CHANGE-MANIFEST-0.17.0.json",
+    "audit/CLAIM-LEDGER-0.17.0.json",
+    "audit/PRESERVATION-REPORT-0.17.0.md"
+  ],
+  "modified_continuity": [
+    "SKILL.md",
+    "manifest.json",
+    "CHANGELOG.md",
+    "EVOLUTION.md",
+    "HANDOFF.md"
+  ]
+}

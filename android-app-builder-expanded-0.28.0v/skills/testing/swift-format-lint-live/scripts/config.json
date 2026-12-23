@@ -1,0 +1,7 @@
+{
+ "kind": "swiftlintlive",
+ "id": "P-24-15",
+ "name": "swift-format-lint-live",
+ "arch": "runner",
+ "tool": "swiftlintlive"
+}

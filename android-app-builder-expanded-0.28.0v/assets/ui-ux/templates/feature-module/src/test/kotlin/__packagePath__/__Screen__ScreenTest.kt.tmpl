@@ -1,0 +1,50 @@
+// Copyright 2026 __ProjectName__. Licensed under the Apache License, Version 2.0.
+package __PACKAGE__
+
+import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.compose.ui.test.onNodeWithText
+import androidx.compose.ui.test.performClick
+import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.google.common.truth.Truth.assertThat
+import com.threadline.core.designsystem.theme.ThreadlineTheme
+import org.junit.Rule
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.robolectric.annotation.GraphicsMode
+
+@RunWith(AndroidJUnit4::class)
+@GraphicsMode(GraphicsMode.Mode.NATIVE)
+class __Screen__ScreenTest {
+
+    @get:Rule
+    val composeRule = createComposeRule()
+
+    @Test
+    fun `content renders the loaded items`() {
+        composeRule.setContent {
+            ThreadlineTheme(darkTheme = false, dynamicColor = false) {
+                __Screen__Screen(
+                    state = __Screen__UiState(isLoading = false, items = listOf("alpha")),
+                    onAction = {},
+                )
+            }
+        }
+        composeRule.onNodeWithText("alpha").assertIsDisplayed()
+    }
+
+    @Test
+    fun `error state retries`() {
+        val actions = mutableListOf<__Screen__Action>()
+        composeRule.setContent {
+            ThreadlineTheme(darkTheme = false, dynamicColor = false) {
+                __Screen__Screen(
+                    state = __Screen__UiState(isLoading = false, error = true),
+                    onAction = { actions += it },
+                )
+            }
+        }
+        composeRule.onNodeWithText("Retry").performClick()
+        assertThat(actions).containsExactly(__Screen__Action.Retry)
+    }
+}

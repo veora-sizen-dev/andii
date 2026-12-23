@@ -1,0 +1,42 @@
+import { Body, Controller, Get, HttpCode, Param, Post } from '@nestjs/common';
+import { ApiBearerAuth, ApiHeader, ApiOperation, ApiResponse, ApiTags } from '@nestjs/swagger';
+import { CurrentPrincipal } from '../auth/auth.decorators.js';
+import type { Principal } from '../auth/auth.types.js';
+import { RequirePermission } from '../authz/policy-engine.js';
+import { Idempotent } from '../idempotency/idempotency.interceptor.js';
+import { __Name__Service } from './__name__.service.js';
+import type { Create__Name__Dto } from './__name__.types.js';
+
+@ApiTags('__route__')
+@ApiBearerAuth('bearer')
+@ApiHeader({ name: 'X-Tenant-Id', required: true, description: 'Must match the tenant claim in the token.' })
+@RequirePermission('__permission__')
+@Controller({ path: '__route__', version: '1' })
+export class __Name__Controller {
+  constructor(private readonly service: __Name__Service) {}
+
+  @Get()
+  @ApiOperation({ summary: 'List __name__ resources in the current tenant' })
+  @ApiResponse({ status: 200, description: 'Tenant-scoped page.' })
+  list(@CurrentPrincipal() principal: Principal) {
+    return this.service.list(principal);
+  }
+
+  @Get(':id')
+  @ApiOperation({ summary: 'Read one __name__ resource' })
+  @ApiResponse({ status: 404, description: 'Not found or not visible in this tenant.' })
+  get(@CurrentPrincipal() principal: Principal, @Param('id') id: string) {
+    return this.service.get(principal, id);
+  }
+
+  @Post()
+  @HttpCode(201)
+  @RequirePermission('__permission__')
+  @Idempotent()
+  @ApiHeader({ name: 'Idempotency-Key', required: true, description: 'Stable key for safe retries.' })
+  @ApiOperation({ summary: 'Create a __name__ resource' })
+  @ApiResponse({ status: 201, description: 'Created or replayed.' })
+  create(@CurrentPrincipal() principal: Principal, @Body() dto: Create__Name__Dto) {
+    return this.service.create(principal, dto);
+  }
+}

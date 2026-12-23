@@ -1,0 +1,21 @@
+version: 1
+host: codex
+status: portable-adapter
+verification: host-version-required
+instructions: ./AGENTS.md
+skills_root: ../skills
+agents_root: ../agents
+engines_root: ../engines
+hooks:
+  pre_tool_guard: ../hooks/pre_tool_guard.py
+  stop_gate: ../hooks/stop_gate.py
+permissions:
+  default: [read-package, read-project, scoped-local-validation]
+  explicit_approval: [external-install, mcp-enable, credential-access, billing, production, destructive, release-upload]
+mcp:
+  default_enabled: false
+  config: ../.mcp.json
+provenance:
+  registry: ../registry
+  lockfile: ../registry/skills.lock.json
+  quarantine_unverified: true

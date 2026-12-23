@@ -1,0 +1,61 @@
+{
+  "source": {
+    "kind": "replica-design-contract-export",
+    "repository": "https://github.com/github/replica",
+    "pinned_commit": "4ad02d08c816e849adcab04ab3957c9c36fb9af0",
+    "prototype_url": "https://example.invalid/replica/prototype/threadline-review",
+    "external_reference_only": true
+  },
+  "id": "threadline-review",
+  "name": "Threadline review prototype",
+  "createdFor": "Compose design-system review",
+  "designSystem": {
+    "tokens": {
+      "color": {
+        "primary": "#00696E",
+        "onPrimary": "#FFFFFF",
+        "surface": "#F6F9F9",
+        "unknownBrandAccent": "#7C4DFF"
+      },
+      "typography": {
+        "headlineLarge": {"fontFamily": "system", "fontSize": 32, "lineHeight": 40},
+        "bodyMedium": {"fontFamily": "system", "fontSize": 14, "lineHeight": 20}
+      },
+      "spacing": {
+        "sm": 8,
+        "lg": 16,
+        "xl": 24
+      },
+      "sizing": {
+        "touchTarget": 48,
+        "avatarSmall": 40
+      }
+    },
+    "components": [
+      {"name": "Button", "variants": ["primary", "tonal"], "states": ["enabled", "pressed", "focused", "disabled"], "props": {"label": "Open"}},
+      {"name": "Card", "variants": ["default", "selected"], "states": ["idle", "hover", "selected"], "props": {"role": "article"}},
+      {"name": "PrototypeBadge", "variants": ["review"], "states": ["idle"], "props": {}}
+    ]
+  },
+  "navigation": [
+    {"id": "inbox", "route": "/inbox", "label": "Inbox", "selected": true},
+    {"id": "saved", "route": "/saved", "label": "Saved", "selected": false}
+  ],
+  "screens": [
+    {
+      "id": "inbox",
+      "route": "/inbox",
+      "navigation": {"mode": "bar", "destinations": ["inbox", "saved"]},
+      "interactionStates": ["loading", "empty", "populated", "error"],
+      "responsive": {"compact": "bottom-bar", "medium": "list-detail", "expanded": "rail-list-detail"},
+      "accessibility": {"heading": "Inbox", "announcements": ["Loading messages"], "decorativeImages": ["avatar-placeholder"], "minimumTouchTarget": 48},
+      "screenshot": "screenshots/inbox-populated.png"
+    }
+  ],
+  "interactionStates": ["loading", "empty", "populated", "error"],
+  "responsive": {"breakpoints": ["compact", "medium", "expanded"], "fontScale": "200%"},
+  "accessibility": {"rtl": true, "contrast": "WCAG AA", "touchTarget": "48dp minimum"},
+  "screenshots": [
+    {"path": "screenshots/inbox-populated.png", "state": "populated", "privacy": "synthetic data", "referenceOnly": true}
+  ]
+}

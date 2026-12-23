@@ -1,0 +1,39 @@
+{
+  "version": "0.22.0",
+  "input_version": "0.21.0",
+  "mode": "additive",
+  "added": [
+    "scripts/hybrid_mobile/independent_verifier.py",
+    "references/hybrid-mobile/independent-verification.md",
+    "references/hybrid-mobile/independent-verification-source-evidence.md",
+    "templates/hybrid-mobile/independent-verification.example.json",
+    "templates/hybrid-mobile/independent-verification-fixture/app-release.aab",
+    "templates/hybrid-mobile/independent-verification-fixture/sbom.json",
+    "templates/hybrid-mobile/independent-verification-fixture/app-release.aab.sig",
+    "templates/hybrid-mobile/independent-verification-fixture/public.pem",
+    "tests/hybrid_mobile/test_independent_verifier.py",
+    "audit/BASELINE-0.22.0.md",
+    "audit/CHANGE-MANIFEST-0.22.0.json",
+    "audit/CLAIM-LEDGER-0.22.0.json",
+    "audit/ACCEPTANCE-RUBRIC-0.22.0.md",
+    "audit/PRESERVATION-REPORT-0.22.0.md"
+  ],
+  "modified_continuity": [
+    "SKILL.md",
+    "CHANGELOG.md",
+    "EVOLUTION.md",
+    "CAPABILITY_REGISTRY.md",
+    "EVOLUTION_LEDGER.md",
+    "PERMISSIONS.md",
+    "GOVERNANCE.md",
+    "HANDOFF.md",
+    "CHECKPOINT.md",
+    "manifest.json"
+  ],
+  "research_sources": [
+    "https://cli.github.com/manual/gh_attestation_verify",
+    "https://github.com/spdx/spdx-spec",
+    "https://github.com/CycloneDX/cyclonedx-cli",
+    "https://docs.openssl.org/3.0/man1/openssl-dgst/"
+  ]
+}

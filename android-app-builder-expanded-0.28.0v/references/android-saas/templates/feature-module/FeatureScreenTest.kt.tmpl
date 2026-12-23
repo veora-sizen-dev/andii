@@ -1,0 +1,22 @@
+package __PACKAGE__.feature.__FEATURE__
+
+import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.compose.ui.test.assertExists
+import androidx.compose.ui.test.onNodeWithTag
+import org.junit.Rule
+import org.junit.Test
+
+class __FEATURE__ScreenTest {
+    @get:Rule val composeRule = createComposeRule()
+
+    @Test
+    fun `empty state has a stable test tag`() {
+        composeRule.setContent {
+            __FEATURE__Screen(
+                state = __FEATURE__UiState(isLoading = false),
+                onAction = {},
+            )
+        }
+        composeRule.onNodeWithTag("__FEATURE__.empty").assertExists()
+    }
+}

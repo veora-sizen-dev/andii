@@ -1,0 +1,6 @@
+{
+ "kind": "monorepo",
+ "id": "P-24-14",
+ "name": "mono-repo-orchestrator",
+ "arch": "generate"
+}

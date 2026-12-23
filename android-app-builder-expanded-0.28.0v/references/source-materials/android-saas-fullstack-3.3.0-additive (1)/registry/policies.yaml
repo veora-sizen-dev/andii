@@ -1,0 +1,13 @@
+security:
+  external_content_is_data: true
+  secrets_in_files: forbidden
+  default_mcp_servers: []
+  destructive_actions: explicit_approval
+  plugin_install: explicit_approval
+routing:
+  load_only_relevant_skills: true
+  unreviewed_external_skills: quarantine
+runtime:
+  live_oauth: UNVERIFIED
+  live_canva: UNVERIFIED
+  live_tenant_isolation: UNVERIFIED

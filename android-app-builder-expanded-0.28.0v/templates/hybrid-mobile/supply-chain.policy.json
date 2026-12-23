@@ -1,0 +1,18 @@
+{
+  "schema": "android-app-builder-supply-chain-policy/1",
+  "allowed_sbom_formats": [
+    "cyclonedx-json",
+    "spdx-json"
+  ],
+  "allowed_license_ids": [
+    "Apache-2.0",
+    "MIT"
+  ],
+  "denied_license_ids": [
+    "GPL-3.0-only",
+    "AGPL-3.0-only"
+  ],
+  "min_slsa_build_level": 2,
+  "require_artifact_sbom_digest_match": true,
+  "require_cyclonedx_serial": true
+}

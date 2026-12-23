@@ -1,0 +1,6 @@
+{
+ "kind": "lintgate",
+ "id": "D-06",
+ "name": "lint-format-gate",
+ "arch": "analyze"
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": "android-app-builder-audit/2",
+  "audit_version": "0.10.0",
+  "audit_date": "2026-12-12",
+  "input_archive": "android-app-builder-expanded-0.9.0v.skill",
+  "method": {"retrieval":"selective official references", "embedded_archives":"preserved opaque", "broad_sdk_install":false, "expensive_build":false},
+  "evidence_classes": ["implemented", "documented-only", "tested-offline", "runtime-verified", "unverified"],
+  "claims": [
+    {"id":"C-12","domain":"architecture-playbook","status":"implemented","evidence":"references/architecture-playbook/"},
+    {"id":"C-13","domain":"contracts","status":"tested-offline","evidence":"scripts/architecture/validate_playbook.py; contracts/*.yaml; contracts/domain-envelope.schema.json"},
+    {"id":"C-14","domain":"provider-neutral-ownership","status":"documented-only","evidence":"references/architecture-playbook/domains-and-ownership.md"},
+    {"id":"C-15","domain":"production-readiness","status":"unverified","evidence":"audit/CHANGE-MANIFEST-0.10.0.json verification_boundary.not_run"},
+    {"id":"C-16","domain":"preservation","status":"tested-offline","evidence":"scripts/audit/verify_preservation_0_9.py against uploaded 0.9.0 archive"}
+  ],
+  "score": {"status":"not-calculated", "reason":"Architecture references and offline checks do not prove live production readiness."}
+}

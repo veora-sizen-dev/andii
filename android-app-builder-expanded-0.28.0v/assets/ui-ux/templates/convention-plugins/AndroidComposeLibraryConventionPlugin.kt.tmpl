@@ -1,0 +1,32 @@
+/*
+ * Compose-enabled Android library: build feature + compiler reports/metrics.
+ * Adapted from Now in Android build-logic (Apache-2.0).
+ */
+package __PACKAGE__
+
+import com.android.build.api.dsl.LibraryExtension
+import org.gradle.api.Plugin
+import org.gradle.api.Project
+import org.gradle.kotlin.dsl.apply
+import org.gradle.kotlin.dsl.configure
+import org.jetbrains.kotlin.compose.compiler.gradle.ComposeCompilerGradlePluginExtension
+
+class AndroidComposeLibraryConventionPlugin : Plugin<Project> {
+    override fun apply(target: Project) {
+        with(target) {
+            apply(plugin = "com.android.library")
+            apply(plugin = "org.jetbrains.kotlin.plugin.compose")
+
+            extensions.configure<LibraryExtension> {
+                buildFeatures.compose = true
+            }
+
+            extensions.configure<ComposeCompilerGradlePluginExtension> {
+                reportsDestination.set(layout.buildDirectory.dir("compose_reports"))
+                metricsDestination.set(layout.buildDirectory.dir("compose_metrics"))
+                // Enforce stable signatures project-wide:
+                // stabilityConfigurationFiles.add(rootProject.file("compose_compiler_config.conf"))
+            }
+        }
+    }
+}

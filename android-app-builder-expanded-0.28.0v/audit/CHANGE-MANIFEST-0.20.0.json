@@ -1,0 +1,32 @@
+{
+  "version": "0.20.0",
+  "input_version": "0.19.0",
+  "mode": "additive",
+  "added": [
+    "references/hybrid-mobile/release-evidence-schema.json",
+    "references/hybrid-mobile/release-evidence-gate.md",
+    "references/hybrid-mobile/release-evidence-source-evidence.md",
+    "scripts/hybrid_mobile/release_evidence_gate.py",
+    "templates/hybrid-mobile/release-evidence.example.json",
+    "templates/hybrid-mobile/release-evidence-gate.yml",
+    "evals/hybrid-mobile/cases-0.20.0.json",
+    "tests/hybrid_mobile/test_release_evidence_gate.py",
+    "GOVERNANCE.md",
+    "LEDGER.md",
+    "audit/CHANGE-MANIFEST-0.20.0.json",
+    "audit/CLAIM-LEDGER-0.20.0.json",
+    "audit/PRESERVATION-REPORT-0.20.0.md"
+  ],
+  "modified_continuity": [
+    "SKILL.md",
+    "manifest.json",
+    "CHANGELOG.md",
+    "EVOLUTION.md",
+    "HANDOFF.md"
+  ],
+  "research_sources": [
+    "https://developer.android.com/guide/app-bundle/test",
+    "https://developer.apple.com/documentation/xcode/distributing-your-app-for-beta-testing-and-releases",
+    "https://docs.github.com/en/actions/concepts/security/artifact-attestations"
+  ]
+}

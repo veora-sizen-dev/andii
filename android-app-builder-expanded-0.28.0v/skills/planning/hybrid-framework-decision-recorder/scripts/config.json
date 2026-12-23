@@ -1,0 +1,6 @@
+{
+ "kind": "hybriddecision",
+ "id": "X-08",
+ "name": "hybrid-framework-decision-recorder",
+ "arch": "generate"
+}

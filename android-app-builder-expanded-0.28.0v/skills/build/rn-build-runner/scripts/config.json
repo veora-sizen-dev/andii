@@ -1,0 +1,7 @@
+{
+ "kind": "rn",
+ "id": "P-24-13",
+ "name": "rn-build-runner",
+ "arch": "runner",
+ "tool": "rn"
+}

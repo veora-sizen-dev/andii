@@ -1,0 +1,7 @@
+{
+ "kind": "rntest",
+ "id": "P-24-18",
+ "name": "rn-test-runner",
+ "arch": "runner",
+ "tool": "rntest"
+}

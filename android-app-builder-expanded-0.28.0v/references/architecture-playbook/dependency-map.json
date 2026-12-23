@@ -1,0 +1,30 @@
+{
+  "schema_version": "android-app-builder-architecture-dependency/1",
+  "version": "0.10.0",
+  "nodes": [
+    {"id":"android","owner":"ui-ux","kind":"client"},
+    {"id":"edge","owner":"backend","kind":"gateway"},
+    {"id":"identity","owner":"identity-adapter","kind":"authority"},
+    {"id":"workspace","owner":"access-module","kind":"authority"},
+    {"id":"entitlements","owner":"billing-adapter+entitlement-module","kind":"authority"},
+    {"id":"conversation","owner":"session-module","kind":"authority"},
+    {"id":"policy","owner":"prompt-tool-policy","kind":"authority"},
+    {"id":"execution","owner":"ai-execution","kind":"authority"},
+    {"id":"files","owner":"file-service","kind":"authority"},
+    {"id":"ledger","owner":"usage-ledger","kind":"authority"},
+    {"id":"jobs","owner":"job-runtime","kind":"authority"},
+    {"id":"audit-support","owner":"support-plane","kind":"authority"},
+    {"id":"broker","owner":"platform","kind":"infrastructure"},
+    {"id":"providers","owner":"external","kind":"dependency"}
+  ],
+  "edges": [
+    ["android","edge","https"],["edge","identity","verify"],["edge","workspace","authorize"],["edge","entitlements","evaluate"],["edge","conversation","command"],["conversation","policy","resolve"],["policy","execution","authorize"],["execution","jobs","schedule"],["execution","providers","provider-api"],["execution","ledger","reserve-finalize"],["conversation","broker","publish"],["jobs","broker","publish-consume"],["files","conversation","reference"],["audit-support","workspace","audited-query"],["audit-support","execution","audited-query"],["entitlements","broker","billing-events"]
+  ],
+  "forbidden_edges": [
+    ["android","providers","credentials-or-direct-execution"],
+    ["providers","workspace","ambient-callback"],
+    ["entitlements","conversation","direct-table-mutation"],
+    ["audit-support","workspace","bypass-policy"]
+  ],
+  "rules": ["All tenant-scoped edges carry workspace context.","All retryable commands carry idempotency.","Events use domain-envelope.schema.json.","Authority nodes own writes; projections are read-only."]
+}

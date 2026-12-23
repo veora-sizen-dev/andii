@@ -1,0 +1,57 @@
+version: 1
+batches:
+  - id: identity
+    questions:
+      - id: app_identity
+        ask: "What should the app be called and what niche/domain does it serve?"
+        options: ["A. Consumer productivity", "B. B2B team workflow", "C. Education/coaching", "D. Health/wellness", "E. Other / let the agent decide"]
+      - id: market
+        ask: "Which target market and languages should be supported?"
+        options: ["A. Global English", "B. Francophone/international", "C. Arabic + RTL", "D. Multilingual with RTL", "E. Other / let the agent decide"]
+      - id: tone
+        ask: "What brand tone should guide copy and visuals?"
+        options: ["A. Calm and minimal", "B. Premium and regal", "C. Energetic and playful", "D. Technical and precise", "E. Other / let the agent decide"]
+  - id: experience
+    questions:
+      - id: ui_style
+        ask: "Which UI direction should be primary?"
+        options: ["A. Material 3", "B. Material Expressive", "C. Minimal", "D. Glassmorphism/Bento", "E. Other / let the agent decide"]
+      - id: architecture
+        ask: "Which Android architecture and DI style should be used?"
+        options: ["A. MVVM + Hilt", "B. MVI + Hilt", "C. Clean Architecture + Koin", "D. Multi-module Clean Architecture", "E. Other / let the agent decide"]
+      - id: modules
+        ask: "How should the Android project be modularized?"
+        options: ["A. Single module", "B. Feature modules", "C. Core/data/domain/presentation modules", "D. Start single, split at scale", "E. Other / let the agent decide"]
+  - id: platform
+    questions:
+      - id: backend
+        ask: "Which backend should the agent scaffold?"
+        options: ["A. Supabase", "B. Firebase", "C. Node/NestJS", "D. Ktor/FastAPI", "E. Other / let the agent decide"]
+      - id: hosting
+        ask: "Where should backend services run?"
+        options: ["A. Cloud Run", "B. Fly.io/Railway", "C. AWS", "D. VPS", "E. Other / let the agent decide"]
+      - id: database
+        ask: "Which primary database and offline strategy are preferred?"
+        options: ["A. PostgreSQL + Room", "B. MySQL + Room", "C. Firestore + Room", "D. Supabase Postgres + Room", "E. Other / let the agent decide"]
+  - id: identity_billing
+    questions:
+      - id: auth
+        ask: "Which sign-in methods and MFA posture should be enabled?"
+        options: ["A. Email + Google", "B. Passkeys + email", "C. Phone OTP", "D. All above + MFA", "E. Other / let the agent decide"]
+      - id: payments
+        ask: "Which billing path and tiers should be implemented?"
+        options: ["A. Google Play Billing", "B. RevenueCat", "C. Stripe for web + Play for Android", "D. Free/trial/pro/enterprise", "E. Other / let the agent decide"]
+      - id: security
+        ask: "What security baseline should gate release?"
+        options: ["A. Encrypted storage + OWASP MASVS baseline", "B. Add certificate pinning", "C. Add Play Integrity", "D. Highest practical MASVS review + threat model", "E. Other / let the agent decide"]
+  - id: ai_connectors_delivery
+    questions:
+      - id: ai
+        ask: "Which AI provider strategy and features are needed?"
+        options: ["A. Gemini chat", "B. Claude/OpenAI chat", "C. DeepSeek/Qwen", "D. Multi-provider router with RAG/agents", "E. Other / let the agent decide"]
+      - id: connectors
+        ask: "Which connectors should be enabled?"
+        options: ["A. MCP read-only tools", "B. Canva/Figma design tools", "C. Vault/secret manager", "D. Plugins plus MCP with narrow scopes", "E. Other / let the agent decide"]
+      - id: devops
+        ask: "What delivery and observability depth is required?"
+        options: ["A. GitHub Actions + unit tests", "B. Add instrumentation/UI tests", "C. Add Sentry/PostHog", "D. Staged Play release with rollback gates", "E. Other / let the agent decide"]

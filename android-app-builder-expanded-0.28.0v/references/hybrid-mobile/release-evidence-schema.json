@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://andii.dev/schemas/hybrid-mobile-release-evidence-1.json",
+  "title": "Hybrid Mobile Release Evidence Bundle",
+  "type": "object",
+  "required": ["schema", "project_id", "source_revision", "generated_at", "evidence", "artifacts"],
+  "properties": {
+    "schema": {"const": "hybrid-mobile-release-evidence/1"},
+    "project_id": {"type": "string", "minLength": 1},
+    "source_revision": {"type": "string", "minLength": 1},
+    "generated_at": {"type": "string", "minLength": 1},
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "platform", "category", "status", "command", "environment"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "platform": {"enum": ["shared", "android", "ios"]},
+          "category": {"type": "string", "minLength": 1},
+          "status": {"enum": ["passed", "failed", "unverified", "not_applicable"]},
+          "command": {"type": "string", "minLength": 1},
+          "environment": {"type": "string", "minLength": 1},
+          "log": {"type": "string"},
+          "attestation_uri": {"type": "string"}
+        },
+        "additionalProperties": false
+      }
+    },
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "platform", "kind", "path", "sha256"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "platform": {"enum": ["android", "ios"]},
+          "kind": {"enum": ["aab", "apk", "ipa", "xcarchive", "other"]},
+          "path": {"type": "string", "minLength": 1},
+          "sha256": {"type": "string", "pattern": "^[0-9a-fA-F]{64}$"},
+          "attestation_evidence_id": {"type": "string"}
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

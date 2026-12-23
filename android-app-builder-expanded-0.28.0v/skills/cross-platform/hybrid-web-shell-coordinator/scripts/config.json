@@ -1,0 +1,6 @@
+{
+ "kind": "shell",
+ "id": "H-03",
+ "name": "hybrid-web-shell-coordinator",
+ "arch": "generate"
+}

@@ -1,0 +1,20 @@
+version: 1
+app:
+  name: ""
+  niche: ""
+  market: ""
+  languages: [en]
+  rtl: false
+architecture:
+  android: kotlin-compose
+  pattern: ""
+  modules: ""
+  di: ""
+backend: {provider: "", hosting: ""}
+database: {primary: "", offline_cache: room}
+auth: {methods: [], mfa: false}
+payments: {provider: "", tiers: []}
+security: {masvs: "", pinning: false, play_integrity: false}
+ai: {providers: [], features: [], key_mode: server_proxy}
+connectors: []
+devops: {ci: "", tests: [], observability: []}

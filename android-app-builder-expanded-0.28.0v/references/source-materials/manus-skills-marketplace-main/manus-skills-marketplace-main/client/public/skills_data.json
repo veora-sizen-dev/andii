@@ -1,0 +1,2841 @@
+[
+  {
+    "name": "brand-guidelines",
+    "github_url": "https://github.com/anthropics/skills/tree/main/skills/brand-guidelines",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/anthropics/skills/tree/main/skills/brand-guidelines",
+    "repository": "anthropics/skills",
+    "stars": 129077,
+    "repo_type": "skills"
+  },
+  {
+    "name": "mcp-builder",
+    "github_url": "https://github.com/anthropics/skills/tree/main/skills/mcp-builder",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/anthropics/skills/tree/main/skills/mcp-builder",
+    "repository": "anthropics/skills",
+    "stars": 129077,
+    "repo_type": "skills"
+  },
+  {
+    "name": "web-artifacts-builder",
+    "github_url": "https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder",
+    "repository": "anthropics/skills",
+    "stars": 129077,
+    "repo_type": "skills",
+    "description": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui)."
+  },
+  {
+    "name": "web-design-guidelines",
+    "github_url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines",
+    "repository": "vercel-labs/agent-skills",
+    "stars": 26204,
+    "repo_type": "skills"
+  },
+  {
+    "name": "fluidsim",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/fluidsim",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/fluidsim",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "artifacts-builder",
+    "github_url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/artifacts-builder",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/ComposioHQ/awesome-claude-skills/tree/master/artifacts-builder",
+    "repository": "ComposioHQ/awesome-claude-skills",
+    "stars": 58324,
+    "repo_type": "skills"
+  },
+  {
+    "name": "oiloil-ui-ux-guide",
+    "github_url": "https://github.com/oil-oil/oiloil-ui-ux-guide",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/oil-oil/oiloil-ui-ux-guide",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list",
+    "description": "Modern UI/UX guidance and review skill with `guide` and `review` modes. Covers CRAP, task-first UX, HCI laws, interaction psychology, and modern minimal style."
+  },
+  {
+    "name": "plugin-authoring",
+    "github_url": "https://github.com/ivan-magda/claude-code-plugin-template/tree/main/plugins/plugin-development/skills/plugin-authoring",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/ivan-magda/claude-code-plugin-template/tree/main/plugins/plugin-development/skills/plugin-authoring",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list",
+    "description": "Ambient guidance for creating, modifying, and debugging Claude Code plugins with schemas, templates, validation workflows, and troubleshooting."
+  },
+  {
+    "name": "skill-creator",
+    "github_url": "https://github.com/anthropics/skills/tree/main/skills/skill-creator",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/anthropics/skills/tree/main/skills/skill-creator",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list",
+    "description": "Template / helper to build new Claude skills."
+  },
+  {
+    "name": "task-observer",
+    "github_url": "https://github.com/rebelytics/one-skill-to-rule-them-all",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/rebelytics/one-skill-to-rule-them-all",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list",
+    "description": "A meta-skill that builds and improves all your skills, including itself."
+  },
+  {
+    "name": "kanban-skill",
+    "github_url": "https://github.com/mattjoyce/kanban-skill",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/mattjoyce/kanban-skill",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list",
+    "description": "Markdown-based Kanban board with file-based cards, YAML frontmatter for status/priority/dependencies, and no database required."
+  },
+  {
+    "name": "owasp-security",
+    "github_url": "https://github.com/agamm/claude-code-owasp",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/agamm/claude-code-owasp",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list",
+    "description": "OWASP Top 10:2025, ASVS 5.0, and Agentic AI security (2026) with code review checklists, secure patterns, and language-specific quirks for 20+ languages."
+  },
+  {
+    "name": "algorithmic-art",
+    "github_url": "https://github.com/anthropics/skills/tree/main/skills/algorithmic-art",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/anthropics/skills/tree/main/skills/algorithmic-art",
+    "repository": "anthropics/skills",
+    "stars": 129077,
+    "repo_type": "skills"
+  },
+  {
+    "name": "canvas-design",
+    "github_url": "https://github.com/anthropics/skills/tree/main/skills/canvas-design",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/anthropics/skills/tree/main/skills/canvas-design",
+    "repository": "anthropics/skills",
+    "stars": 129077,
+    "repo_type": "skills"
+  },
+  {
+    "name": "claude-api",
+    "github_url": "https://github.com/anthropics/skills/tree/main/skills/claude-api",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/anthropics/skills/tree/main/skills/claude-api",
+    "repository": "anthropics/skills",
+    "stars": 129077,
+    "repo_type": "skills"
+  },
+  {
+    "name": "doc-coauthoring",
+    "github_url": "https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring",
+    "repository": "anthropics/skills",
+    "stars": 129077,
+    "repo_type": "skills"
+  },
+  {
+    "name": "docx",
+    "github_url": "https://github.com/anthropics/skills/tree/main/skills/docx",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/anthropics/skills/tree/main/skills/docx",
+    "repository": "anthropics/skills",
+    "stars": 129077,
+    "repo_type": "skills"
+  },
+  {
+    "name": "frontend-design",
+    "github_url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+    "repository": "anthropics/skills",
+    "stars": 129077,
+    "repo_type": "skills"
+  },
+  {
+    "name": "internal-comms",
+    "github_url": "https://github.com/anthropics/skills/tree/main/skills/internal-comms",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/anthropics/skills/tree/main/skills/internal-comms",
+    "repository": "anthropics/skills",
+    "stars": 129077,
+    "repo_type": "skills"
+  },
+  {
+    "name": "pdf",
+    "github_url": "https://github.com/anthropics/skills/tree/main/skills/pdf",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/anthropics/skills/tree/main/skills/pdf",
+    "repository": "anthropics/skills",
+    "stars": 129077,
+    "repo_type": "skills"
+  },
+  {
+    "name": "pptx",
+    "github_url": "https://github.com/anthropics/skills/tree/main/skills/pptx",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/anthropics/skills/tree/main/skills/pptx",
+    "repository": "anthropics/skills",
+    "stars": 129077,
+    "repo_type": "skills"
+  },
+  {
+    "name": "slack-gif-creator",
+    "github_url": "https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator",
+    "repository": "anthropics/skills",
+    "stars": 129077,
+    "repo_type": "skills"
+  },
+  {
+    "name": "theme-factory",
+    "github_url": "https://github.com/anthropics/skills/tree/main/skills/theme-factory",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/anthropics/skills/tree/main/skills/theme-factory",
+    "repository": "anthropics/skills",
+    "stars": 129077,
+    "repo_type": "skills"
+  },
+  {
+    "name": "webapp-testing",
+    "github_url": "https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
+    "repository": "anthropics/skills",
+    "stars": 129077,
+    "repo_type": "skills"
+  },
+  {
+    "name": "xlsx",
+    "github_url": "https://github.com/anthropics/skills/tree/main/skills/xlsx",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/anthropics/skills/tree/main/skills/xlsx",
+    "repository": "anthropics/skills",
+    "stars": 129077,
+    "repo_type": "skills"
+  },
+  {
+    "name": "brainstorming",
+    "github_url": "https://github.com/obra/superpowers/tree/main/skills/brainstorming",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/obra/superpowers/tree/main/skills/brainstorming",
+    "repository": "obra/superpowers",
+    "stars": 180567,
+    "repo_type": "skills"
+  },
+  {
+    "name": "dispatching-parallel-agents",
+    "github_url": "https://github.com/obra/superpowers/tree/main/skills/dispatching-parallel-agents",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/obra/superpowers/tree/main/skills/dispatching-parallel-agents",
+    "repository": "obra/superpowers",
+    "stars": 180567,
+    "repo_type": "skills"
+  },
+  {
+    "name": "executing-plans",
+    "github_url": "https://github.com/obra/superpowers/tree/main/skills/executing-plans",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/obra/superpowers/tree/main/skills/executing-plans",
+    "repository": "obra/superpowers",
+    "stars": 180567,
+    "repo_type": "skills"
+  },
+  {
+    "name": "finishing-a-development-branch",
+    "github_url": "https://github.com/obra/superpowers/tree/main/skills/finishing-a-development-branch",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/obra/superpowers/tree/main/skills/finishing-a-development-branch",
+    "repository": "obra/superpowers",
+    "stars": 180567,
+    "repo_type": "skills"
+  },
+  {
+    "name": "receiving-code-review",
+    "github_url": "https://github.com/obra/superpowers/tree/main/skills/receiving-code-review",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/obra/superpowers/tree/main/skills/receiving-code-review",
+    "repository": "obra/superpowers",
+    "stars": 180567,
+    "repo_type": "skills"
+  },
+  {
+    "name": "requesting-code-review",
+    "github_url": "https://github.com/obra/superpowers/tree/main/skills/requesting-code-review",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/obra/superpowers/tree/main/skills/requesting-code-review",
+    "repository": "obra/superpowers",
+    "stars": 180567,
+    "repo_type": "skills"
+  },
+  {
+    "name": "subagent-driven-development",
+    "github_url": "https://github.com/obra/superpowers/tree/main/skills/subagent-driven-development",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/obra/superpowers/tree/main/skills/subagent-driven-development",
+    "repository": "obra/superpowers",
+    "stars": 180567,
+    "repo_type": "skills"
+  },
+  {
+    "name": "systematic-debugging",
+    "github_url": "https://github.com/obra/superpowers/tree/main/skills/systematic-debugging",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/obra/superpowers/tree/main/skills/systematic-debugging",
+    "repository": "obra/superpowers",
+    "stars": 180567,
+    "repo_type": "skills"
+  },
+  {
+    "name": "test-driven-development",
+    "github_url": "https://github.com/obra/superpowers/tree/main/skills/test-driven-development",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/obra/superpowers/tree/main/skills/test-driven-development",
+    "repository": "obra/superpowers",
+    "stars": 180567,
+    "repo_type": "skills"
+  },
+  {
+    "name": "using-git-worktrees",
+    "github_url": "https://github.com/obra/superpowers/tree/main/skills/using-git-worktrees",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/obra/superpowers/tree/main/skills/using-git-worktrees",
+    "repository": "obra/superpowers",
+    "stars": 180567,
+    "repo_type": "skills"
+  },
+  {
+    "name": "using-superpowers",
+    "github_url": "https://github.com/obra/superpowers/tree/main/skills/using-superpowers",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/obra/superpowers/tree/main/skills/using-superpowers",
+    "repository": "obra/superpowers",
+    "stars": 180567,
+    "repo_type": "skills"
+  },
+  {
+    "name": "verification-before-completion",
+    "github_url": "https://github.com/obra/superpowers/tree/main/skills/verification-before-completion",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/obra/superpowers/tree/main/skills/verification-before-completion",
+    "repository": "obra/superpowers",
+    "stars": 180567,
+    "repo_type": "skills"
+  },
+  {
+    "name": "writing-plans",
+    "github_url": "https://github.com/obra/superpowers/tree/main/skills/writing-plans",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/obra/superpowers/tree/main/skills/writing-plans",
+    "repository": "obra/superpowers",
+    "stars": 180567,
+    "repo_type": "skills"
+  },
+  {
+    "name": "writing-skills",
+    "github_url": "https://github.com/obra/superpowers/tree/main/skills/writing-skills",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/obra/superpowers/tree/main/skills/writing-skills",
+    "repository": "obra/superpowers",
+    "stars": 180567,
+    "repo_type": "skills"
+  },
+  {
+    "name": "composition-patterns",
+    "github_url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/composition-patterns",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/vercel-labs/agent-skills/tree/main/skills/composition-patterns",
+    "repository": "vercel-labs/agent-skills",
+    "stars": 26204,
+    "repo_type": "skills"
+  },
+  {
+    "name": "deploy-to-vercel",
+    "github_url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/deploy-to-vercel",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/vercel-labs/agent-skills/tree/main/skills/deploy-to-vercel",
+    "repository": "vercel-labs/agent-skills",
+    "stars": 26204,
+    "repo_type": "skills"
+  },
+  {
+    "name": "react-best-practices",
+    "github_url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices",
+    "repository": "vercel-labs/agent-skills",
+    "stars": 26204,
+    "repo_type": "skills"
+  },
+  {
+    "name": "react-native-skills",
+    "github_url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/react-native-skills",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/vercel-labs/agent-skills/tree/main/skills/react-native-skills",
+    "repository": "vercel-labs/agent-skills",
+    "stars": 26204,
+    "repo_type": "skills"
+  },
+  {
+    "name": "react-view-transitions",
+    "github_url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/react-view-transitions",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/vercel-labs/agent-skills/tree/main/skills/react-view-transitions",
+    "repository": "vercel-labs/agent-skills",
+    "stars": 26204,
+    "repo_type": "skills"
+  },
+  {
+    "name": "vercel-cli-with-tokens",
+    "github_url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/vercel-cli-with-tokens",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/vercel-labs/agent-skills/tree/main/skills/vercel-cli-with-tokens",
+    "repository": "vercel-labs/agent-skills",
+    "stars": 26204,
+    "repo_type": "skills"
+  },
+  {
+    "name": "adaptyv",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/adaptyv",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/adaptyv",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "aeon",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/aeon",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/aeon",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "anndata",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/anndata",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/anndata",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "arboreto",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/arboreto",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/arboreto",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "astropy",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/astropy",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/astropy",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "autoskill",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/autoskill",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/autoskill",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "benchling-integration",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/benchling-integration",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/benchling-integration",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "bgpt-paper-search",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/bgpt-paper-search",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/bgpt-paper-search",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "biopython",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/biopython",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/biopython",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "bioservices",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/bioservices",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/bioservices",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "cellxgene-census",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/cellxgene-census",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/cellxgene-census",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "cirq",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/cirq",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/cirq",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "citation-management",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/citation-management",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/citation-management",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "clinical-decision-support",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/clinical-decision-support",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/clinical-decision-support",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "clinical-reports",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/clinical-reports",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/clinical-reports",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "cobrapy",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/cobrapy",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/cobrapy",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "consciousness-council",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/consciousness-council",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/consciousness-council",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "dask",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/dask",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/dask",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "database-lookup",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/database-lookup",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/database-lookup",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "datamol",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/datamol",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/datamol",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "deepchem",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/deepchem",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/deepchem",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "deeptools",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/deeptools",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/deeptools",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "depmap",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/depmap",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/depmap",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "dhdna-profiler",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/dhdna-profiler",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/dhdna-profiler",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "diffdock",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/diffdock",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/diffdock",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "dnanexus-integration",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/dnanexus-integration",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/dnanexus-integration",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "docx",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/docx",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/docx",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "esm",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/esm",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/esm",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "etetoolkit",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/etetoolkit",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/etetoolkit",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "exploratory-data-analysis",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/exploratory-data-analysis",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/exploratory-data-analysis",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "flowio",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/flowio",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/flowio",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "generate-image",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/generate-image",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/generate-image",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "geniml",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/geniml",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/geniml",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "geomaster",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/geomaster",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/geomaster",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "geopandas",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/geopandas",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/geopandas",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "get-available-resources",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/get-available-resources",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/get-available-resources",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "gget",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/gget",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/gget",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "ginkgo-cloud-lab",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/ginkgo-cloud-lab",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/ginkgo-cloud-lab",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "glycoengineering",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/glycoengineering",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/glycoengineering",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "gtars",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/gtars",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/gtars",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "histolab",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/histolab",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/histolab",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "hugging-science",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/hugging-science",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/hugging-science",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "hypogenic",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/hypogenic",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/hypogenic",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "hypothesis-generation",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/hypothesis-generation",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/hypothesis-generation",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "imaging-data-commons",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/imaging-data-commons",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/imaging-data-commons",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "infographics",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/infographics",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/infographics",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "iso-13485-certification",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/iso-13485-certification",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/iso-13485-certification",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "labarchive-integration",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/labarchive-integration",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/labarchive-integration",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "lamindb",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/lamindb",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/lamindb",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "latchbio-integration",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/latchbio-integration",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/latchbio-integration",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "latex-posters",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/latex-posters",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/latex-posters",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "literature-review",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/literature-review",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/literature-review",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "markdown-mermaid-writing",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/markdown-mermaid-writing",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/markdown-mermaid-writing",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "market-research-reports",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/market-research-reports",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/market-research-reports",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "markitdown",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/markitdown",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/markitdown",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "matchms",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/matchms",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/matchms",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "matlab",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/matlab",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/matlab",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "matplotlib",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/matplotlib",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/matplotlib",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "medchem",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/medchem",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/medchem",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "modal",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/modal",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/modal",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "molecular-dynamics",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/molecular-dynamics",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/molecular-dynamics",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "molfeat",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/molfeat",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/molfeat",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "networkx",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/networkx",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/networkx",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "neurokit2",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/neurokit2",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/neurokit2",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "neuropixels-analysis",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/neuropixels-analysis",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/neuropixels-analysis",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "omero-integration",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/omero-integration",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/omero-integration",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "open-notebook",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/open-notebook",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/open-notebook",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "opentrons-integration",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/opentrons-integration",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/opentrons-integration",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "optimize-for-gpu",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/optimize-for-gpu",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/optimize-for-gpu",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "paper-lookup",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/paper-lookup",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/paper-lookup",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "paperzilla",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/paperzilla",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/paperzilla",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "parallel-web",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/parallel-web",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/parallel-web",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "pathml",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pathml",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pathml",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "pdf",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pdf",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pdf",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "peer-review",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/peer-review",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/peer-review",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "pennylane",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pennylane",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pennylane",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "phylogenetics",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/phylogenetics",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/phylogenetics",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "polars",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/polars",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/polars",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "polars-bio",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/polars-bio",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/polars-bio",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "pptx",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pptx",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pptx",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "pptx-posters",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pptx-posters",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pptx-posters",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "primekg",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/primekg",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/primekg",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "protocolsio-integration",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/protocolsio-integration",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/protocolsio-integration",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "pufferlib",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pufferlib",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pufferlib",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "pydeseq2",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pydeseq2",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pydeseq2",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "pydicom",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pydicom",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pydicom",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "pyhealth",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pyhealth",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pyhealth",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "pylabrobot",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pylabrobot",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pylabrobot",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "pymatgen",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pymatgen",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pymatgen",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "pymc",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pymc",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pymc",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "pymoo",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pymoo",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pymoo",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "pyopenms",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pyopenms",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pyopenms",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "pysam",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pysam",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pysam",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "pytdc",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pytdc",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pytdc",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "pytorch-lightning",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pytorch-lightning",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pytorch-lightning",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "pyzotero",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pyzotero",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pyzotero",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "qiskit",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/qiskit",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/qiskit",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "qutip",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/qutip",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/qutip",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "rdkit",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/rdkit",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/rdkit",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "research-grants",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/research-grants",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/research-grants",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "research-lookup",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/research-lookup",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/research-lookup",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "rowan",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/rowan",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/rowan",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "scanpy",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/scanpy",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/scanpy",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "scholar-evaluation",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/scholar-evaluation",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/scholar-evaluation",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "scientific-brainstorming",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/scientific-brainstorming",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/scientific-brainstorming",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "scientific-critical-thinking",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/scientific-critical-thinking",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/scientific-critical-thinking",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "scientific-schematics",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/scientific-schematics",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/scientific-schematics",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "scientific-slides",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/scientific-slides",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/scientific-slides",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "scientific-visualization",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/scientific-visualization",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/scientific-visualization",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "scientific-writing",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/scientific-writing",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/scientific-writing",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "scikit-bio",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/scikit-bio",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/scikit-bio",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "scikit-learn",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/scikit-learn",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/scikit-learn",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "scikit-survival",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/scikit-survival",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/scikit-survival",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "scvelo",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/scvelo",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/scvelo",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "scvi-tools",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/scvi-tools",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/scvi-tools",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "seaborn",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/seaborn",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/seaborn",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "shap",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/shap",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/shap",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "simpy",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/simpy",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/simpy",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "stable-baselines3",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/stable-baselines3",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/stable-baselines3",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "statistical-analysis",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/statistical-analysis",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/statistical-analysis",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "statsmodels",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/statsmodels",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/statsmodels",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "sympy",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/sympy",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/sympy",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "tiledbvcf",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/tiledbvcf",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/tiledbvcf",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "timesfm-forecasting",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/timesfm-forecasting",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/timesfm-forecasting",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "torch-geometric",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/torch-geometric",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/torch-geometric",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "torchdrug",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/torchdrug",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/torchdrug",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "transformers",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/transformers",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/transformers",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "treatment-plans",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/treatment-plans",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/treatment-plans",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "umap-learn",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/umap-learn",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/umap-learn",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "usfiscaldata",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/usfiscaldata",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/usfiscaldata",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "vaex",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/vaex",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/vaex",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "venue-templates",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/venue-templates",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/venue-templates",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "what-if-oracle",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/what-if-oracle",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/what-if-oracle",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "xlsx",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/xlsx",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/xlsx",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "zarr-python",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/zarr-python",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/zarr-python",
+    "repository": "K-Dense-AI/claude-scientific-skills",
+    "stars": 20244,
+    "repo_type": "skills"
+  },
+  {
+    "name": "canvas-design",
+    "github_url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/canvas-design",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/ComposioHQ/awesome-claude-skills/tree/master/canvas-design",
+    "repository": "ComposioHQ/awesome-claude-skills",
+    "stars": 58324,
+    "repo_type": "skills"
+  },
+  {
+    "name": "changelog-generator",
+    "github_url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/changelog-generator",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/ComposioHQ/awesome-claude-skills/tree/master/changelog-generator",
+    "repository": "ComposioHQ/awesome-claude-skills",
+    "stars": 58324,
+    "repo_type": "skills"
+  },
+  {
+    "name": "competitive-ads-extractor",
+    "github_url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/competitive-ads-extractor",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/ComposioHQ/awesome-claude-skills/tree/master/competitive-ads-extractor",
+    "repository": "ComposioHQ/awesome-claude-skills",
+    "stars": 58324,
+    "repo_type": "skills"
+  },
+  {
+    "name": "connect",
+    "github_url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/connect",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/ComposioHQ/awesome-claude-skills/tree/master/connect",
+    "repository": "ComposioHQ/awesome-claude-skills",
+    "stars": 58324,
+    "repo_type": "skills"
+  },
+  {
+    "name": "connect-apps",
+    "github_url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/connect-apps",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/ComposioHQ/awesome-claude-skills/tree/master/connect-apps",
+    "repository": "ComposioHQ/awesome-claude-skills",
+    "stars": 58324,
+    "repo_type": "skills"
+  },
+  {
+    "name": "content-research-writer",
+    "github_url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/content-research-writer",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/ComposioHQ/awesome-claude-skills/tree/master/content-research-writer",
+    "repository": "ComposioHQ/awesome-claude-skills",
+    "stars": 58324,
+    "repo_type": "skills"
+  },
+  {
+    "name": "developer-growth-analysis",
+    "github_url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/developer-growth-analysis",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/ComposioHQ/awesome-claude-skills/tree/master/developer-growth-analysis",
+    "repository": "ComposioHQ/awesome-claude-skills",
+    "stars": 58324,
+    "repo_type": "skills"
+  },
+  {
+    "name": "domain-name-brainstormer",
+    "github_url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/domain-name-brainstormer",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/ComposioHQ/awesome-claude-skills/tree/master/domain-name-brainstormer",
+    "repository": "ComposioHQ/awesome-claude-skills",
+    "stars": 58324,
+    "repo_type": "skills"
+  },
+  {
+    "name": "file-organizer",
+    "github_url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/file-organizer",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/ComposioHQ/awesome-claude-skills/tree/master/file-organizer",
+    "repository": "ComposioHQ/awesome-claude-skills",
+    "stars": 58324,
+    "repo_type": "skills"
+  },
+  {
+    "name": "image-enhancer",
+    "github_url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/image-enhancer",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/ComposioHQ/awesome-claude-skills/tree/master/image-enhancer",
+    "repository": "ComposioHQ/awesome-claude-skills",
+    "stars": 58324,
+    "repo_type": "skills"
+  },
+  {
+    "name": "internal-comms",
+    "github_url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/internal-comms",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/ComposioHQ/awesome-claude-skills/tree/master/internal-comms",
+    "repository": "ComposioHQ/awesome-claude-skills",
+    "stars": 58324,
+    "repo_type": "skills"
+  },
+  {
+    "name": "invoice-organizer",
+    "github_url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/invoice-organizer",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/ComposioHQ/awesome-claude-skills/tree/master/invoice-organizer",
+    "repository": "ComposioHQ/awesome-claude-skills",
+    "stars": 58324,
+    "repo_type": "skills"
+  },
+  {
+    "name": "langsmith-fetch",
+    "github_url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/langsmith-fetch",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/ComposioHQ/awesome-claude-skills/tree/master/langsmith-fetch",
+    "repository": "ComposioHQ/awesome-claude-skills",
+    "stars": 58324,
+    "repo_type": "skills"
+  },
+  {
+    "name": "lead-research-assistant",
+    "github_url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/lead-research-assistant",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/ComposioHQ/awesome-claude-skills/tree/master/lead-research-assistant",
+    "repository": "ComposioHQ/awesome-claude-skills",
+    "stars": 58324,
+    "repo_type": "skills"
+  },
+  {
+    "name": "meeting-insights-analyzer",
+    "github_url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/meeting-insights-analyzer",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/ComposioHQ/awesome-claude-skills/tree/master/meeting-insights-analyzer",
+    "repository": "ComposioHQ/awesome-claude-skills",
+    "stars": 58324,
+    "repo_type": "skills"
+  },
+  {
+    "name": "raffle-winner-picker",
+    "github_url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/raffle-winner-picker",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/ComposioHQ/awesome-claude-skills/tree/master/raffle-winner-picker",
+    "repository": "ComposioHQ/awesome-claude-skills",
+    "stars": 58324,
+    "repo_type": "skills"
+  },
+  {
+    "name": "skill-share",
+    "github_url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/skill-share",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/ComposioHQ/awesome-claude-skills/tree/master/skill-share",
+    "repository": "ComposioHQ/awesome-claude-skills",
+    "stars": 58324,
+    "repo_type": "skills"
+  },
+  {
+    "name": "slack-gif-creator",
+    "github_url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/slack-gif-creator",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/ComposioHQ/awesome-claude-skills/tree/master/slack-gif-creator",
+    "repository": "ComposioHQ/awesome-claude-skills",
+    "stars": 58324,
+    "repo_type": "skills"
+  },
+  {
+    "name": "tailored-resume-generator",
+    "github_url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/tailored-resume-generator",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/ComposioHQ/awesome-claude-skills/tree/master/tailored-resume-generator",
+    "repository": "ComposioHQ/awesome-claude-skills",
+    "stars": 58324,
+    "repo_type": "skills"
+  },
+  {
+    "name": "template-skill",
+    "github_url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/template-skill",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/ComposioHQ/awesome-claude-skills/tree/master/template-skill",
+    "repository": "ComposioHQ/awesome-claude-skills",
+    "stars": 58324,
+    "repo_type": "skills"
+  },
+  {
+    "name": "theme-factory",
+    "github_url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/theme-factory",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/ComposioHQ/awesome-claude-skills/tree/master/theme-factory",
+    "repository": "ComposioHQ/awesome-claude-skills",
+    "stars": 58324,
+    "repo_type": "skills"
+  },
+  {
+    "name": "twitter-algorithm-optimizer",
+    "github_url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/twitter-algorithm-optimizer",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/ComposioHQ/awesome-claude-skills/tree/master/twitter-algorithm-optimizer",
+    "repository": "ComposioHQ/awesome-claude-skills",
+    "stars": 58324,
+    "repo_type": "skills"
+  },
+  {
+    "name": "video-downloader",
+    "github_url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/video-downloader",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/ComposioHQ/awesome-claude-skills/tree/master/video-downloader",
+    "repository": "ComposioHQ/awesome-claude-skills",
+    "stars": 58324,
+    "repo_type": "skills"
+  },
+  {
+    "name": "webapp-testing",
+    "github_url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/webapp-testing",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/ComposioHQ/awesome-claude-skills/tree/master/webapp-testing",
+    "repository": "ComposioHQ/awesome-claude-skills",
+    "stars": 58324,
+    "repo_type": "skills"
+  },
+  {
+    "name": "superpowers-skills",
+    "github_url": "https://github.com/obra/superpowers-skills",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/obra/superpowers-skills",
+    "repository": "travisvn/awesome-claude-skills",
+    "stars": 12209,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "anthropics/skills",
+    "github_url": "https://github.com/anthropics/skills",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/anthropics/skills",
+    "repository": "travisvn/awesome-claude-skills",
+    "stars": 12209,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "Claude Cookbooks - Skills",
+    "github_url": "https://github.com/anthropics/claude-cookbooks/tree/main/skills",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/anthropics/claude-cookbooks/tree/main/skills",
+    "repository": "travisvn/awesome-claude-skills",
+    "stars": 12209,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "Issue #268",
+    "github_url": "https://github.com/anthropics/claude-agent-sdk-python/issues/268",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/anthropics/claude-agent-sdk-python/issues/268",
+    "repository": "travisvn/awesome-claude-skills",
+    "stars": 12209,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "Official Skills Repository Issues",
+    "github_url": "https://github.com/anthropics/skills/issues",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/anthropics/skills/issues",
+    "repository": "travisvn/awesome-claude-skills",
+    "stars": 12209,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "docx",
+    "github_url": "https://github.com/anthropics/skills/tree/main/skills/docx",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/anthropics/skills/tree/main/skills/docx",
+    "repository": "travisvn/awesome-claude-skills",
+    "stars": 12209,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "pdf",
+    "github_url": "https://github.com/anthropics/skills/tree/main/skills/pdf",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/anthropics/skills/tree/main/skills/pdf",
+    "repository": "travisvn/awesome-claude-skills",
+    "stars": 12209,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "pptx",
+    "github_url": "https://github.com/anthropics/skills/tree/main/skills/pptx",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/anthropics/skills/tree/main/skills/pptx",
+    "repository": "travisvn/awesome-claude-skills",
+    "stars": 12209,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "xlsx",
+    "github_url": "https://github.com/anthropics/skills/tree/main/skills/xlsx",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/anthropics/skills/tree/main/skills/xlsx",
+    "repository": "travisvn/awesome-claude-skills",
+    "stars": 12209,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "algorithmic-art",
+    "github_url": "https://github.com/anthropics/skills/tree/main/skills/algorithmic-art",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/anthropics/skills/tree/main/skills/algorithmic-art",
+    "repository": "travisvn/awesome-claude-skills",
+    "stars": 12209,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "canvas-design",
+    "github_url": "https://github.com/anthropics/skills/tree/main/skills/canvas-design",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/anthropics/skills/tree/main/skills/canvas-design",
+    "repository": "travisvn/awesome-claude-skills",
+    "stars": 12209,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "slack-gif-creator",
+    "github_url": "https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator",
+    "repository": "travisvn/awesome-claude-skills",
+    "stars": 12209,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "frontend-design",
+    "github_url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/anthropics/skills/blob/main/skills/frontend-design",
+    "repository": "travisvn/awesome-claude-skills",
+    "stars": 12209,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "webapp-testing",
+    "github_url": "https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
+    "repository": "travisvn/awesome-claude-skills",
+    "stars": 12209,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "internal-comms",
+    "github_url": "https://github.com/anthropics/skills/tree/main/skills/internal-comms",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/anthropics/skills/tree/main/skills/internal-comms",
+    "repository": "travisvn/awesome-claude-skills",
+    "stars": 12209,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "obra/superpowers",
+    "github_url": "https://github.com/obra/superpowers",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/obra/superpowers",
+    "repository": "travisvn/awesome-claude-skills",
+    "stars": 12209,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "obra/superpowers-lab",
+    "github_url": "https://github.com/obra/superpowers-lab",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/obra/superpowers-lab",
+    "repository": "travisvn/awesome-claude-skills",
+    "stars": 12209,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "ios-simulator-skill",
+    "github_url": "https://github.com/conorluddy/ios-simulator-skill",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/conorluddy/ios-simulator-skill",
+    "repository": "travisvn/awesome-claude-skills",
+    "stars": 12209,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "ffuf-web-fuzzing",
+    "github_url": "https://github.com/jthack/ffuf_claude_skill",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/jthack/ffuf_claude_skill",
+    "repository": "travisvn/awesome-claude-skills",
+    "stars": 12209,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "playwright-skill",
+    "github_url": "https://github.com/lackeyjb/playwright-skill",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/lackeyjb/playwright-skill",
+    "repository": "travisvn/awesome-claude-skills",
+    "stars": 12209,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "claude-d3js-skill",
+    "github_url": "https://github.com/chrisvoncsefalvay/claude-d3js-skill",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/chrisvoncsefalvay/claude-d3js-skill",
+    "repository": "travisvn/awesome-claude-skills",
+    "stars": 12209,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "claude-scientific-skills",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills",
+    "repository": "travisvn/awesome-claude-skills",
+    "stars": 12209,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "web-asset-generator",
+    "github_url": "https://github.com/alonw0/web-asset-generator",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/alonw0/web-asset-generator",
+    "repository": "travisvn/awesome-claude-skills",
+    "stars": 12209,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "loki-mode",
+    "github_url": "https://github.com/asklokesh/claudeskill-loki-mode",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/asklokesh/claudeskill-loki-mode",
+    "repository": "travisvn/awesome-claude-skills",
+    "stars": 12209,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "Trail of Bits Security Skills",
+    "github_url": "https://github.com/trailofbits/skills",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/trailofbits/skills",
+    "repository": "travisvn/awesome-claude-skills",
+    "stars": 12209,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "frontend-slides",
+    "github_url": "https://github.com/zarazhangrui/frontend-slides",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/zarazhangrui/frontend-slides",
+    "repository": "travisvn/awesome-claude-skills",
+    "stars": 12209,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "Expo Skills",
+    "github_url": "https://github.com/expo/skills",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/expo/skills",
+    "repository": "travisvn/awesome-claude-skills",
+    "stars": 12209,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "get-shit-done",
+    "github_url": "https://github.com/gsd-build/get-shit-done",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/gsd-build/get-shit-done",
+    "repository": "travisvn/awesome-claude-skills",
+    "stars": 12209,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "yusufkaraaslan/Skill_Seekers",
+    "github_url": "https://github.com/yusufkaraaslan/Skill_Seekers",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/yusufkaraaslan/Skill_Seekers",
+    "repository": "travisvn/awesome-claude-skills",
+    "stars": 12209,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "docx",
+    "github_url": "https://github.com/anthropics/skills/tree/main/skills/docx",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/anthropics/skills/tree/main/skills/docx",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "pdf",
+    "github_url": "https://github.com/anthropics/skills/tree/main/skills/pdf",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/anthropics/skills/tree/main/skills/pdf",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "polaris-datainsight-doc-extract",
+    "github_url": "https://github.com/jacob-g-park/polaris-datainsight-doc-extract",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/jacob-g-park/polaris-datainsight-doc-extract",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "pptx",
+    "github_url": "https://github.com/anthropics/skills/tree/main/skills/pptx",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/anthropics/skills/tree/main/skills/pptx",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "xlsx",
+    "github_url": "https://github.com/anthropics/skills/tree/main/skills/xlsx",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/anthropics/skills/tree/main/skills/xlsx",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "revealjs-skill",
+    "github_url": "https://github.com/ryanbbrown/revealjs-skill/tree/main",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/ryanbbrown/revealjs-skill/tree/main",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "test-driven-development",
+    "github_url": "https://github.com/obra/superpowers/tree/main/skills/test-driven-development",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/obra/superpowers/tree/main/skills/test-driven-development",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "using-git-worktrees",
+    "github_url": "https://github.com/obra/superpowers/blob/main/skills/using-git-worktrees/",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/obra/superpowers/blob/main/skills/using-git-worktrees/",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "finishing-a-development-branch",
+    "github_url": "https://github.com/obra/superpowers/tree/main/skills/finishing-a-development-branch",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/obra/superpowers/tree/main/skills/finishing-a-development-branch",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "pypict-claude-skill",
+    "github_url": "https://github.com/omkamal/pypict-claude-skill",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/omkamal/pypict-claude-skill",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "aws-skills",
+    "github_url": "https://github.com/zxkane/aws-skills",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/zxkane/aws-skills",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "claude-starter",
+    "github_url": "https://github.com/raintree-technology/claude-starter",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/raintree-technology/claude-starter",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "move-code-quality-skill",
+    "github_url": "https://github.com/1NickPappas/move-code-quality-skill",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/1NickPappas/move-code-quality-skill",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "claude-code-terminal-title",
+    "github_url": "https://github.com/bluzername/claude-code-terminal-title",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/bluzername/claude-code-terminal-title",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "charles-proxy-extract",
+    "github_url": "https://github.com/wannabehero/charles-proxy-extract-skill",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/wannabehero/charles-proxy-extract-skill",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "debug-skill",
+    "github_url": "https://github.com/AlmogBaku/debug-skill",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/AlmogBaku/debug-skill",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "azure-devops",
+    "github_url": "https://github.com/sanjay3290/ai-skills/tree/main/skills/azure-devops",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/sanjay3290/ai-skills/tree/main/skills/azure-devops",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "claude-skills",
+    "github_url": "https://github.com/jeffallan/claude-skills",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/jeffallan/claude-skills",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "jules",
+    "github_url": "https://github.com/sanjay3290/ai-skills/tree/main/skills/jules",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/sanjay3290/ai-skills/tree/main/skills/jules",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "hashicorp-agent-skills",
+    "github_url": "https://github.com/hashicorp/agent-skills",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/hashicorp/agent-skills",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "agnix",
+    "github_url": "https://github.com/avifenesh/agnix",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/avifenesh/agnix",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "email-html-mjml",
+    "github_url": "https://github.com/framix-team/skill-email-html-mjml",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/framix-team/skill-email-html-mjml",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "agent-cards-skill",
+    "github_url": "https://github.com/agent-cards/skill",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/agent-cards/skill",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "Design Auditor",
+    "github_url": "https://github.com/Ashutos1997/claude-design-auditor-skill",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/Ashutos1997/claude-design-auditor-skill",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "lightning-factory-explainer",
+    "github_url": "https://github.com/8144225309/superscalar-mcp/tree/master/skills/lightning-factory-explainer",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/8144225309/superscalar-mcp/tree/master/skills/lightning-factory-explainer",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "lightning-channel-factories",
+    "github_url": "https://github.com/8144225309/superscalar-mcp/tree/master/skills/lightning-channel-factories",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/8144225309/superscalar-mcp/tree/master/skills/lightning-channel-factories",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "lightning-architecture-review",
+    "github_url": "https://github.com/8144225309/superscalar-mcp/tree/master/skills/lightning-architecture-review",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/8144225309/superscalar-mcp/tree/master/skills/lightning-architecture-review",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "Playwright Skill",
+    "github_url": "https://github.com/testdino-hq/playwright-skill",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/testdino-hq/playwright-skill",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "Emblem AI Agent Wallet",
+    "github_url": "https://github.com/EmblemCompany/Agent-skills/tree/main/skills/emblem-ai-agent-wallet",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/EmblemCompany/Agent-skills/tree/main/skills/emblem-ai-agent-wallet",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "unity-agent-skills",
+    "github_url": "https://github.com/jahro-console/unity-agent-skills",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/jahro-console/unity-agent-skills",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "spartan-ai-toolkit",
+    "github_url": "https://github.com/spartan-stratos/spartan-ai-toolkit",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/spartan-stratos/spartan-ai-toolkit",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "csv-data-summarizer-claude-skill",
+    "github_url": "https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "notebooklm",
+    "github_url": "https://github.com/sanjay3290/ai-skills/tree/main/skills/notebooklm",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/sanjay3290/ai-skills/tree/main/skills/notebooklm",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "postgres",
+    "github_url": "https://github.com/sanjay3290/ai-skills/tree/main/skills/postgres",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/sanjay3290/ai-skills/tree/main/skills/postgres",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "mysql",
+    "github_url": "https://github.com/sanjay3290/ai-skills/tree/main/skills/mysql",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/sanjay3290/ai-skills/tree/main/skills/mysql",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "mssql",
+    "github_url": "https://github.com/sanjay3290/ai-skills/tree/main/skills/mssql",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/sanjay3290/ai-skills/tree/main/skills/mssql",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "kaggle-skill",
+    "github_url": "https://github.com/shepsci/kaggle-skill",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/shepsci/kaggle-skill",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "octav-api-skill",
+    "github_url": "https://github.com/Octav-Labs/octav-api-skill",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/Octav-Labs/octav-api-skill",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "elicitation",
+    "github_url": "https://github.com/tasteray/skills/tree/main/elicitation",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/tasteray/skills/tree/main/elicitation",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "recommendations",
+    "github_url": "https://github.com/tasteray/skills/tree/main/recommendations",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/tasteray/skills/tree/main/recommendations",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "claude-ecom",
+    "github_url": "https://github.com/takechanman1228/claude-ecom",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/takechanman1228/claude-ecom",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "chainaware-behavioral-prediction",
+    "github_url": "https://github.com/ChainAware/behavioral-prediction-mcp",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/ChainAware/behavioral-prediction-mcp",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "crowdcast",
+    "github_url": "https://github.com/TheQmaks/crowdcast",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/TheQmaks/crowdcast",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "coinpaprika-api",
+    "github_url": "https://github.com/coinpaprika/skills/tree/main/coinpaprika-api",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/coinpaprika/skills/tree/main/coinpaprika-api",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "dexpaprika-api",
+    "github_url": "https://github.com/coinpaprika/skills/tree/main/dexpaprika-api",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/coinpaprika/skills/tree/main/dexpaprika-api",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "gh-star-history",
+    "github_url": "https://github.com/ykdojo/gh-star-history",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/ykdojo/gh-star-history",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "claude-scientific-skills",
+    "github_url": "https://github.com/K-Dense-AI/claude-scientific-skills",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/K-Dense-AI/claude-scientific-skills",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "materials-simulation-skills",
+    "github_url": "https://github.com/HeshamFS/materials-simulation-skills",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/HeshamFS/materials-simulation-skills",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "deep-research",
+    "github_url": "https://github.com/sanjay3290/ai-skills/tree/main/skills/deep-research",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/sanjay3290/ai-skills/tree/main/skills/deep-research",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "manus",
+    "github_url": "https://github.com/sanjay3290/ai-skills/tree/main/skills/manus",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/sanjay3290/ai-skills/tree/main/skills/manus",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "paper-search",
+    "github_url": "https://github.com/ykdojo/paper-search",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/ykdojo/paper-search",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "article-extractor",
+    "github_url": "https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/article-extractor",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/article-extractor",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "content-research-writer",
+    "github_url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/content-research-writer",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/ComposioHQ/awesome-claude-skills/tree/master/content-research-writer",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "internal-comms",
+    "github_url": "https://github.com/anthropics/skills/tree/main/skills/internal-comms",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/anthropics/skills/tree/main/skills/internal-comms",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "brainstorming",
+    "github_url": "https://github.com/obra/superpowers/tree/main/skills/brainstorming",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/obra/superpowers/tree/main/skills/brainstorming",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "family-history-research",
+    "github_url": "https://github.com/emaynard/claude-family-history-research-skill",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/emaynard/claude-family-history-research-skill",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "avoid-ai-writing",
+    "github_url": "https://github.com/conorbronsdon/avoid-ai-writing",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/conorbronsdon/avoid-ai-writing",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "naming",
+    "github_url": "https://github.com/glacierphonk/naming",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/glacierphonk/naming",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "tapestry",
+    "github_url": "https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/tapestry",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/tapestry",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "ship-learn-next",
+    "github_url": "https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/ship-learn-next",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/ship-learn-next",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "youtube-transcript",
+    "github_url": "https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/youtube-transcript",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/youtube-transcript",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "video-downloader",
+    "github_url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/video-downloader",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/ComposioHQ/awesome-claude-skills/tree/master/video-downloader",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "image-enhancer",
+    "github_url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/image-enhancer",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/ComposioHQ/awesome-claude-skills/tree/master/image-enhancer",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "imagen",
+    "github_url": "https://github.com/sanjay3290/ai-skills/tree/main/skills/imagen",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/sanjay3290/ai-skills/tree/main/skills/imagen",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "elevenlabs",
+    "github_url": "https://github.com/sanjay3290/ai-skills/tree/main/skills/elevenlabs",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/sanjay3290/ai-skills/tree/main/skills/elevenlabs",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "google-tts",
+    "github_url": "https://github.com/sanjay3290/ai-skills/tree/main/skills/google-tts",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/sanjay3290/ai-skills/tree/main/skills/google-tts",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "NoizAI/skills",
+    "github_url": "https://github.com/NoizAI/skills",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/NoizAI/skills",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "claude-epub-skill",
+    "github_url": "https://github.com/smerchek/claude-epub-skill",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/smerchek/claude-epub-skill",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "video-prompting-skill",
+    "github_url": "https://github.com/Square-Zero-Labs/video-prompting-skill",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/Square-Zero-Labs/video-prompting-skill",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "find-scene",
+    "github_url": "https://github.com/uriva/find-scene-skill",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/uriva/find-scene-skill",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "deapi-ai/claude-code-skills",
+    "github_url": "https://github.com/deapi-ai/claude-code-skills",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/deapi-ai/claude-code-skills",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "Claude Code Video Toolkit",
+    "github_url": "https://github.com/digitalsamba/claude-code-video-toolkit",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/digitalsamba/claude-code-video-toolkit",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "VideoDB Skills",
+    "github_url": "https://github.com/video-db/skills",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/video-db/skills",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "moltdj",
+    "github_url": "https://github.com/polaroteam/moltdj-skill",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/polaroteam/moltdj-skill",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "claude-ai-music-skills",
+    "github_url": "https://github.com/bitwize-music-studio/claude-ai-music-skills",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/bitwize-music-studio/claude-ai-music-skills",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "claude-ally-health",
+    "github_url": "https://github.com/huifer/Claude-Ally-Health",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/huifer/Claude-Ally-Health",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "dna-claude-analysis",
+    "github_url": "https://github.com/shmlkv/dna-claude-analysis",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/shmlkv/dna-claude-analysis",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "git-pushing",
+    "github_url": "https://github.com/mhattingpete/claude-skills-marketplace/tree/main/engineering-workflow-plugin/skills/git-pushing",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/mhattingpete/claude-skills-marketplace/tree/main/engineering-workflow-plugin/skills/git-pushing",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "linear-claude-skill",
+    "github_url": "https://github.com/wrsmith108/linear-claude-skill",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/wrsmith108/linear-claude-skill",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "linear-cli-skill",
+    "github_url": "https://github.com/Valian/linear-cli-skill",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/Valian/linear-cli-skill",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "meeting-insights-analyzer",
+    "github_url": "https://github.com/ComposioHQ/awesome-claude-skills/blob/master/meeting-insights-analyzer/",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/ComposioHQ/awesome-claude-skills/blob/master/meeting-insights-analyzer/",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "review-implementing",
+    "github_url": "https://github.com/mhattingpete/claude-skills-marketplace/tree/main/engineering-workflow-plugin/skills/review-implementing",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/mhattingpete/claude-skills-marketplace/tree/main/engineering-workflow-plugin/skills/review-implementing",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "test-fixing",
+    "github_url": "https://github.com/mhattingpete/claude-skills-marketplace/tree/main/engineering-workflow-plugin/skills/test-fixing",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/mhattingpete/claude-skills-marketplace/tree/main/engineering-workflow-plugin/skills/test-fixing",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "Factory-Floor",
+    "github_url": "https://github.com/Swiftner/Factory-Floor",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/Swiftner/Factory-Floor",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "plannotator",
+    "github_url": "https://github.com/backnotprop/plannotator",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/backnotprop/plannotator",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "claude-skills",
+    "github_url": "https://github.com/jeffallan/claude-skills",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/jeffallan/claude-skills",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "outline",
+    "github_url": "https://github.com/sanjay3290/ai-skills/tree/main/skills/outline",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/sanjay3290/ai-skills/tree/main/skills/outline",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "public-google-drive",
+    "github_url": "https://github.com/zagmoai/public-google-drive",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/zagmoai/public-google-drive",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "google-workspace-skills",
+    "github_url": "https://github.com/sanjay3290/ai-skills/tree/main/skills",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/sanjay3290/ai-skills/tree/main/skills",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "pm-skills",
+    "github_url": "https://github.com/product-on-purpose/pm-skills",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/product-on-purpose/pm-skills",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "Product-Manager-Skills",
+    "github_url": "https://github.com/deanpeters/Product-Manager-Skills",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/deanpeters/Product-Manager-Skills",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "product-manager-skills",
+    "github_url": "https://github.com/Digidai/product-manager-skills",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/Digidai/product-manager-skills",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "cup",
+    "github_url": "https://github.com/krodak/clickup-cli",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/krodak/clickup-cli",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "VibeSec-Skill",
+    "github_url": "https://github.com/BehiSecc/VibeSec-Skill",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/BehiSecc/VibeSec-Skill",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "defense-in-depth",
+    "github_url": "https://github.com/obra/superpowers/blob/main/skills/defense-in-depth",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/obra/superpowers/blob/main/skills/defense-in-depth",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "ffuf_claude_skill",
+    "github_url": "https://github.com/jthack/ffuf_claude_skill",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/jthack/ffuf_claude_skill",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "systematic-debugging",
+    "github_url": "https://github.com/obra/superpowers/blob/main/skills/systematic-debugging",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/obra/superpowers/blob/main/skills/systematic-debugging",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "Trail of Bits Security Skills",
+    "github_url": "https://github.com/trailofbits/skills",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/trailofbits/skills",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "varlock-claude-skill",
+    "github_url": "https://github.com/wrsmith108/varlock-claude-skill",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/wrsmith108/varlock-claude-skill",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "sanitize",
+    "github_url": "https://github.com/openclaw/skills/tree/main/skills/agentward-ai/sanitize",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/openclaw/skills/tree/main/skills/agentward-ai/sanitize",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "webapp-testing",
+    "github_url": "https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "ironclaw-agent-guard",
+    "github_url": "https://github.com/wd041216-bit/ironclaw-agent-guard",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/wd041216-bit/ironclaw-agent-guard",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "file-organizer",
+    "github_url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/file-organizer",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/ComposioHQ/awesome-claude-skills/tree/master/file-organizer",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "invoice-organizer",
+    "github_url": "https://github.com/ComposioHQ/awesome-claude-skills/blob/master/invoice-organizer/SKILL.md",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/ComposioHQ/awesome-claude-skills/blob/master/invoice-organizer/SKILL.md",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "template-skill",
+    "github_url": "https://github.com/anthropics/skills/tree/main/template",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/anthropics/skills/tree/main/template",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "agentfund-mcp",
+    "github_url": "https://github.com/RioTheGreat-ai/agentfund-mcp",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/RioTheGreat-ai/agentfund-mcp",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "glitternetwork/pinme",
+    "github_url": "https://github.com/glitternetwork/skills/tree/main/pinme",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/glitternetwork/skills/tree/main/pinme",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "moodtrip-hotel-search",
+    "github_url": "https://github.com/adiny/moodtrip-hotel-search",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/adiny/moodtrip-hotel-search",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "review-claudemd",
+    "github_url": "https://github.com/ykdojo/claude-code-tips/tree/main/skills/review-claudemd",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/ykdojo/claude-code-tips/tree/main/skills/review-claudemd",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "hubspot-admin-skills",
+    "github_url": "https://github.com/TomGranot/hubspot-admin-skills",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/TomGranot/hubspot-admin-skills",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "SkillCheck-Free",
+    "github_url": "https://github.com/olgasafonova/SkillCheck-Free",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/olgasafonova/SkillCheck-Free",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "@clawfu/mcp-skills",
+    "github_url": "https://github.com/guia-matthieu/clawfu-skills",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/guia-matthieu/clawfu-skills",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "wondelai/skills",
+    "github_url": "https://github.com/wondelai/skills",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/wondelai/skills",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "devmarketing-skills",
+    "github_url": "https://github.com/jonathimer/devmarketing-skills",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/jonathimer/devmarketing-skills",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "find-skills",
+    "github_url": "https://github.com/agentbay-ai/agentbay-skills",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/agentbay-ai/agentbay-skills",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "OpenPaw",
+    "github_url": "https://github.com/daxaur/openpaw",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/daxaur/openpaw",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "Agent Almanac",
+    "github_url": "https://github.com/pjt222/agent-almanac",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/pjt222/agent-almanac",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "AlterLab-FC-Skills",
+    "github_url": "https://github.com/AlterLab-IEU/AlterLab-FC-Skills",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/AlterLab-IEU/AlterLab-FC-Skills",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "AlterLab-Academic-Skills",
+    "github_url": "https://github.com/AlterLab-IEU/AlterLab-Academic-Skills",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/AlterLab-IEU/AlterLab-Academic-Skills",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "AlterLab_GameForge",
+    "github_url": "https://github.com/AlterLab-IEU/AlterLab_GameForge",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/AlterLab-IEU/AlterLab_GameForge",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  },
+  {
+    "name": "Claude Code SDK",
+    "github_url": "https://github.com/SeifBenayed/claude-code-sdk",
+    "import_url": "https://manus.im/app#settings/skills/import?githubUrl=https://github.com/SeifBenayed/claude-code-sdk",
+    "repository": "BehiSecc/awesome-claude-skills",
+    "stars": 8942,
+    "repo_type": "curated_list"
+  }
+]

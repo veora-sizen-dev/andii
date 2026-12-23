@@ -1,0 +1,46 @@
+{
+  "approval_required": [
+    "installation",
+    "MCP enablement",
+    "privileged scopes",
+    "destructive actions"
+  ],
+  "installation_authorized": false,
+  "lock_findings": [
+    {
+      "loadable": false,
+      "name": "android-saas-fullstack-v2.1",
+      "reason": "missing reviewed status or immutable pin"
+    }
+  ],
+  "lock_records": 1,
+  "notes": [
+    "URL resolution is evidence only, not license or security approval.",
+    "No resource is installed or enabled by this audit.",
+    "License and provenance remain UNVERIFIED until independently reviewed."
+  ],
+  "quarantined": [
+    "android-saas-fullstack-v2.1"
+  ],
+  "status": "PASS",
+  "urls": [
+    {
+      "approval": "REQUIRED",
+      "host": "github.com",
+      "license": "UNVERIFIED",
+      "path": "/kesslerio/academic-deep-research-skill",
+      "provenance": "manifest",
+      "status": "UNVERIFIED",
+      "url": "https://github.com/kesslerio/academic-deep-research-skill"
+    },
+    {
+      "approval": "REQUIRED",
+      "host": "github.com",
+      "license": "UNVERIFIED",
+      "path": "/vercel-labs/skills",
+      "provenance": "manifest",
+      "status": "UNVERIFIED",
+      "url": "https://github.com/vercel-labs/skills"
+    }
+  ]
+}

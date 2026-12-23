@@ -1,0 +1,64 @@
+{
+  "schema": "hybrid-mobile-compatibility/1",
+  "platforms": {
+    "android": {
+      "native_ui": "Compose/Views",
+      "shared_options": [
+        "Kotlin Multiplatform",
+        "Compose Multiplatform"
+      ],
+      "evidence": [
+        "Gradle compile",
+        "unit tests",
+        "instrumented/UI tests",
+        "signed artifact"
+      ]
+    },
+    "ios": {
+      "native_ui": "SwiftUI/UIKit",
+      "shared_options": [
+        "Kotlin Multiplatform",
+        "Compose Multiplatform"
+      ],
+      "evidence": [
+        "Xcode build",
+        "shared/native tests",
+        "simulator/device UI tests",
+        "signed archive"
+      ]
+    },
+    "shared": {
+      "contracts": [
+        "Kotlin/JSON/OpenAPI",
+        "versioned fixtures"
+      ],
+      "evidence": [
+        "common tests",
+        "schema checks",
+        "compatibility review"
+      ]
+    }
+  },
+  "adapters": {
+    "storage": {
+      "android": "DataStore/Room adapter",
+      "ios": "Keychain/File/CoreData adapter",
+      "parity": "contract-defined; encryption and migration separately verified"
+    },
+    "background_sync": {
+      "android": "WorkManager/service adapter",
+      "ios": "BackgroundTasks/URLSession adapter",
+      "parity": "best-effort; OS scheduling differs"
+    },
+    "notifications": {
+      "android": "FCM/notification adapter",
+      "ios": "APNs/notification adapter",
+      "parity": "product contract shared; provider plumbing native"
+    },
+    "distribution": {
+      "android": "Gradle/AAB/Play lane",
+      "ios": "Xcode/IPA/TestFlight/App Store lane",
+      "parity": "release evidence separate"
+    }
+  }
+}

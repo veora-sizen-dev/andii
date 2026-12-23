@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Feature-owned strings: the inbox module ships its own copy, so it can be built and
+     tested in isolation. Only app_name lives in the app module. -->
+<resources>
+    <string name="inbox_title">Inbox</string>
+    <string name="inbox_starred_title">Starred</string>
+    <string name="inbox_refresh">Refresh messages</string>
+    <string name="inbox_loading">Loading messages</string>
+    <string name="inbox_empty_title">Inbox zero</string>
+    <string name="inbox_empty_body">New threads will appear here.</string>
+    <string name="inbox_empty_starred_title">No starred messages</string>
+    <string name="inbox_empty_starred_body">Star a message to keep it here.</string>
+    <string name="inbox_error_title">Could not load messages</string>
+    <string name="inbox_error_body">Check your connection and try again.</string>
+    <string name="inbox_retry">Retry</string>
+    <string name="inbox_action_failed">Action failed. Try again.</string>
+    <string name="inbox_select_message">Select a message</string>
+    <string name="inbox_select_message_body">Choose a conversation from the list to read it here.</string>
+    <string name="inbox_back">Back</string>
+    <string name="inbox_star">Star message</string>
+    <string name="inbox_unstar">Remove star</string>
+    <string name="inbox_unread">Unread</string>
+    <string name="inbox_from">From %1$s</string>
+    <string name="inbox_labels">Labels: %1$s</string>
+    <string name="inbox_nav_inbox">Inbox</string>
+    <string name="inbox_nav_starred">Starred</string>
+
+    <plurals name="inbox_unread_count">
+        <item quantity="one">%d unread</item>
+        <item quantity="other">%d unread</item>
+    </plurals>
+</resources>

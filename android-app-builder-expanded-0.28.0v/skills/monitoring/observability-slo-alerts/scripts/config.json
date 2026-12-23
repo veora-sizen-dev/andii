@@ -1,0 +1,6 @@
+{
+ "kind": "slo",
+ "id": "G-04",
+ "name": "observability-slo-alerts",
+ "arch": "generate"
+}

@@ -1,0 +1,11 @@
+# Agno adapter
+
+## Reviewed facts (2026-12-12)
+
+Registry pins the published PyPI release `agno[openai]==3.3.1`, Apache-2.0, Python `>=3.9,<4.0`; upstream recommends Python 3.12. The GitHub v3.3.2 tag was newer than the PyPI artifact observed during review, so this pack deliberately does not claim that tag as an installable PyPI version. The provider extra is selected because this example calls OpenAI; omit it for another model backend.
+
+The example uses Agno's native `Agent`, `Team(mode=TeamMode.tasks)`, a fixed custom tool, `Workflow.run(input=...)`, and `SqliteDb(db_file=...)` with `store_events=True`. Team task-loop iterations and member agent iterations are capped; the sample tool is local/read-only. A database-backed run/event record is persisted, but this is not a durable distributed worker queue or multi-worker production service. Use a managed shared database and explicit worker/retry/idempotency design for production. Agno also documents AgentOS REST/SSE; that deployment is not enabled by this local example.
+
+AgentOS authentication defaults must be explicitly configured: upstream security docs describe `none` as the default and require application auth/JWT scopes for production. A shared security key is not fine-grained authorization; do not trust an unverified caller-provided user ID for isolation. Keep telemetry/provider credentials deliberate and backend-only.
+
+Sources: [published package](https://pypi.org/project/agno/), [upstream release tag](https://github.com/agno-agi/agno/releases/tag/v3.3.2), [tag pyproject](https://raw.githubusercontent.com/agno-agi/agno/v3.3.2/libs/agno/pyproject.toml), [license](https://github.com/agno-agi/agno/blob/main/LICENSE), [SDK setup](https://docs.agno.com/sdk/setup), [Workflow API](https://docs.agno.com/workflows/overview), [running workflows/database events](https://docs.agno.com/workflows/running-workflows), [SQLite database](https://docs.agno.com/database/overview), [Teams and delegation](https://docs.agno.com/teams/overview), [custom tools](https://docs.agno.com/tools), [Team iteration limit](https://docs.agno.com/reference/teams/team), [AgentOS API](https://docs.agno.com/agent-os/using-the-api), [AgentOS security](https://docs.agno.com/agent-os/security/overview).

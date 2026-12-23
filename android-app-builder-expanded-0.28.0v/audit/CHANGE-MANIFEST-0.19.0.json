@@ -1,0 +1,19 @@
+{
+  "version": "0.19.0",
+  "input_version": "0.18.0",
+  "mode": "additive",
+  "added": [
+    "scripts/hybrid_mobile/hybrid_project_tool.py",
+    "references/hybrid-mobile/dual-platform-playbook.md",
+    "templates/hybrid-mobile/ci-evidence.yml",
+    "evals/hybrid-mobile/cases-0.19.0.json",
+    "tests/hybrid_mobile/test_project_tool.py"
+  ],
+  "modified_continuity": [
+    "SKILL.md",
+    "manifest.json",
+    "CHANGELOG.md",
+    "EVOLUTION.md",
+    "HANDOFF.md"
+  ]
+}

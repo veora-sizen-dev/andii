@@ -1,0 +1,25 @@
+{
+  "version": "0.18.0",
+  "cases": [
+    {
+      "id": "shared-contract",
+      "assert": "shared schema is platform-neutral and versioned"
+    },
+    {
+      "id": "adapter-completeness",
+      "assert": "each adapter declares Android and iOS implementations plus parity"
+    },
+    {
+      "id": "evidence-separation",
+      "assert": "Android and iOS evidence categories remain separate"
+    },
+    {
+      "id": "native-escape",
+      "assert": "architecture permits native APIs without contaminating shared code"
+    },
+    {
+      "id": "release-boundary",
+      "assert": "signing/store claims require external evidence"
+    }
+  ]
+}

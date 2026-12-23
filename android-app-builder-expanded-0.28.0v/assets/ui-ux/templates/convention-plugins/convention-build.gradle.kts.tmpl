@@ -1,0 +1,35 @@
+// build-logic/convention/build.gradle.kts
+// Adapted from Now in Android (Apache-2.0). Register every convention plugin here.
+plugins {
+    `kotlin-dsl`
+}
+
+group = "__PACKAGE__.buildlogic"
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+
+dependencies {
+    compileOnly("com.android.tools.build:gradle:9.5.3")
+    compileOnly("org.jetbrains.kotlin:kotlin-gradle-plugin:2.5.0")
+    compileOnly("org.jetbrains.kotlin:compose-compiler-gradle-plugin:2.5.0")
+}
+
+gradlePlugin {
+    plugins {
+        register("androidLibrary") {
+            id = "example.android.library"
+            implementationClass = "__PACKAGE__.AndroidLibraryConventionPlugin"
+        }
+        register("androidLibraryCompose") {
+            id = "example.android.library.compose"
+            implementationClass = "__PACKAGE__.AndroidComposeLibraryConventionPlugin"
+        }
+        register("androidFeature") {
+            id = "example.android.feature"
+            implementationClass = "__PACKAGE__.AndroidFeatureConventionPlugin"
+        }
+    }
+}

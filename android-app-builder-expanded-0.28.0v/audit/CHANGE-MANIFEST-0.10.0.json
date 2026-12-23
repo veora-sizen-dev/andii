@@ -1,0 +1,52 @@
+{
+  "manifest_version": 1,
+  "skill": "android-app-builder",
+  "cycle": "012",
+  "version": "0.10.0",
+  "date": "2026-12-12",
+  "input_archive": "android-app-builder-expanded-0.9.0v.skill",
+  "input_sha256": "83d8b58659ffc1d852b6af04388749990ccca44da8de78d13ca07e2a50f9424b",
+  "mode": "additive",
+  "added_prefixes": [
+    "references/architecture-playbook/",
+    "evals/architecture/",
+    "scripts/architecture/"
+  ],
+  "updated_continuity": [
+    "manifest.json",
+    "CHANGELOG.md",
+    "CHECKPOINT.md",
+    "EVOLUTION.md",
+    "HANDOFF.md"
+  ],
+  "research": {
+    "c4": "https://c4model.com/",
+    "structurizr": "https://docs.structurizr.com/",
+    "openapi": "https://spec.openapis.org/oas/latest.html",
+    "asyncapi": "https://www.asyncapi.com/docs/reference/specification/latest",
+    "adr": "https://github.com/architecture-decision-record/architecture-decision-record"
+  },
+  "verification_boundary": {
+    "offline": [
+      "JSON parsing",
+      "architecture validator",
+      "ZIP integrity",
+      "input preservation comparison",
+      "link target checks"
+    ],
+    "not_run": [
+      "Android SDK build",
+      "provider calls",
+      "live broker",
+      "billing webhook",
+      "deployment",
+      "production load/security scans",
+      "OpenAPI/AsyncAPI runtime compatibility across vendor tooling"
+    ]
+  },
+  "claims": [
+    "The playbook is provider-neutral and assigns identity, billing and AI execution ownership explicitly.",
+    "The contracts are representative examples, not a deployed API or event bus.",
+    "Existing package content remains preserved; new references are additive."
+  ]
+}

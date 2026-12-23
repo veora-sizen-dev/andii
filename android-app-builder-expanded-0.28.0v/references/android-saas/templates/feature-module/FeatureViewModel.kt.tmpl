@@ -1,0 +1,44 @@
+package __PACKAGE__.feature.__FEATURE__
+
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import kotlinx.coroutines.channels.Channel
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.receiveAsFlow
+import kotlinx.coroutines.flow.update
+import kotlinx.coroutines.launch
+
+class __FEATURE__ViewModel(
+    private val repository: __FEATURE__Repository,
+    private val tenantId: String,
+) : ViewModel() {
+    private val _state = MutableStateFlow(__FEATURE__UiState())
+    val state = _state.asStateFlow()
+    private val effectsChannel = Channel<__FEATURE__Effect>(Channel.BUFFERED)
+    val effects: Flow<__FEATURE__Effect> = effectsChannel.receiveAsFlow()
+
+    init {
+        viewModelScope.launch {
+            repository.observe(tenantId).collect { values ->
+                _state.update { it.copy(items = values, isLoading = false, error = null) }
+            }
+        }
+    }
+
+    fun onAction(action: __FEATURE__Action) {
+        when (action) {
+            __FEATURE__Action.Retry -> refresh()
+            is __FEATURE__Action.Select -> Unit // route or selection policy goes here
+        }
+    }
+
+    private fun refresh() = viewModelScope.launch {
+        _state.update { it.copy(isLoading = true, error = null) }
+        repository.refresh(tenantId).onFailure { cause ->
+            _state.update { it.copy(isLoading = false, error = __FEATURE__Error.Unknown(cause)) }
+            effectsChannel.send(__FEATURE__Effect.ShowMessage("Refresh failed"))
+        }
+    }
+}

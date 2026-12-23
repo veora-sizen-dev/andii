@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-12",
+  "policy": {
+    "distinctAdapters": true,
+    "oneSystemOfRecord": true,
+    "oneIdentityOwner": true,
+    "androidNeverReceivesServerSecrets": true,
+    "existingIntegrationDetection": "require explicit marker before generation; refuse overwrite"
+  },
+  "adapters": {
+    "appwrite": {
+      "kind": "unified-baas",
+      "repository": "https://github.com/appwrite/appwrite.git",
+      "reviewedCommit": "c41036ec720ab13af26e03f25c2d765b0db3e008",
+      "reviewHead": "5232c66a98889ae0950d3b01ee4e226ddd02630e",
+      "release": "2.8.0",
+      "license": "BSD-3-Clause",
+      "runtime": ["PHP/Utopia", "Swoole", "MariaDB/PostgreSQL/MySQL", "Redis", "S3-compatible storage"],
+      "capabilities": ["auth", "databases", "storage", "functions", "realtime", "messaging", "rest", "graphql", "openapi"],
+      "android": "Use the official Appwrite Android SDK and PKCE/OIDC-compatible flows; keep API keys and server keys out of the app.",
+      "migration": "Document/collection permissions and function deployment; do not assume relational joins or SQL RLS.",
+      "deployment": "Official Compose/container topology; runtime operations and upgrades are required.",
+      "identityOwner": "appwrite-auth-or-explicit-external-oidc",
+      "sourceEvidence": ["README.md", "src/Appwrite/Auth/OAuth2/PKCE.php", "src/Appwrite/Realtime/Message/Handlers/Authentication.php", "src/Appwrite/SDK/Specification/Format/OpenAPI3.php"]
+    },
+    "supabase": {
+      "kind": "postgres-baas",
+      "repository": "https://github.com/supabase/supabase.git",
+      "reviewedCommit": "6cf74b7e208c3682e80d6fc0046357675a48177d",
+      "reviewHead": "6cf74b7e208c3682e80d6fc0046357675a48177d",
+      "release": "v1.26.08",
+      "license": "Apache-2.0 repository; inspect package/image licenses individually",
+      "runtime": ["PostgreSQL", "GoTrue", "PostgREST", "Realtime", "Storage", "Deno Edge Runtime", "Envoy", "Supavisor"],
+      "capabilities": ["postgres", "rls", "auth", "storage", "realtime", "edge-functions", "rest", "graphql"],
+      "android": "Use a pinned supabase-kt/community SDK or documented HTTP APIs with PKCE; never ship service_role keys.",
+      "migration": "SQL migrations must enable RLS, define grants/policies, indexes, and negative tests.",
+      "deployment": "Treat Compose service versions as a tested set; do not independently upgrade one service.",
+      "identityOwner": "supabase-auth-or-configured-external-oidc",
+      "sourceEvidence": ["README.md", "docker/docker-compose.yml", "apps/docs/content/guides/database/postgres/row-level-security.mdx", "apps/docs/content/guides/realtime/authorization.mdx", "examples/product-sample-supabase-kt/"]
+    },
+    "nestjs": {
+      "kind": "custom-typescript-service",
+      "repository": "https://github.com/nestjs/nest.git",
+      "reviewedCommit": "bfebc75880b4b90f7e869a3bf3e691a6a1986783",
+      "reviewHead": "bfebc75880b4b90f7e869a3bf3e691a6a1986783",
+      "release": "v12.6.3",
+      "license": "MIT",
+      "runtime": ["Node.js", "TypeScript", "Express or Fastify", "PostgreSQL/Redis/queue selected by project"],
+      "capabilities": ["modules", "dependency-injection", "rest", "websockets", "microservices", "guards", "versioning", "outbox", "openapi"],
+      "android": "Consume versioned REST/OpenAPI or WebSocket contracts; use a separately owned Android data/auth layer.",
+      "migration": "Generate expand/contract SQL and module contracts; production storage, queues, and rate-limit stores must replace in-memory references.",
+      "deployment": "Stateless process plus separately operated database/cache/queue/identity; build and audit the service.",
+      "identityOwner": "external-oidc-or-keycloak",
+      "sourceEvidence": ["Readme.md", "packages/core/injector/module.ts", "packages/common/enums/version-type.enum.ts", "sample/37-outbox/"]
+    },
+    "keycloak": {
+      "kind": "identity-provider",
+      "repository": "https://github.com/keycloak/keycloak.git",
+      "reviewedCommit": "8e7f0ca5fe7ff65e724d0ac5ce2cd1a0d2ecefdc",
+      "reviewHead": "8e7f0ca5fe7ff65e724d0ac5ce2cd1a0d2ecefdc",
+      "release": "26.8.2",
+      "license": "Apache-2.0",
+      "runtime": ["Java 21", "Quarkus", "PostgreSQL or H2", "Infinispan/cache for HA"],
+      "capabilities": ["oidc", "oauth2", "saml", "pkce", "mfa", "webauthn", "identity-brokering", "rbac", "authorization-services", "organizations"],
+      "android": "Use public OIDC authorization-code + S256 PKCE; use discovery/JWKS and exact redirect allow-lists.",
+      "migration": "Realm exports and admin APIs are version-sensitive; provision idempotently and test issuer/audience/tenant claims.",
+      "deployment": "Identity provider only; place API rate limiting/WAF in the service edge and run production TLS/DB/HA configuration.",
+      "identityOwner": "keycloak",
+      "sourceEvidence": ["README.md", "services/src/main/java/org/keycloak/protocol/oidc/endpoints/AuthorizationEndpoint.java", "services/src/main/java/org/keycloak/broker/", "authz/policy/common/"]
+    }
+  }
+}

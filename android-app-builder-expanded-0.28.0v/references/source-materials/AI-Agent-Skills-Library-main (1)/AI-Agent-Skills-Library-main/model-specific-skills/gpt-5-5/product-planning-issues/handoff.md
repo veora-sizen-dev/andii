@@ -1,0 +1,22 @@
+# handoff
+
+Use this skill to: Compact the current conversation into a handoff document for another agent to pick up.
+
+Inputs: user request, project context, and files under `organized-skills/product-planning-issues/handoff`.
+Outputs: the artifact requested by the skill and a concise validation summary.
+
+Steps:
+1. Read `organized-skills/product-planning-issues/handoff/SKILL.md`.
+2. Use important files: `SKILL.md`.
+3. Apply detected dependencies: none detected.
+4. Execute the preserved workflow and produce the requested output.
+
+Rules:
+- Keep all original constraints and edge cases.
+- Do not summarize away technical details.
+- Report assumptions and validation.
+
+## Source Mapping
+- Original path: `handoff`
+- Organized path: `organized-skills/product-planning-issues/handoff`
+- Category: `product-planning-issues`

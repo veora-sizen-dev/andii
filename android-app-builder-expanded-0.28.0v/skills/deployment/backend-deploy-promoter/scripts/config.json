@@ -1,0 +1,6 @@
+{
+ "kind": "promote",
+ "id": "F-04",
+ "name": "backend-deploy-promoter",
+ "arch": "generate"
+}

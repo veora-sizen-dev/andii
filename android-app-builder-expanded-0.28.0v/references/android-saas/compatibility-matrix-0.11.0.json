@@ -1,0 +1,78 @@
+{
+  "schema": "android-saas-compatibility/0.11",
+  "baseline": "Threadline catalog is authoritative for existing modules",
+  "rows": [
+    {
+      "component": "Kotlin",
+      "threadline": "2.5.0",
+      "evidence": "local catalog",
+      "recommendation": "retain; verify KSP/plugin compatibility before adding processors"
+    },
+    {
+      "component": "AGP",
+      "threadline": "9.5.3",
+      "evidence": "local catalog",
+      "recommendation": "retain; require matching Gradle/JDK in host project"
+    },
+    {
+      "component": "Compose BOM",
+      "threadline": "2026.12.00",
+      "evidence": "local catalog",
+      "recommendation": "retain; do not mix an upstream BOM without a full dependency resolution run"
+    },
+    {
+      "component": "Navigation 3",
+      "threadline": "1.2.2",
+      "evidence": "local catalog + existing guide",
+      "recommendation": "retain; typed serializable NavKey contract"
+    },
+    {
+      "component": "Lifecycle",
+      "threadline": "2.11.1",
+      "evidence": "local catalog",
+      "recommendation": "retain for ViewModel/SavedState integration"
+    },
+    {
+      "component": "Coroutines",
+      "threadline": "1.11.0",
+      "evidence": "local catalog",
+      "recommendation": "retain; use runTest/Turbine"
+    },
+    {
+      "component": "Hilt",
+      "threadline": "not present",
+      "evidence": "NIA 2.59; official guide example 2.57.1",
+      "recommendation": "add 2.59 only after KSP/Kotlin build verification"
+    },
+    {
+      "component": "Room",
+      "threadline": "not present",
+      "evidence": "NIA 2.8.3",
+      "recommendation": "add 2.8.3 with KSP; verify compileSdk/Kotlin"
+    },
+    {
+      "component": "DataStore",
+      "threadline": "not present",
+      "evidence": "NIA 1.2.0",
+      "recommendation": "add 1.2.0"
+    },
+    {
+      "component": "WorkManager",
+      "threadline": "not present",
+      "evidence": "NIA 2.10.0",
+      "recommendation": "add 2.10.0; use unique constrained work"
+    },
+    {
+      "component": "Java",
+      "threadline": "17",
+      "evidence": "Threadline and Hilt/Reply source",
+      "recommendation": "retain source/target 17"
+    },
+    {
+      "component": "Min SDK",
+      "threadline": "24",
+      "evidence": "local catalog",
+      "recommendation": "retain unless product requirements justify a migration"
+    }
+  ]
+}

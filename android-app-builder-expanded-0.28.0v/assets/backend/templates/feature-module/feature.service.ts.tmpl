@@ -1,0 +1,48 @@
+import { Injectable } from '@nestjs/common';
+import { randomUUID } from 'node:crypto';
+import type { Principal } from '../auth/auth.types.js';
+import { PolicyEngine } from '../authz/policy-engine.js';
+import { ProblemError } from '../common/problem.js';
+import type { Create__Name__Dto, __Name__ } from './__name__.types.js';
+
+/**
+ * Tenant-scoped reference service. Replace the in-memory map with a repository
+ * that always includes tenant_id in its WHERE clauses (and keep RLS as defence
+ * in depth). Do not accept tenant/owner IDs from the client.
+ */
+@Injectable()
+export class __Name__Service {
+  private readonly rows = new Map<string, __Name__>();
+
+  constructor(private readonly policies: PolicyEngine) {}
+
+  list(principal: Principal): __Name__[] {
+    this.policies.assert(principal, '__permission__');
+    return [...this.rows.values()].filter((row) => row.tenantId === principal.tenantId);
+  }
+
+  get(principal: Principal, id: string): __Name__ {
+    this.policies.assert(principal, '__permission__');
+    const row = this.rows.get(id);
+    if (!row || row.tenantId !== principal.tenantId) {
+      throw new ProblemError(404, '__name___not_found', '__Name__ resource not found.');
+    }
+    return row;
+  }
+
+  create(principal: Principal, dto: Create__Name__Dto): __Name__ {
+    this.policies.assert(principal, '__permission__');
+    if (!dto.name || dto.name.trim().length < 2 || dto.name.length > 120) {
+      throw new ProblemError(400, 'invalid___name__', 'name must be 2-120 characters.');
+    }
+    const row: __Name__ = {
+      id: randomUUID(),
+      tenantId: principal.tenantId,
+      ownerId: principal.sub,
+      name: dto.name.trim(),
+      createdAt: new Date().toISOString(),
+    };
+    this.rows.set(row.id, row);
+    return row;
+  }
+}

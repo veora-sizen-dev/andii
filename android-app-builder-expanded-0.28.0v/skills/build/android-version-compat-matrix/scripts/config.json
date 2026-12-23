@@ -1,0 +1,6 @@
+{
+ "kind": "compatmatrix",
+ "id": "X-04",
+ "name": "android-version-compat-matrix",
+ "arch": "generate"
+}

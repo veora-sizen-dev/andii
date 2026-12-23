@@ -1,0 +1,6 @@
+{
+ "kind": "datalayer",
+ "id": "X-02",
+ "name": "android-data-layer-designer",
+ "arch": "generate"
+}

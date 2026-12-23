@@ -1,0 +1,6 @@
+{
+ "kind": "storecompliance",
+ "id": "P-24-05",
+ "name": "store-compliance-checker",
+ "arch": "validate"
+}

@@ -1,0 +1,27 @@
+import { describe, expect, it } from 'vitest';
+import type { Principal } from '../auth/auth.types.js';
+import { PolicyEngine } from '../authz/policy-engine.js';
+import { __Name__Service } from './__name__.service.js';
+
+const principal = (tenantId: string, sub = 'user-1'): Principal => ({
+  sub,
+  tenantId,
+  roles: ['member'],
+  scopes: [],
+  attributes: {},
+});
+
+describe('__Name__Service', () => {
+  it('creates and lists a tenant-scoped row', () => {
+    const service = new __Name__Service(new PolicyEngine());
+    const created = service.create(principal('tenant-a'), { name: 'example' });
+    expect(created.tenantId).toBe('tenant-a');
+    expect(service.list(principal('tenant-a'))).toHaveLength(1);
+  });
+
+  it('does not leak across tenants', () => {
+    const service = new __Name__Service(new PolicyEngine());
+    const created = service.create(principal('tenant-a'), { name: 'example' });
+    expect(() => service.get(principal('tenant-b', 'user-2'), created.id)).toThrowError();
+  });
+});

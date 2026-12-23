@@ -1,0 +1,6 @@
+{
+ "kind": "licenses",
+ "id": "E-07",
+ "name": "dependency-license-clearance",
+ "arch": "analyze"
+}

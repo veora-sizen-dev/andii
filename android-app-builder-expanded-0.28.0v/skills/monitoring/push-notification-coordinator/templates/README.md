@@ -1,0 +1,5 @@
+# Templates — G-03 push-notification-coordinator
+
+Generated outputs land in the caller's `--output-dir`.
+Canonical template kinds for this skill: `push`.
+See ../SKILL.md (Inputs/Outputs) and scripts/run.py behaviour.

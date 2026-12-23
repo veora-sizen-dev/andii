@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GFCEDIP expansion ledger",
+  "type": "object",
+  "required": ["format", "skill_identity", "cycles"],
+  "additionalProperties": false,
+  "properties": {
+    "format": {"const": "gfcedip-expansion-ledger-v1"},
+    "skill_identity": {"type": "object", "required": ["name", "source_archive_sha256"], "additionalProperties": false, "properties": {"name": {"type": "string"}, "source_archive_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}},
+    "cycles": {"type": "array", "items": {"type": "object", "required": ["cycle_id", "status", "input_sha256", "approved_components", "rejected_components", "verified", "unverified", "deferred"], "additionalProperties": false, "properties": {"cycle_id": {"type": "string"}, "status": {"enum": ["stopped_at_approval", "released", "blocked", "failed"]}, "input_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "approved_components": {"type": "array", "items": {"type": "string"}}, "rejected_components": {"type": "array", "items": {"type": "string"}}, "verified": {"type": "array", "items": {"type": "string"}}, "unverified": {"type": "array", "items": {"type": "string"}}, "deferred": {"type": "array", "items": {"type": "string"}}}}}
+  }
+}

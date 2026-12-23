@@ -1,0 +1,13 @@
+{
+  "type": "object",
+  "required": ["route", "agent", "agent_file", "status", "failure_recovery"],
+  "properties": {
+    "route": {"type": "string"},
+    "agent": {"type": "string"},
+    "agent_file": {"type": "string"},
+    "prompt_sha256": {"type": "string"},
+    "status": {"type": "string", "enum": ["READY", "BLOCKED"]},
+    "depends_on": {"type": "string"},
+    "failure_recovery": {"type": "string"}
+  }
+}

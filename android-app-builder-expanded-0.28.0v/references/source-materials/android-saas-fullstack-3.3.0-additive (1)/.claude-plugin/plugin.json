@@ -1,0 +1,13 @@
+{
+  "name": "android-saas-builder",
+  "version": "3.3.0-additive",
+  "description": "Additive orchestration, validation and packaging capabilities for the canonical android-saas-fullstack skill.",
+  "author": {
+    "name": "Manus"
+  },
+  "license": "See LICENSES/ and original package license records.",
+  "skills": "./skills",
+  "agents": "./agents",
+  "hooks": "./hooks/hooks.json",
+  "mcpServers": "./.mcp.json"
+}

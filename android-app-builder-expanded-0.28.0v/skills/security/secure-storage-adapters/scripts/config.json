@@ -1,0 +1,6 @@
+{
+ "kind": "storageadapters",
+ "id": "P-24-23",
+ "name": "secure-storage-adapters",
+ "arch": "generate"
+}

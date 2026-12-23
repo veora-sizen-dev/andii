@@ -1,0 +1,19 @@
+{
+  "properties": {
+    "facts": {
+      "type": "object"
+    },
+    "gaps": {
+      "type": "array"
+    },
+    "next_questions": {
+      "type": "array"
+    }
+  },
+  "required": [
+    "facts",
+    "gaps",
+    "next_questions"
+  ],
+  "type": "object"
+}

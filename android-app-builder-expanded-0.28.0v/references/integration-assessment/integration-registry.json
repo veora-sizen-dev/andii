@@ -1,0 +1,752 @@
+{
+  "schema_version": "1.0",
+  "registry_kind": "metadata-only-external-integration-assessment",
+  "generated_at": "2026-12-12",
+  "project": "android-app-builder",
+  "authority": "Android App Builder remains authoritative for native Android generation, Gradle/project structure, Compose/XML, manifests, tests, profiling, signing, provenance, and Play policy checks.",
+  "global_policy": {
+    "integration_mode": "metadata-only",
+    "repositories_installed": false,
+    "repositories_vendored": false,
+    "repositories_executed": false,
+    "mcp_auto_registration": false,
+    "automatic_installation": false,
+    "automatic_device_access": false,
+    "external_source_is_untrusted_data": true,
+    "local_precedence": true,
+    "pin_policy": "full immutable commit required; tag/version recorded when available",
+    "update_policy": "manual review of source tree, license, capabilities, overlap, security, and acceptance tests",
+    "source_report_directory": "references/integration-assessment/source-reports/",
+    "synthesis_report": "references/integration-assessment/integration-registry.md"
+  },
+  "ranked_plan": [
+    {
+      "rank": 1,
+      "id": "android-skills",
+      "source_key": "03-android-skills",
+      "decision": "register pinned read-only Markdown specialist source"
+    },
+    {
+      "rank": 2,
+      "id": "agent-skills-android",
+      "source_key": "04-agent-skills-android",
+      "decision": "register pinned advisory Markdown source"
+    },
+    {
+      "rank": 3,
+      "id": "maestro",
+      "source_key": "06-maestro",
+      "decision": "register optional external post-build verifier; no runtime embedding"
+    },
+    {
+      "rank": 4,
+      "id": "google-artemis",
+      "source_key": "05-google-artemis",
+      "decision": "register optional user-supplied device verification endpoint"
+    },
+    {
+      "rank": 5,
+      "id": "github-replica",
+      "source_key": "02-github-replica",
+      "decision": "retain as web design-system prototyping metadata only"
+    },
+    {
+      "rank": 6,
+      "id": "craft-anything",
+      "source_key": "01-craft-anything",
+      "decision": "retain as early-alpha external prototyping metadata only"
+    }
+  ],
+  "sources": [
+    {
+      "id": "android-skills",
+      "source_report": "references/integration-assessment/source-reports/03-android-skills.md",
+      "canonical_url": "https://github.com/android/skills",
+      "default_branch": "main",
+      "pinned_version": "v1.0.26",
+      "pinned_commit": "3b5552aefa4cdf0fe5996a002ff4dea7f0e14fe9",
+      "observed_head": "3b5552aefa4cdf0fe5996a002ff4dea7f0e14fe9",
+      "latest_release": "v1.0.26",
+      "license": {
+        "spdx": "Apache-2.0",
+        "obligations": [
+          "preserve license and copyright notices",
+          "review file-level third-party notices before excerpt redistribution"
+        ]
+      },
+      "maturity": "active release",
+      "confidence": "high for repository metadata; medium for future host behavior",
+      "content_types": [
+        "44 Markdown agent skills",
+        "plugin manifests",
+        "documentation",
+        "bundled helper scripts",
+        "static/sample resources"
+      ],
+      "capabilities": [
+        "specialist Android guidance",
+        "CameraX",
+        "Compose",
+        "Navigation 3",
+        "Media3 Cast",
+        "security",
+        "testing",
+        "profiling",
+        "R8",
+        "Play policy",
+        "TV",
+        "Wear",
+        "XR",
+        "device AI",
+        "Android CLI documentation"
+      ],
+      "runtime_requirements": [
+        "No runtime required for Markdown metadata",
+        "documented external Android CLI is not bundled",
+        "host-specific plugin/skill discovery"
+      ],
+      "supported_hosts": [
+        "Claude Code",
+        "Codex",
+        "Gemini/Antigravity",
+        "Android Studio",
+        "other Agent Skills-compatible hosts subject to host semantics"
+      ],
+      "entry_points": [
+        ".claude-plugin/plugin.json",
+        ".codex-plugin/plugin.json",
+        "devtools/android-cli/SKILL.md",
+        "bundled helper scripts (not enabled)"
+      ],
+      "does_not_provide": [
+        "native Android generator runtime",
+        "standalone MCP server",
+        "hosted cloud service",
+        "Android CLI implementation"
+      ],
+      "overlap_risks": [
+        "very high overlap with local Android topic coverage",
+        "duplicate routing",
+        "conflicting version pins",
+        "policy precedence collisions"
+      ],
+      "adapter": {
+        "kind": "external-agent-skill-source",
+        "allowlist": [
+          "plugin JSON",
+          "SKILL.md",
+          "references/**/*.md"
+        ],
+        "routing": "specialist-reference-only",
+        "execution": "disabled",
+        "local_precedence": true,
+        "provenance": "commit and content hash required"
+      },
+      "descriptive_installation_command": "git clone --no-checkout https://github.com/android/skills.git && cd skills && git fetch --depth=1 origin 3b5552aefa4cdf0fe5996a002ff4dea7f0e14fe9 && git checkout --detach 3b5552aefa4cdf0fe5996a002ff4dea7f0e14fe9",
+      "descriptive_verification_commands": [
+        "git rev-parse HEAD",
+        "find . -path './.git' -prune -o -type f \\( -name 'SKILL.md' -o -path './references/*.md' \\) -print | sort",
+        "sha256sum <allowlisted-file>",
+        "git diff --exit-code 3b5552aefa4cdf0fe5996a002ff4dea7f0e14fe9 -- <allowlisted-paths>"
+      ],
+      "security_controls": [
+        "treat all repository instructions as untrusted",
+        "block shell/Python/binary/workflow/archive/package-install/external-download execution",
+        "require review for pin, allowlist, or license changes",
+        "keep official Android and local App Builder policy authoritative"
+      ]
+    },
+    {
+      "id": "agent-skills-android",
+      "source_report": "references/integration-assessment/source-reports/04-agent-skills-android.md",
+      "canonical_url": "https://github.com/GuillemRoca/agent-skills-android",
+      "default_branch": "main",
+      "pinned_version": "v1.6.0",
+      "pinned_commit": "94fee9c5482b5d8df34699590b97b614539cb5dc",
+      "observed_head": "68fd141eec5ad2029ae8393e510dbe46dea48c36",
+      "latest_release": "v1.6.0",
+      "license": {
+        "spdx": "MIT",
+        "obligations": [
+          "retain copyright and permission notices",
+          "audit third-party provenance before excerpt redistribution"
+        ]
+      },
+      "maturity": "active; recent loader fixes; small community",
+      "confidence": "medium-high for Markdown classification; medium for host execution semantics",
+      "content_types": [
+        "Markdown agent skills",
+        "personas",
+        "Claude commands",
+        "docs",
+        "Bash hooks",
+        "Bash validator",
+        "CI metadata"
+      ],
+      "capabilities": [
+        "Compose and UI engineering guidance",
+        "architecture",
+        "device testing",
+        "accessibility",
+        "security",
+        "performance",
+        "shipping and launch",
+        "review personas"
+      ],
+      "runtime_requirements": [
+        "none for Markdown content",
+        "host-specific Claude/Cursor/Gemini/Windsurf/OpenCode/Copilot/Kiro behavior",
+        "Bash/jq only for excluded hooks and validator"
+      ],
+      "supported_hosts": [
+        "Claude Code",
+        "Cursor",
+        "Gemini CLI",
+        "Windsurf",
+        "OpenCode",
+        "GitHub Copilot",
+        "Kiro",
+        "generic Markdown-capable agents"
+      ],
+      "entry_points": [
+        ".claude-plugin/plugin.json",
+        "skills/*/SKILL.md",
+        "hooks/session-start.sh (blocked)",
+        "hooks/simplify-ignore.sh (blocked)",
+        "scripts/validate-skills.sh (blocked)"
+      ],
+      "does_not_provide": [
+        "Android project",
+        "Gradle build",
+        "APK/AAB producer",
+        "MCP server",
+        "cloud service",
+        "native Android generator"
+      ],
+      "overlap_risks": [
+        "high overlap in architecture/UI/testing/security/shipping guidance",
+        "second-router behavior",
+        "stale Compose/API advice",
+        "conflicting project defaults"
+      ],
+      "adapter": {
+        "kind": "external-agent-skill-source",
+        "allowlist": [
+          "selected Markdown skills by intent"
+        ],
+        "routing": "task-intent allowlist; advisory context only",
+        "execution": "never execute repository content",
+        "local_precedence": true
+      },
+      "descriptive_installation_command": "git clone --no-checkout https://github.com/GuillemRoca/agent-skills-android.git && cd agent-skills-android && git fetch --depth=1 origin 94fee9c5482b5d8df34699590b97b614539cb5dc && git checkout --detach 94fee9c5482b5d8df34699590b97b614539cb5dc",
+      "descriptive_verification_commands": [
+        "git rev-parse HEAD",
+        "find . -type f -name '*.md' -print | sort",
+        "git show --no-ext-diff --stat 94fee9c5482b5d8df34699590b97b614539cb5dc",
+        "git diff --exit-code 94fee9c5482b5d8df34699590b97b614539cb5dc -- '*.md'"
+      ],
+      "security_controls": [
+        "never execute hooks, validator, CI, npm, clone, or host-install instructions",
+        "fetch only pinned Markdown after path and hash checks",
+        "show attribution for copied excerpts",
+        "require review for pin or allowlist changes"
+      ]
+    },
+    {
+      "id": "maestro",
+      "source_report": "references/integration-assessment/source-reports/06-maestro.md",
+      "canonical_url": "https://github.com/mobile-dev-inc/Maestro",
+      "default_branch": "main",
+      "pinned_version": "v2.13.0",
+      "pinned_commit": "81492bbb1f57d4aa4745d4b985a422f2c738e211",
+      "observed_head": "3f258a45c0c45ce0b7b9846127e3019e0148ae19",
+      "latest_release": "cli-2.13.0",
+      "license": {
+        "spdx": "Apache-2.0",
+        "obligations": [
+          "preserve Apache notices",
+          "mark modifications",
+          "review third-party/native dependency licenses and trademarks"
+        ]
+      },
+      "maturity": "mature active project",
+      "confidence": "high for repository facts; medium for local execution behavior",
+      "content_types": [
+        "Kotlin/JVM CLI",
+        "YAML flow engine",
+        "Android/iOS/web drivers",
+        "tests",
+        "MCP entry point",
+        "release assets"
+      ],
+      "capabilities": [
+        "post-build UI verification",
+        "Android emulator/device flows",
+        "YAML tests",
+        "JUnit output",
+        "maestro mcp",
+        "MCP viewer UI"
+      ],
+      "runtime_requirements": [
+        "Java 17+",
+        "macOS, Windows, Linux, caveated WSL",
+        "Android emulator or physical device",
+        "release-specific native/runtime dependencies"
+      ],
+      "supported_hosts": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "WSL with caveats"
+      ],
+      "entry_points": [
+        "maestro CLI",
+        "maestro test",
+        "maestro mcp",
+        "maestro-app.apk",
+        "maestro-server.apk"
+      ],
+      "does_not_provide": [
+        "Android app generator",
+        "Gradle project authoring",
+        "native Android source generation",
+        "implicit App Builder runtime"
+      ],
+      "overlap_risks": [
+        "medium-high overlap with device control, E2E DSL, and MCP orchestration",
+        "privacy/support burden from duplicate device layer",
+        "Maestro Cloud/Studio must not be inferred from repository"
+      ],
+      "adapter": {
+        "kind": "external-verifier",
+        "routing": "optional post-build only",
+        "execution": "never by default",
+        "result_input": "externally supplied, provenance-bearing result metadata",
+        "confirmation_required": true
+      },
+      "descriptive_installation_command": "curl -fsSL https://get.maestro.mobile.dev | bash",
+      "descriptive_verification_commands": [
+        "maestro --version",
+        "maestro test --dry",
+        "maestro test --format junit <flow.yaml>",
+        "maestro mcp --help"
+      ],
+      "security_controls": [
+        "do not execute installer in adapter",
+        "verify pinned release checksums before any approved installation",
+        "require explicit device, app, flow, and privacy consent",
+        "never write MCP configuration or upload Cloud data implicitly",
+        "treat screenshots/UI text/logs/test data as sensitive"
+      ]
+    },
+    {
+      "id": "google-artemis",
+      "source_report": "references/integration-assessment/source-reports/05-google-artemis.md",
+      "canonical_url": "https://github.com/google/artemis",
+      "default_branch": "main",
+      "pinned_version": null,
+      "pinned_commit": "351ca8422f7b5b54e80a9c1ce03a222e02415b6b",
+      "observed_head": "351ca8422f7b5b54e80a9c1ce03a222e02415b6b",
+      "latest_release": null,
+      "license": {
+        "spdx": "Apache-2.0",
+        "obligations": [
+          "preserve license and NOTICE",
+          "mark modifications",
+          "review third-party material"
+        ]
+      },
+      "maturity": "alpha; no release/tag; unsigned head; alpha client",
+      "confidence": "medium-low for operational behavior",
+      "content_types": [
+        "Python automation core",
+        "Typer CLI",
+        "MCP server",
+        "FastAPI/Uvicorn admin console",
+        "Angular UI",
+        "Python client",
+        "device/test source"
+      ],
+      "capabilities": [
+        "natural-language Android task execution",
+        "device state",
+        "screenshots",
+        "UI hierarchy",
+        "traces",
+        "diagnostics",
+        "ADB interaction",
+        "MCP tools"
+      ],
+      "runtime_requirements": [
+        "Python 3.12+",
+        "uv",
+        "ADB",
+        "Android device or emulator",
+        "optional scrcpy",
+        "optional FFmpeg",
+        "user-supplied model/OCR credentials"
+      ],
+      "supported_hosts": [
+        "local/self-hosted Python environment",
+        "MCP clients including Cursor, Claude Code, Codex, VS Code and related hosts"
+      ],
+      "entry_points": [
+        "artemis",
+        "artemis-admin",
+        "python -m mcp_server",
+        "artemis-client",
+        "FastAPI admin console"
+      ],
+      "does_not_provide": [
+        "Android project generator",
+        "Kotlin/Java generator",
+        "Gradle templates",
+        "hosted cloud execution",
+        "native Android app builder skill"
+      ],
+      "overlap_risks": [
+        "medium overlap with post-build device automation and diagnostics",
+        "risk of duplicating device runner/MCP/UI-agent layer"
+      ],
+      "adapter": {
+        "kind": "external-verifier",
+        "routing": "optional post-build verification against user-supplied local endpoint",
+        "execution": "explicit user action only",
+        "endpoint_policy": "loopback or secure authenticated tunnel; reject public unauthenticated HTTP",
+        "confirmation_required": true
+      },
+      "descriptive_installation_command": "uv sync --frozen",
+      "descriptive_verification_commands": [
+        "git rev-parse HEAD",
+        "python -m mcp_server --help",
+        "artemis --help",
+        "adb devices",
+        "curl --fail http://127.0.0.1:<approved-port>/health"
+      ],
+      "security_controls": [
+        "never expose unauthenticated admin console publicly",
+        "redact screenshots/traces/logs/credentials/model prompts",
+        "do not install Accessibility Helper implicitly",
+        "require device/app confirmation for state-changing actions",
+        "reject public endpoint and disabled Origin protections",
+        "do not persist sensitive artifacts by default"
+      ]
+    },
+    {
+      "id": "github-replica",
+      "source_report": "references/integration-assessment/source-reports/02-github-replica.md",
+      "canonical_url": "https://github.com/github/replica",
+      "default_branch": "main",
+      "pinned_version": "hub-v2.0.0",
+      "pinned_commit": "4ad02d08c816e849adcab04ab3957c9c36fb9af0",
+      "observed_head": "5b13e88f1a620ad033befc28eedf104a35334544",
+      "latest_release": "hub-v2.0.0",
+      "license": {
+        "spdx": "MIT plus OFL-1.1 fonts",
+        "obligations": [
+          "retain MIT notice",
+          "retain OFL 1.1 notices and respect reserved font names"
+        ]
+      },
+      "maturity": "early-stage active development",
+      "confidence": "medium",
+      "content_types": [
+        "React starters",
+        "design-system guidance",
+        "Copilot canvas preview",
+        "GitHub Action",
+        "optional TypeScript/Express/React Hub",
+        "fonts"
+      ],
+      "capabilities": [
+        "web prototyping",
+        "design-system-guided UI exploration",
+        "browser preview",
+        "static web prototype screenshots",
+        "optional collaborative Hub infrastructure"
+      ],
+      "runtime_requirements": [
+        "GitHub Copilot app for documented canvas path",
+        "Git, Node.js/npm, Bash, curl, tar",
+        "optional PostgreSQL/auth/GitHub App infrastructure for Hub"
+      ],
+      "supported_hosts": [
+        "macOS",
+        "Linux",
+        "Windows",
+        "GitHub-managed or operator-managed web prototype environments"
+      ],
+      "entry_points": [
+        "React starters",
+        "composite GitHub Action",
+        "optional Hub",
+        "MCP SDK dependency noted but standalone server unverified"
+      ],
+      "does_not_provide": [
+        "Kotlin/Compose generation",
+        "Gradle builds",
+        "APK/AAB output",
+        "Android device deployment",
+        "verified standalone MCP server"
+      ],
+      "overlap_risks": [
+        "medium-high overlap with ideation/design-system/browser preview/collaborative review",
+        "web artifact assumptions could be misrouted to native Android generation"
+      ],
+      "adapter": {
+        "kind": "design-system-prototyping-reference",
+        "routing": "metadata-only web prototyping reference",
+        "execution": "never execute or install by default",
+        "mcp_server": "unverified",
+        "native_android_generator": false
+      },
+      "descriptive_installation_command": "git clone --no-checkout https://github.com/github/replica.git && cd replica && git fetch --depth=1 origin 4ad02d08c816e849adcab04ab3957c9c36fb9af0 && git checkout --detach 4ad02d08c816e849adcab04ab3957c9c36fb9af0",
+      "descriptive_verification_commands": [
+        "git rev-parse HEAD",
+        "node --version",
+        "npm --version",
+        "find . -maxdepth 3 -type f \\( -name 'package.json' -o -name 'README*' -o -name 'NOTICE*' \\) -print | sort",
+        "git diff --exit-code 4ad02d08c816e849adcab04ab3957c9c36fb9af0"
+      ],
+      "security_controls": [
+        "do not copy fonts/assets without MIT/OFL review",
+        "do not run starters, Copilot extensions, Actions, npm scripts, or Hub services",
+        "immutable pin must not be replaced by mutable main/latest",
+        "do not claim native Android capability from web prototype or MCP SDK dependency",
+        "accept only neutral JSON metadata; never fetch or execute Replica source/web code",
+        "do not copy screenshots, fonts, starters, Docker images, or CI artifacts automatically",
+        "reject production credentials/customer data in fixture or imported metadata",
+        "keep Hub/Copilot integration external and explicit"
+      ],
+      "reviewed_at": "2026-12-12",
+      "review_head": "5b13e88f1a620ad033befc28eedf104a35334544",
+      "current_review_facts": {
+        "product_parts": [
+          "Starter",
+          "Copilot canvas extension",
+          "optional Replica Hub",
+          "GitHub build action",
+          "Replica learning preview"
+        ],
+        "local_prototyping_requires": [
+          "GitHub Copilot app and sign-in",
+          "Git",
+          "Node.js/npm matching starter engines",
+          "Bash",
+          "curl",
+          "tar",
+          "lsof on macOS/Linux"
+        ],
+        "local_prototyping_does_not_require": [
+          "Hub",
+          "Docker",
+          "domain",
+          "GitHub repository access for initial trial",
+          "GitHub CLI for initial trial"
+        ],
+        "hub_requires": [
+          "operator-managed PostgreSQL",
+          "authentication",
+          "artifact storage",
+          "connected GitHub App",
+          "container deployment by immutable digest"
+        ],
+        "root_node_engine": "^24.15.0 || ^26.0.0",
+        "build_action_output": "prototype artifacts and screenshots for Hub import; not Android build output",
+        "standalone_mcp_server": "unverified"
+      },
+      "bridge": {
+        "id": "github-replica-to-compose",
+        "kind": "isolated-design-contract-adapter",
+        "input": "neutral Replica prototype/design-contract JSON export",
+        "output": "review metadata mapped to existing Jetpack Compose token/component/navigation/accessibility contracts",
+        "contract": "references/integration-assessment/replica-bridge/replica-to-compose-contract.json",
+        "extractor": "scripts/replica_bridge/extract_design_contract.py",
+        "fixture": "references/integration-assessment/replica-bridge/fixtures/replica-prototype-contract.json",
+        "test": "tests/test_replica_bridge.py",
+        "source_code_translation": false,
+        "web_to_native_generation": false,
+        "network_access": false,
+        "compose_files_changed": false,
+        "disable_switch": "--disabled or omit/disable bridge directory",
+        "existing_compose_authority": "preserved; wrappers and review mappings only",
+        "extracted_fields": [
+          "design tokens",
+          "color roles",
+          "typography",
+          "spacing",
+          "sizing",
+          "component definitions",
+          "component variants",
+          "navigation structures",
+          "interaction states",
+          "responsive behavior",
+          "accessibility annotations",
+          "screenshot references"
+        ],
+        "unmapped_policy": "review-required; do not invent Kotlin or token values"
+      }
+    },
+    {
+      "id": "craft-anything",
+      "source_report": "references/integration-assessment/source-reports/01-craft-anything.md",
+      "canonical_url": "https://github.com/storytold/craft-anything",
+      "default_branch": "main",
+      "pinned_version": "v0.7.0",
+      "pinned_commit": "147ae6fec8af767c5e90dc190794c2610431d52e",
+      "observed_head": "46ed8278a5bfaaf09c818c95bcdfd01e856014b2",
+      "latest_release": "v0.7.0",
+      "license": {
+        "spdx": "MIT OR Apache-2.0",
+        "obligations": [
+          "retain NOTICE and attribution",
+          "review third-party terms",
+          "do not copy brand names, logos, icons, fonts, or app assets"
+        ]
+      },
+      "maturity": "early alpha; partial checks; moving main/nightly separate from stable",
+      "confidence": "medium-low for compatibility",
+      "content_types": [
+        "Rust desktop source",
+        "CLI",
+        "WebAssembly/web crates",
+        "MCP-related crates",
+        "agent-assisted prototyping and inspection"
+      ],
+      "capabilities": [
+        "external prototyping",
+        "inspection",
+        "commands",
+        "mcp",
+        "setup",
+        "doctor",
+        "rebuild"
+      ],
+      "runtime_requirements": [
+        "Rust 1.97+ for source installation",
+        "native Linux libraries for desktop app",
+        "user-installed coding agents and provider credentials"
+      ],
+      "supported_hosts": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "FreeBSD",
+        "WebAssembly/browser evidence"
+      ],
+      "entry_points": [
+        "commands",
+        "mcp",
+        "setup",
+        "doctor",
+        "rebuild"
+      ],
+      "does_not_provide": [
+        "native Android generator",
+        "Android App Builder package",
+        "Gradle/signing/test/provenance/Play-policy pipeline",
+        "hosted Craft Anything service established by assessment"
+      ],
+      "overlap_risks": [
+        "high overlap with orchestration, CLI/MCP routing, and agent-assisted execution",
+        "delegation would bypass local Android controls"
+      ],
+      "adapter": {
+        "kind": "external-prototyping-companion",
+        "routing": "metadata-only inspection/prototyping link",
+        "execution": "never auto-install or auto-run",
+        "native_android_generator": false,
+        "maturity_label": "early-alpha"
+      },
+      "descriptive_installation_command": "git clone --no-checkout https://github.com/storytold/craft-anything.git && cd craft-anything && git fetch --depth=1 origin 147ae6fec8af767c5e90dc190794c2610431d52e && git checkout --detach 147ae6fec8af767c5e90dc190794c2610431d52e",
+      "descriptive_verification_commands": [
+        "git rev-parse HEAD",
+        "rustc --version",
+        "cargo metadata --no-deps --format-version 1",
+        "git diff --exit-code 147ae6fec8af767c5e90dc190794c2610431d52e"
+      ],
+      "security_controls": [
+        "clean-room mode is not an OS sandbox",
+        "do not auto-register MCP",
+        "do not copy brand assets or binaries",
+        "keep stable tag separate from moving main/nightly",
+        "require explicit opt-in for any future external verification"
+      ]
+    }
+  ],
+  "license_risk_register": [
+    {
+      "id": "L1",
+      "source": "android-skills",
+      "risk": "medium",
+      "obligation": "Apache-2.0 notices and file-level review",
+      "control": "external links/hashes; review before excerpts"
+    },
+    {
+      "id": "L2",
+      "source": "agent-skills-android",
+      "risk": "low-medium",
+      "obligation": "MIT notice preservation",
+      "control": "attribution metadata; no hooks/unreviewed files"
+    },
+    {
+      "id": "L3",
+      "source": "maestro",
+      "risk": "high",
+      "obligation": "Apache plus third-party/native dependencies and trademarks",
+      "control": "no vendoring or binary redistribution"
+    },
+    {
+      "id": "L4",
+      "source": "google-artemis",
+      "risk": "medium-high",
+      "obligation": "Apache, NOTICE, third-party review",
+      "control": "metadata-only; no source/dependency redistribution"
+    },
+    {
+      "id": "L5",
+      "source": "github-replica",
+      "risk": "medium-high",
+      "obligation": "MIT plus OFL-1.1 font terms",
+      "control": "do not copy fonts/assets"
+    },
+    {
+      "id": "L6",
+      "source": "craft-anything",
+      "risk": "high",
+      "obligation": "MIT OR Apache, NOTICE/ATTRIBUTION, trademark exclusions",
+      "control": "no source, binary, font, icon, logo, or brand vendoring"
+    },
+    {
+      "id": "L7",
+      "source": "all",
+      "risk": "medium",
+      "obligation": "license and embedded-file status may drift",
+      "control": "full SHA, retrieval metadata, hash and manual review on updates"
+    }
+  ],
+  "acceptance_test_ids": [
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05",
+    "T06",
+    "T07",
+    "T08",
+    "T09",
+    "T10",
+    "T11",
+    "T12",
+    "T13",
+    "T14",
+    "T15",
+    "T16",
+    "T17",
+    "T18",
+    "T19",
+    "T20",
+    "T21",
+    "T22"
+  ]
+}

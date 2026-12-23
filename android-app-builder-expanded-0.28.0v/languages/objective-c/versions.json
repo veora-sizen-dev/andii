@@ -1,0 +1,15 @@
+{
+ "language_pack": "objective-c",
+ "name": "Objective-C (maintenance)",
+ "pinned": {
+  "language": "Obj-C (ARC) via Xcode 16 clang",
+  "package_manager": "SPM binary / CocoaPods (pinned, legacy only)",
+  "linters": [
+   "clang-format (.clang-format)"
+  ],
+  "formatters": [
+   "clang-format"
+  ]
+ },
+ "note": "Do NOT bundle compilers/SDKs/IDEs. Bootstrap scripts install user-local toolchains only with explicit user action; verify-env only checks."
+}

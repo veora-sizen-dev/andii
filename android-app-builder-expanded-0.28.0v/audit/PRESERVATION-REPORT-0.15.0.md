@@ -1,0 +1,7 @@
+# 0.15.0 archive preservation report
+
+Compared the staged 0.15.0 package with `/home/ubuntu/android-app-builder-expanded-0.14.0v.skill` (SHA-256 `f24e36c07b8cb01b3c7f8258ada30d66c9414741d8f2c3c582f9b3635a0a74a5`). All **3,937** original file members are present. Exactly five existing files changed, each declared continuity/navigation or release-manifest metadata: `SKILL.md`, `CHANGELOG.md`, `EVOLUTION.md`, `HANDOFF.md`, and `manifest.json`. No original members are missing. The complete original `assets/backend/reference-service/` implementation and all other prior package files compare byte-for-byte identical.
+
+The release adds 24 files: the scoped `references/backend/nestjs-production/` reference, this report, and the 0.15.0 change manifest and claim ledger. No historical audit manifests, source registries, embedded source archives, or prior feature references were modified.
+
+Offline reference verification passed: the static migration/RLS/lease/limitation validator; nine Python unit tests; `bash -n` for both guarded shell scripts; and executable-mode checks for the new standalone scripts. Archive CRC and member preservation are release checks. PostgreSQL SQL integration and backup/restore were not run because `psql`, `pg_dump`, `pg_restore`, `createdb`, `dropdb`, and a PostgreSQL server are unavailable. No database was contacted and no packages were installed. This report does not claim production readiness, live tenant isolation, migration safety against production data, BullMQ integration, load/security performance, or recoverability.

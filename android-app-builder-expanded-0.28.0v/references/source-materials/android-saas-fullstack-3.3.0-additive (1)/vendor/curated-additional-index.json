@@ -1,0 +1,259 @@
+[
+  {
+    "group": "ui-ux-pro-max",
+    "owner": "nextlevelbuilder",
+    "repo": "ui-ux-pro-max-skill",
+    "path": ".claude/skills/ui-ux-pro-max",
+    "slug": "ui-ux-pro-max",
+    "status": "PASS_WITH_REVIEW_FLAGS",
+    "frontmatter": true,
+    "commit": "95b29e8302d486bb41278b3e0d3602637d7e059a",
+    "license": "MIT",
+    "flags": [
+      "subprocess",
+      "os.environ",
+      "process.env",
+      "API_KEY",
+      "SECRET",
+      "npm install",
+      "eval(",
+      "fetch("
+    ],
+    "files": 89
+  },
+  {
+    "group": "uxui-principles",
+    "owner": "uxuiprinciples",
+    "repo": "agent-skills",
+    "path": "uxui-evaluator",
+    "slug": "uxui-evaluator",
+    "status": "PASS_WITH_REVIEW_FLAGS",
+    "frontmatter": true,
+    "commit": "87337a42ceb6d86f392f90b4e3a1318b69a189a4",
+    "license": "UNVERIFIED; README says free to use/distribute",
+    "flags": [
+      "API_KEY"
+    ],
+    "files": 1
+  },
+  {
+    "group": "uxui-principles",
+    "owner": "uxuiprinciples",
+    "repo": "agent-skills",
+    "path": "interface-auditor",
+    "slug": "interface-auditor",
+    "status": "PASS_WITH_REVIEW_FLAGS",
+    "frontmatter": true,
+    "commit": "87337a42ceb6d86f392f90b4e3a1318b69a189a4",
+    "license": "UNVERIFIED; README says free to use/distribute",
+    "flags": [
+      "API_KEY"
+    ],
+    "files": 1
+  },
+  {
+    "group": "uxui-principles",
+    "owner": "uxuiprinciples",
+    "repo": "agent-skills",
+    "path": "ai-interface-reviewer",
+    "slug": "ai-interface-reviewer",
+    "status": "PASS_WITH_REVIEW_FLAGS",
+    "frontmatter": true,
+    "commit": "87337a42ceb6d86f392f90b4e3a1318b69a189a4",
+    "license": "UNVERIFIED; README says free to use/distribute",
+    "flags": [
+      "API_KEY"
+    ],
+    "files": 1
+  },
+  {
+    "group": "uxui-principles",
+    "owner": "uxuiprinciples",
+    "repo": "agent-skills",
+    "path": "vibe-coding-advisor",
+    "slug": "vibe-coding-advisor",
+    "status": "PASS_WITH_REVIEW_FLAGS",
+    "frontmatter": true,
+    "commit": "87337a42ceb6d86f392f90b4e3a1318b69a189a4",
+    "license": "UNVERIFIED; README says free to use/distribute",
+    "flags": [
+      "API_KEY"
+    ],
+    "files": 1
+  },
+  {
+    "group": "cuellar-design",
+    "owner": "cuellarfr",
+    "repo": "design-skills",
+    "path": "skills/design-systems",
+    "slug": "design-systems",
+    "status": "PASS_WITH_REVIEW_FLAGS",
+    "frontmatter": true,
+    "commit": "7e25e66e87f64f9d3dea22198f9e29937e7c48f5",
+    "license": "MIT",
+    "flags": [
+      "npm install"
+    ],
+    "files": 11
+  },
+  {
+    "group": "cuellar-design",
+    "owner": "cuellarfr",
+    "repo": "design-skills",
+    "path": "skills/accessibility-audit",
+    "slug": "accessibility-audit",
+    "status": "PASS_WITH_REVIEW_FLAGS",
+    "frontmatter": true,
+    "commit": "7e25e66e87f64f9d3dea22198f9e29937e7c48f5",
+    "license": "MIT",
+    "flags": [
+      "npm install"
+    ],
+    "files": 9
+  },
+  {
+    "group": "cuellar-design",
+    "owner": "cuellarfr",
+    "repo": "design-skills",
+    "path": "skills/design-critique",
+    "slug": "design-critique",
+    "status": "PASS_WITH_REVIEW_FLAGS",
+    "frontmatter": true,
+    "commit": "7e25e66e87f64f9d3dea22198f9e29937e7c48f5",
+    "license": "MIT",
+    "flags": [],
+    "files": 10
+  },
+  {
+    "group": "cuellar-design",
+    "owner": "cuellarfr",
+    "repo": "design-skills",
+    "path": "skills/ux-writing",
+    "slug": "ux-writing",
+    "status": "PASS_WITH_REVIEW_FLAGS",
+    "frontmatter": true,
+    "commit": "7e25e66e87f64f9d3dea22198f9e29937e7c48f5",
+    "license": "MIT",
+    "flags": [],
+    "files": 10
+  },
+  {
+    "group": "better-design",
+    "owner": "Moddingflow",
+    "repo": "better-design",
+    "path": "skills/better-design",
+    "slug": "better-design",
+    "status": "PASS_WITH_REVIEW_FLAGS",
+    "frontmatter": true,
+    "commit": "c373ad7fa122b8c0d63b1be756443cc93a56e71d",
+    "license": "MIT",
+    "flags": [
+      "subprocess",
+      "process.env"
+    ],
+    "files": 49
+  },
+  {
+    "group": "emmraan-agent-skills",
+    "owner": "Emmraan",
+    "repo": "agent-skills",
+    "path": "skills/agent-meta/fullstack-guardian",
+    "slug": "fullstack-guardian",
+    "status": "PASS_WITH_REVIEW_FLAGS",
+    "frontmatter": true,
+    "commit": "4c2ea06aa2aba5465a0f088228283f34fc9dae5b",
+    "license": "MIT",
+    "flags": [
+      "process.env",
+      "SECRET",
+      "fetch("
+    ],
+    "files": 11
+  },
+  {
+    "group": "emmraan-agent-skills",
+    "owner": "Emmraan",
+    "repo": "agent-skills",
+    "path": "skills/devops-cloud/saas-production-engineering",
+    "slug": "saas-production-engineering",
+    "status": "PASS_WITH_REVIEW_FLAGS",
+    "frontmatter": true,
+    "commit": "4c2ea06aa2aba5465a0f088228283f34fc9dae5b",
+    "license": "MIT",
+    "flags": [
+      "subprocess",
+      "SECRET"
+    ],
+    "files": 1
+  },
+  {
+    "group": "emmraan-agent-skills",
+    "owner": "Emmraan",
+    "repo": "agent-skills",
+    "path": "skills/devops-cloud/security-baseline",
+    "slug": "security-baseline",
+    "status": "PASS_WITH_REVIEW_FLAGS",
+    "frontmatter": true,
+    "commit": "4c2ea06aa2aba5465a0f088228283f34fc9dae5b",
+    "license": "MIT",
+    "flags": [
+      "SECRET"
+    ],
+    "files": 3
+  },
+  {
+    "group": "emmraan-agent-skills",
+    "owner": "Emmraan",
+    "repo": "agent-skills",
+    "path": "skills/databases-data/rag",
+    "slug": "rag",
+    "status": "PASS_WITH_REVIEW_FLAGS",
+    "frontmatter": true,
+    "commit": "4c2ea06aa2aba5465a0f088228283f34fc9dae5b",
+    "license": "MIT",
+    "flags": [],
+    "files": 1
+  },
+  {
+    "group": "emmraan-agent-skills",
+    "owner": "Emmraan",
+    "repo": "agent-skills",
+    "path": "skills/backend-apis/nestjs",
+    "slug": "nestjs",
+    "status": "PASS_WITH_REVIEW_FLAGS",
+    "frontmatter": true,
+    "commit": "4c2ea06aa2aba5465a0f088228283f34fc9dae5b",
+    "license": "MIT",
+    "flags": [],
+    "files": 98
+  },
+  {
+    "group": "emmraan-agent-skills",
+    "owner": "Emmraan",
+    "repo": "agent-skills",
+    "path": "skills/devops-cloud/github-actions-engineering",
+    "slug": "github-actions-engineering",
+    "status": "PASS_WITH_REVIEW_FLAGS",
+    "frontmatter": true,
+    "commit": "4c2ea06aa2aba5465a0f088228283f34fc9dae5b",
+    "license": "MIT",
+    "flags": [
+      "SECRET",
+      "npm install"
+    ],
+    "files": 1
+  },
+  {
+    "group": "emmraan-agent-skills",
+    "owner": "Emmraan",
+    "repo": "agent-skills",
+    "path": "skills/databases-data/database-architecture",
+    "slug": "database-architecture",
+    "status": "PASS_WITH_REVIEW_FLAGS",
+    "frontmatter": true,
+    "commit": "4c2ea06aa2aba5465a0f088228283f34fc9dae5b",
+    "license": "MIT",
+    "flags": [],
+    "files": 19
+  }
+]

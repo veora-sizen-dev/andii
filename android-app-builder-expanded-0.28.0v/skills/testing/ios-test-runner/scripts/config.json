@@ -1,0 +1,6 @@
+{
+ "tool": "iostest",
+ "id": "D-02",
+ "name": "ios-test-runner",
+ "arch": "runner"
+}

@@ -1,0 +1,6 @@
+{
+ "kind": "secretsscan",
+ "id": "E-02",
+ "name": "secrets-scanner",
+ "arch": "analyze"
+}

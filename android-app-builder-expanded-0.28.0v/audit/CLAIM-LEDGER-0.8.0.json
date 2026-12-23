@@ -1,0 +1,34 @@
+{
+  "schema_version": "android-app-builder-audit/1",
+  "audit_version": "0.8.0",
+  "audit_date": "2026-12-12",
+  "input_archive": "android-app-builder-expanded-0.7.0.skill",
+  "input_sha256": "35a3aa461a52d4d6adcae7ea99c9df6d1426d4b75851a0b0e6998c7a64bbb31f",
+  "method": {
+    "retrieval": "selective",
+    "embedded_archives": "inventoried as opaque payloads; not recursively ingested",
+    "broad_sdk_install": false,
+    "expensive_build": false
+  },
+  "evidence_classes": ["implemented", "documented-only", "tested-offline", "runtime-verified", "unverified"],
+  "claims": [
+    {"id":"C-01","domain":"provenance","status":"implemented","evidence":"manifest.json; baseline-manifest.json; references/source-registry.json"},
+    {"id":"C-02","domain":"ui-ux","status":"runtime-verified","evidence":"VALIDATION-REPORT.md:10-67; assets/ui-ux/reference-app/evidence/"},
+    {"id":"C-03","domain":"backend","status":"runtime-verified","evidence":"VALIDATION-REPORT.md:133-170; assets/backend/evidence/; references/backend/18-limitations.md"},
+    {"id":"C-04","domain":"agent-intelligence","status":"tested-offline","evidence":"EVOLUTION.md:20-32; evals/agent-intelligence/cases.json; tests/agent_intelligence/"},
+    {"id":"C-05","domain":"android-client-auth","status":"unverified","evidence":"references/backend/18-limitations.md (Android client row and security limitations)"},
+    {"id":"C-06","domain":"offline-sync","status":"documented-only","evidence":"audit/GAP-MATRIX-0.8.0.md; official offline-first guidance"},
+    {"id":"C-07","domain":"billing-entitlements","status":"unverified","evidence":"references/backend/18-limitations.md (Billing/payment row)"},
+    {"id":"C-08","domain":"play-release","status":"unverified","evidence":"official Play target API and Android Core App Quality sources; no release build in this audit"},
+    {"id":"C-09","domain":"performance","status":"documented-only","evidence":"references/ui-ux/09-performance.md; references/ui-ux/16-limitations.md; official Baseline Profiles source"},
+    {"id":"C-10","domain":"privacy-deletion","status":"documented-only","evidence":"official Android Core App Quality source; no deletion propagation run"},
+    {"id":"C-11","domain":"preservation","status":"tested-offline","evidence":"audit/PRESERVATION-REPORT-0.8.0.md; audit/scripts/verify_preservation.py"}
+  ],
+  "research_sources": [
+    {"title":"Android Core App Quality","url":"https://developer.android.com/docs/quality-guidelines/core-app-quality","used_for":["target/compile SDK","privacy","permissions","exported components","network security","production build"]},
+    {"title":"Google Play target API level requirements","url":"https://support.google.com/googleplay/android-developer/answer/11926878?hl=en","captured":"2026-12-12","used_for":["API 36 new apps and updates in 2026"]},
+    {"title":"Build an offline-first app","url":"https://developer.android.com/topic/architecture/data-layer/offline-first","used_for":["local source of truth","repository boundaries","WorkManager synchronization"]},
+    {"title":"Baseline Profiles overview","url":"https://developer.android.com/topic/performance/baselineprofiles/overview","used_for":["Macrobenchmark","startup/baseline profiles","R8 release distinction"]}
+  ],
+  "score": {"status":"not-calculated","reason":"The 0.8.0 target is broader than inherited UI/UX and backend scorecards; P0 production evidence is absent."}
+}

@@ -1,0 +1,365 @@
+{
+  "schema_version": 1,
+  "verified_on": "2026-12-12",
+  "selection_policy": "Select the smallest number of separately installable providers that cover the requested capabilities. Framework SDKs retain native APIs; the registry is not a shared runtime abstraction.",
+  "capabilities": [
+    "stateful_graphs",
+    "checkpointing",
+    "resumable_workflows",
+    "human_approval",
+    "agent_teams",
+    "tool_execution",
+    "task_delegation",
+    "durable_workflows",
+    "document_ingestion",
+    "parsing",
+    "indexing",
+    "retrieval",
+    "rag",
+    "model_routing",
+    "fallbacks",
+    "budgets",
+    "usage_controls",
+    "tracing",
+    "observability",
+    "evaluation",
+    "diagnostics",
+    "handoffs",
+    "guardrails",
+    "sessions",
+    "tool_authorization"
+  ],
+  "competing_orchestrators": [
+    "langgraph",
+    "agno",
+    "openai_agents"
+  ],
+  "providers": {
+    "langgraph": {
+      "package": "langgraph",
+      "version": "1.3.3",
+      "license": "MIT",
+      "python_requires": ">=3.11,<4.0",
+      "runtime": "Python backend; in-memory checkpoint is demo-only. Production resumability requires a configured durable checkpointer/storage and authenticated service deployment.",
+      "capabilities": [
+        "stateful_graphs",
+        "checkpointing",
+        "resumable_workflows",
+        "human_approval",
+        "tool_execution"
+      ],
+      "install": [
+        "langgraph==1.3.3"
+      ],
+      "environment": [
+        "OPENAI_API_KEY"
+      ],
+      "markers": [
+        "langgraph",
+        "StateGraph",
+        "MemorySaver",
+        "interrupt("
+      ],
+      "example": "assets/agent-intelligence/examples/langgraph/main.py",
+      "summary": "Stateful graph, checkpoint and exact-action interrupt/resume demo.",
+      "upstream": "https://github.com/langchain-ai/langgraph",
+      "sources": [
+        "https://github.com/langchain-ai/langgraph/releases/tag/1.3.3",
+        "https://pypi.org/pypi/langgraph/json",
+        "https://docs.langchain.com/oss/python/langgraph/graph-api.md",
+        "https://docs.langchain.com/oss/python/langgraph/persistence.md",
+        "https://docs.langchain.com/oss/python/langgraph/quickstart.md",
+        "https://docs.langchain.com/langsmith/custom-auth.md",
+        "https://docs.langchain.com/langsmith/deploy-standalone-server.md"
+      ],
+      "verified_on": "2026-12-12",
+      "verified_capabilities": [
+        "StateGraph/START/END compile and invoke",
+        "InMemorySaver checkpoint in one process",
+        "interrupt plus Command(resume=...) exact-action pause/resume",
+        "recursion_limit on invocation"
+      ],
+      "limitations": [
+        "InMemorySaver is not durable across restart",
+        "example performs only a dry-run; production storage/authentication are host responsibilities"
+      ],
+      "report": "references/agent-intelligence/adapters/langgraph.md"
+    },
+    "agno": {
+      "package": "agno[openai,sqlite]",
+      "version": "3.3.1",
+      "license": "Apache-2.0",
+      "python_requires": ">=3.9,<4.0",
+      "runtime": "Python backend; SQLite extra is used for a local persisted run/demo event store. Use managed shared storage for production multi-worker deployments; configure AgentOS auth/JWT scopes separately.",
+      "capabilities": [
+        "agent_teams",
+        "tool_execution",
+        "task_delegation",
+        "durable_workflows",
+        "sessions",
+        "human_approval"
+      ],
+      "install": [
+        "agno[openai,sqlite]==3.3.1"
+      ],
+      "environment": [
+        "OPENAI_API_KEY"
+      ],
+      "markers": [
+        "from agno",
+        "Workflow(",
+        "Team(",
+        "AgentOS"
+      ],
+      "example": "assets/agent-intelligence/examples/agno/main.py",
+      "summary": "Native Workflow API with a bounded run and session-oriented workflow composition.",
+      "upstream": "https://github.com/agno-agi/agno",
+      "sources": [
+        "https://github.com/agno-agi/agno/releases/tag/v3.3.2",
+        "https://raw.githubusercontent.com/agno-agi/agno/v3.3.2/libs/agno/pyproject.toml",
+        "https://pypi.org/project/agno/",
+        "https://github.com/agno-agi/agno/blob/main/LICENSE",
+        "https://docs.agno.com/sdk/setup",
+        "https://docs.agno.com/workflows/overview",
+        "https://docs.agno.com/agent-os/using-the-api",
+        "https://docs.agno.com/agent-os/security/overview",
+        "https://docs.agno.com/teams/overview",
+        "https://docs.agno.com/tools",
+        "https://docs.agno.com/database/overview",
+        "https://docs.agno.com/workflows/running-workflows",
+        "https://docs.agno.com/reference/teams/team"
+      ],
+      "release_note": "Agno v3.3.2 GitHub tag was newer than PyPI at review; pinned to published PyPI 3.3.1, not the unreleased-to-PyPI tag.",
+      "verified_on": "2026-12-12",
+      "verified_capabilities": [
+        "Workflow.run(input=...) with SqliteDb persisted run records and store_events",
+        "Team(mode=TeamMode.tasks) with max_iterations=2",
+        "Agent custom tool registration and fixed multi-step delegation",
+        "bounded agent max_iterations and model output token cap"
+      ],
+      "limitations": [
+        "SQLite persistence is a local runnable demo, not multi-worker production durability",
+        "AgentOS authentication must be configured separately; no destructive tool is available"
+      ],
+      "report": "references/agent-intelligence/adapters/agno.md"
+    },
+    "llama_index": {
+      "package": "llama-index-core + selective OpenAI integrations",
+      "version": "0.14.26",
+      "license": "MIT",
+      "python_requires": ">=3.11,<4.0",
+      "runtime": "Python backend; this example uses text-file ingestion and OpenAI LLM/embedding packages. Vector index is in-process and ephemeral unless a persistent vector store is configured.",
+      "capabilities": [
+        "document_ingestion",
+        "parsing",
+        "indexing",
+        "retrieval",
+        "rag",
+        "evaluation"
+      ],
+      "install": [
+        "llama-index-core==0.14.26",
+        "llama-index-llms-openai==0.9.1",
+        "llama-index-embeddings-openai==0.8.0"
+      ],
+      "environment": [
+        "OPENAI_API_KEY"
+      ],
+      "markers": [
+        "llama_index",
+        "VectorStoreIndex",
+        "SimpleDirectoryReader",
+        "as_query_engine"
+      ],
+      "example": "assets/agent-intelligence/examples/llama_index/main.py",
+      "summary": "Bounded text-file ingestion, in-memory vector index and one RAG query.",
+      "upstream": "https://github.com/run-llama/llama_index",
+      "sources": [
+        "https://github.com/run-llama/llama_index/releases",
+        "https://github.com/run-llama/llama_index/blob/main/SECURITY.md",
+        "https://pypi.org/project/llama-index-core/",
+        "https://pypi.org/pypi/llama-index-llms-openai/json",
+        "https://pypi.org/pypi/llama-index-embeddings-openai/json",
+        "https://developers.llamaindex.ai/python/framework/getting_started/installation/",
+        "https://developers.llamaindex.ai/python/framework/getting_started/starter_example/"
+      ],
+      "release_note": "The umbrella llama-index package is intentionally not required. Core and OpenAI integration wheels are separately pinned; the LLM and embedding integrations have their own release numbers.",
+      "verified_on": "2026-12-12",
+      "verified_capabilities": [
+        "Document and VectorStoreIndex.from_documents",
+        "Settings.llm and Settings.embed_model using separately pinned OpenAI integrations",
+        "as_query_engine(similarity_top_k=...) RAG retrieval"
+      ],
+      "limitations": [
+        "Only direct-child UTF-8 text files are parsed",
+        "index is in-memory/ephemeral and example has no tenant-aware store; enforce access before retrieval in production"
+      ],
+      "report": "references/agent-intelligence/adapters/llama_index.md"
+    },
+    "litellm": {
+      "package": "litellm",
+      "version": "1.113.2",
+      "license": "MIT (excluding separately licensed enterprise subtree)",
+      "python_requires": ">=3.10,<3.16",
+      "runtime": "Python backend; per-call Router example with two provider credentials. Production gateway virtual keys and server-side budgets require LiteLLM Proxy configuration plus database; local estimates do not guarantee billed-cost caps.",
+      "capabilities": [
+        "model_routing",
+        "fallbacks",
+        "budgets",
+        "usage_controls"
+      ],
+      "install": [
+        "litellm==1.113.2"
+      ],
+      "environment": [
+        "OPENAI_API_KEY",
+        "ANTHROPIC_API_KEY"
+      ],
+      "markers": [
+        "import litellm",
+        "from litellm import Router",
+        "acompletion(",
+        "fallbacks"
+      ],
+      "example": "assets/agent-intelligence/examples/litellm/main.py",
+      "summary": "Provider Router with one configured fallback and local pre-dispatch budget guard.",
+      "upstream": "https://github.com/BerriAI/litellm",
+      "sources": [
+        "https://pypi.org/project/litellm/1.113.2/",
+        "https://pypi.org/pypi/litellm/json",
+        "https://api.github.com/repos/BerriAI/litellm/tags?per_page=20",
+        "https://api.github.com/repos/BerriAI/litellm/releases/latest",
+        "https://docs.litellm.ai/docs/python_sdk",
+        "https://docs.litellm.ai/docs/routing",
+        "https://docs.litellm.ai/docs/proxy/virtual_keys",
+        "https://docs.litellm.ai/docs/proxy/security_best_practices"
+      ],
+      "release_note": "PyPI and git tag were 1.113.2 while the GitHub latest-release endpoint lagged at 1.113.0. litellm-core is a separate lean SDK alternative and must not be co-installed with litellm.",
+      "verified_on": "2026-12-12",
+      "verified_capabilities": [
+        "Router with aliased provider deployments",
+        "one configured fallback via Router fallback list",
+        "acompletion with max_tokens and timeout",
+        "RunBudget reserve before dispatch and one-call limit"
+      ],
+      "limitations": [
+        "estimated cost is not a billing guarantee",
+        "server-side virtual keys/budgets require a separately configured Proxy/database and provider hard caps"
+      ],
+      "report": "references/agent-intelligence/adapters/litellm.md"
+    },
+    "langfuse": {
+      "package": "langfuse",
+      "version": "5.3.0",
+      "license": "MIT (Python SDK)",
+      "python_requires": ">=3.11,<4.0",
+      "runtime": "Python backend plus Langfuse server/Cloud endpoint >=4.59.0 for SDK v5. Trace payloads may contain prompts and outputs; configure redaction and retention. Flush on shutdown.",
+      "capabilities": [
+        "tracing",
+        "observability",
+        "evaluation",
+        "diagnostics"
+      ],
+      "install": [
+        "langfuse==5.3.0"
+      ],
+      "environment": [
+        "LANGFUSE_SECRET_KEY",
+        "LANGFUSE_PUBLIC_KEY",
+        "LANGFUSE_BASE_URL"
+      ],
+      "markers": [
+        "from langfuse import",
+        "start_as_current_observation",
+        "@observe",
+        "langfuse.flush"
+      ],
+      "example": "assets/agent-intelligence/examples/langfuse/main.py",
+      "summary": "SDK v5 span/generation trace with explicit flush and no LLM provider dependency.",
+      "upstream": "https://github.com/langfuse/langfuse",
+      "sources": [
+        "https://github.com/langfuse/langfuse/releases/tag/v4.94.0",
+        "https://github.com/langfuse/langfuse-python/releases/tag/v5.3.0",
+        "https://pypi.org/project/langfuse/",
+        "https://github.com/langfuse/langfuse-python/blob/main/pyproject.toml",
+        "https://langfuse.com/docs/compatibility",
+        "https://langfuse.com/docs/observability/sdk/python/overview",
+        "https://langfuse.com/security",
+        "https://langfuse.com/docs/observability/features/masking"
+      ],
+      "release_note": "Python SDK and server releases are distinct version lines; SDK v5 requires server >=4.59.0. Langfuse Cloud sunset legacy ingestion on 2026-11-16; use current v5 OTel-based SDK APIs.",
+      "verified_on": "2026-12-12",
+      "verified_capabilities": [
+        "get_client and start_as_current_observation span/generation context managers",
+        "observation update and flush"
+      ],
+      "limitations": [
+        "example emits synthetic data and has no LLM provider call",
+        "traces can carry sensitive content; production needs redaction, retention and compatible server >=4.59.0"
+      ],
+      "report": "references/agent-intelligence/adapters/langfuse.md"
+    },
+    "openai_agents": {
+      "package": "openai-agents",
+      "version": "0.27.0",
+      "license": "MIT",
+      "python_requires": ">=3.10,<4.0",
+      "runtime": "Python backend; OpenAI API credential for this example. Pin stable 0.x and explicitly bound max_turns. Tools execute with host privileges and require application authorization/isolation; SDK guardrails are not authorization.",
+      "capabilities": [
+        "handoffs",
+        "guardrails",
+        "sessions",
+        "tool_execution",
+        "tool_authorization",
+        "human_approval",
+        "diagnostics"
+      ],
+      "install": [
+        "openai-agents==0.27.0"
+      ],
+      "environment": [
+        "OPENAI_API_KEY"
+      ],
+      "markers": [
+        "from agents import",
+        "handoffs=",
+        "needs_approval",
+        "SQLiteSession",
+        "max_turns"
+      ],
+      "example": "assets/agent-intelligence/examples/openai_agents/main.py",
+      "summary": "SDK-native handoff/session example with a sensitive function-tool approval gate and finite turns.",
+      "upstream": "https://github.com/openai/openai-agents-python",
+      "sources": [
+        "https://github.com/openai/openai-agents-python/releases/tag/v0.27.0",
+        "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6",
+        "https://pypi.org/project/openai-agents/",
+        "https://pypi.org/pypi/openai-agents/json",
+        "https://raw.githubusercontent.com/openai/openai-agents-python/main/pyproject.toml",
+        "https://raw.githubusercontent.com/openai/openai-agents-python/main/SECURITY.md",
+        "https://openai.github.io/openai-agents-python/quickstart/",
+        "https://openai.github.io/openai-agents-python/guardrails/",
+        "https://openai.github.io/openai-agents-python/tracing/",
+        "https://openai.github.io/openai-agents-python/release/",
+        "https://openai.github.io/openai-agents-python/tools/",
+        "https://openai.github.io/openai-agents-python/sessions/",
+        "https://openai.github.io/openai-agents-python/human_in_the_loop/"
+      ],
+      "release_note": "PyPI stable is 0.27.0; GitHub v1.0.0-alpha.6 is a separate prerelease track. Alpha default max_turns is unlimited; stable 0.x can have breaking minor releases.",
+      "verified_on": "2026-12-12",
+      "verified_capabilities": [
+        "Agent/Runner native handoff",
+        "SQLiteSession file-backed conversation history",
+        "blocking input_guardrail with run_in_parallel=False",
+        "function_tool(needs_approval=True), RunState approve/reject/resume",
+        "max_turns=6 and exact action ID authorization"
+      ],
+      "limitations": [
+        "tool is demo-only and has no external side effect",
+        "local CLI approval is not a substitute for authenticated actor/resource-bound approval service",
+        "SDK tracing payloads require privacy review"
+      ],
+      "report": "references/agent-intelligence/adapters/openai_agents.md"
+    }
+  }
+}

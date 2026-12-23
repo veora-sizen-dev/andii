@@ -1,0 +1,6 @@
+{
+ "kind": "cicdsec",
+ "id": "X-15",
+ "name": "shared-cicd-security-release",
+ "arch": "generate"
+}

@@ -1,0 +1,6 @@
+{
+ "kind": "perfrel",
+ "id": "X-03",
+ "name": "android-release-performance",
+ "arch": "generate"
+}

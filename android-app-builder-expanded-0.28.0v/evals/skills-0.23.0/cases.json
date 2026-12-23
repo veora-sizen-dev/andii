@@ -1,0 +1,594 @@
+{
+ "version": "0.23.0",
+ "base": "0.22.0",
+ "cases": [
+  {
+   "id": "A-01-happy",
+   "skill": "product-brief-to-prd",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "A-01-negative",
+   "skill": "product-brief-to-prd",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "A-02-happy",
+   "skill": "platform-strategy-decider",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "A-02-negative",
+   "skill": "platform-strategy-decider",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "A-03-happy",
+   "skill": "roadmap-milestone-planner",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "A-03-negative",
+   "skill": "roadmap-milestone-planner",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "A-04-happy",
+   "skill": "requirements-traceability",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "A-04-negative",
+   "skill": "requirements-traceability",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "A-05-happy",
+   "skill": "risk-threat-modeler",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "A-05-negative",
+   "skill": "risk-threat-modeler",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "A-06-happy",
+   "skill": "estimation-scope-cutter",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "A-06-negative",
+   "skill": "estimation-scope-cutter",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "B-01-happy",
+   "skill": "api-contract-first-designer",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "B-01-negative",
+   "skill": "api-contract-first-designer",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "B-02-happy",
+   "skill": "kmp-shared-module-scaffolder",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "B-02-negative",
+   "skill": "kmp-shared-module-scaffolder",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "B-03-happy",
+   "skill": "ios-swiftui-module-scaffolder",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "B-03-negative",
+   "skill": "ios-swiftui-module-scaffolder",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "B-04-happy",
+   "skill": "android-feature-module-scaffolder",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "B-04-negative",
+   "skill": "android-feature-module-scaffolder",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "B-05-happy",
+   "skill": "module-boundary-enforcer",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "B-05-negative",
+   "skill": "module-boundary-enforcer",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "B-06-happy",
+   "skill": "data-model-sync-designer",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "B-06-negative",
+   "skill": "data-model-sync-designer",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "B-07-happy",
+   "skill": "auth-session-bridge",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "B-07-negative",
+   "skill": "auth-session-bridge",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "C-01-happy",
+   "skill": "gradle-build-runner",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "C-01-negative",
+   "skill": "gradle-build-runner",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "C-02-happy",
+   "skill": "xcode-build-runner",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "C-02-negative",
+   "skill": "xcode-build-runner",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "C-03-happy",
+   "skill": "codegen-pipeline",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "C-03-negative",
+   "skill": "codegen-pipeline",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "C-04-happy",
+   "skill": "artifact-packager",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "C-04-negative",
+   "skill": "artifact-packager",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "C-05-happy",
+   "skill": "dependency-vulnerability-scanner",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "C-05-negative",
+   "skill": "dependency-vulnerability-scanner",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "C-06-happy",
+   "skill": "sdk-upgrade-migrator",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "C-06-negative",
+   "skill": "sdk-upgrade-migrator",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "D-01-happy",
+   "skill": "android-test-runner",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "D-01-negative",
+   "skill": "android-test-runner",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "D-02-happy",
+   "skill": "ios-test-runner",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "D-02-negative",
+   "skill": "ios-test-runner",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "D-03-happy",
+   "skill": "contract-test-runner",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "D-03-negative",
+   "skill": "contract-test-runner",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "D-04-happy",
+   "skill": "shared-test-vectors",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "D-04-negative",
+   "skill": "shared-test-vectors",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "D-05-happy",
+   "skill": "snapshot-visual-regression",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "D-05-negative",
+   "skill": "snapshot-visual-regression",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "D-06-happy",
+   "skill": "lint-format-gate",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "D-06-negative",
+   "skill": "lint-format-gate",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "D-07-happy",
+   "skill": "performance-benchmark-runner",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "D-07-negative",
+   "skill": "performance-benchmark-runner",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "D-08-happy",
+   "skill": "coverage-quality-gate",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "D-08-negative",
+   "skill": "coverage-quality-gate",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "E-01-happy",
+   "skill": "mobile-hardening-checker",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "E-01-negative",
+   "skill": "mobile-hardening-checker",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "E-02-happy",
+   "skill": "secrets-scanner",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "E-02-negative",
+   "skill": "secrets-scanner",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "E-03-happy",
+   "skill": "privacy-manifest-generator",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "E-03-negative",
+   "skill": "privacy-manifest-generator",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "E-04-happy",
+   "skill": "sast-dast-orchestrator",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "E-04-negative",
+   "skill": "sast-dast-orchestrator",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "E-05-happy",
+   "skill": "passkey-biometric-flows",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "E-05-negative",
+   "skill": "passkey-biometric-flows",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "E-06-happy",
+   "skill": "secure-storage-bridge",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "E-06-negative",
+   "skill": "secure-storage-bridge",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "E-07-happy",
+   "skill": "dependency-license-clearance",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "E-07-negative",
+   "skill": "dependency-license-clearance",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "F-01-happy",
+   "skill": "store-release-lanes",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "F-01-negative",
+   "skill": "store-release-lanes",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "F-02-happy",
+   "skill": "signing-key-manager",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "F-02-negative",
+   "skill": "signing-key-manager",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "F-03-happy",
+   "skill": "ci-pipeline-builder",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "F-03-negative",
+   "skill": "ci-pipeline-builder",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "F-04-happy",
+   "skill": "backend-deploy-promoter",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "F-04-negative",
+   "skill": "backend-deploy-promoter",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "F-05-happy",
+   "skill": "release-notes-changelog",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "F-05-negative",
+   "skill": "release-notes-changelog",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "F-06-happy",
+   "skill": "rollout-experiment-manager",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "F-06-negative",
+   "skill": "rollout-experiment-manager",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "G-01-happy",
+   "skill": "crash-analytics-instrumentation",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "G-01-negative",
+   "skill": "crash-analytics-instrumentation",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "G-02-happy",
+   "skill": "feature-flag-client",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "G-02-negative",
+   "skill": "feature-flag-client",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "G-03-happy",
+   "skill": "push-notification-coordinator",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "G-03-negative",
+   "skill": "push-notification-coordinator",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "G-04-happy",
+   "skill": "observability-slo-alerts",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "G-04-negative",
+   "skill": "observability-slo-alerts",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "G-05-happy",
+   "skill": "ab-test-experimentation",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "G-05-negative",
+   "skill": "ab-test-experimentation",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "H-01-happy",
+   "skill": "platform-parity-checker",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "H-01-negative",
+   "skill": "platform-parity-checker",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "H-02-happy",
+   "skill": "deep-link-universal-link",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "H-02-negative",
+   "skill": "deep-link-universal-link",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "H-03-happy",
+   "skill": "hybrid-web-shell-coordinator",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "H-03-negative",
+   "skill": "hybrid-web-shell-coordinator",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  },
+  {
+   "id": "H-04-happy",
+   "skill": "offline-sync-conflict-coordinator",
+   "expect_verdict": "READY",
+   "check": "run.py exits 0 on fixture happy input (tests/skills)"
+  },
+  {
+   "id": "H-04-negative",
+   "skill": "offline-sync-conflict-coordinator",
+   "expect_verdict": "BLOCKED-or-NEEDS_WORK",
+   "check": "run.py exits non-zero on broken fixture; never a silent pass"
+  }
+ ]
+}

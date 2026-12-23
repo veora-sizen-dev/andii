@@ -1,0 +1,35 @@
+{
+ "version": "0.27.0",
+ "claims": [
+  {
+   "claim": "94 skills validate READY",
+   "evidence": "validate_skills_pack READY 94/94 (re-run after 2026-12-23 name/version corrections)",
+   "status": "verified"
+  },
+  {
+   "claim": "258 tests pass",
+   "evidence": "pytest tests/skills tests/skills024 -> 258 passed",
+   "status": "verified"
+  },
+  {
+   "claim": "Zero loss vs 0.26 (0 missing)",
+   "evidence": "hash comparison vs baseline-026 (4537 files)",
+   "status": "verified"
+  },
+  {
+   "claim": "Latest stables verified from official sources",
+   "evidence": "SOURCES.md (2026-12-23, official pages opened): Kotlin 2.5.0, Compose 1.13.1, AGP 9.0.1 stable (9.6 alpha not pinned), Flutter 3.50.4/Dart 3.14.4, RN 0.89, Firebase BoM 35.3.0, Supabase CLI v3.8.0 stable, Swift 6.4.4, OWASP MASVS CC-BY-4.0 (numeric version not stated officially)",
+   "status": "verified"
+  },
+  {
+   "claim": "iOS live builds pass",
+   "evidence": "macOS+Xcode absent in sandbox",
+   "status": "not-tested"
+  },
+  {
+   "claim": "Supabase/Firebase integrated",
+   "evidence": "scored 70/68 review band; recorded only",
+   "status": "rejected-deferred"
+  }
+ ]
+}

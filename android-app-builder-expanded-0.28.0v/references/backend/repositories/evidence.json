@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "recordedAt": "2026-12-12",
+  "repositories": [
+    {
+      "name": "appwrite",
+      "remote": "https://github.com/appwrite/appwrite.git",
+      "commit": "c41036ec720ab13af26e03f25c2d765b0db3e008",
+      "latestRelease": "2.8.0",
+      "releaseDate": "2026-12-08",
+      "license": "BSD-3-Clause",
+      "licenseFile": "LICENSE",
+      "licenseNeedle": "Redistribution and use in source and binary forms",
+      "evidencePaths": [
+        "README.md",
+        "app/controllers/shared/api.php",
+        "src/Appwrite/Abuse/Limit.php",
+        "src/Appwrite/Auth/OAuth2/PKCE.php",
+        "src/Appwrite/Auth/OAuth2/Oidc.php",
+        "src/Appwrite/Platform/Permission.php",
+        "src/Appwrite/Storage/Encryption.php",
+        "src/Appwrite/Platform/Modules/Functions/Workers/Jobs.php",
+        "app/realtime.php",
+        "src/Appwrite/Realtime/Message/Handlers/Authentication.php",
+        "src/Appwrite/SDK/Specification/Format/OpenAPI3.php",
+        "src/Appwrite/Platform/Modules/GraphQL/Http/GraphQL/Create.php",
+        "phpunit.xml"
+      ]
+    },
+    {
+      "name": "supabase",
+      "remote": "https://github.com/supabase/supabase.git",
+      "commit": "6cf74b7e208c3682e80d6fc0046357675a48177d",
+      "latestRelease": "v1.26.08",
+      "releaseDate": "2026-08-07",
+      "license": "Apache-2.0",
+      "licenseFile": "LICENSE",
+      "licenseNeedle": "Apache License",
+      "evidencePaths": [
+        "README.md",
+        "docker/docker-compose.yml",
+        "apps/docs/content/guides/auth/rate-limits.mdx",
+        "apps/docs/content/guides/database/postgres/row-level-security.mdx",
+        "apps/docs/content/guides/database/postgres/row-level-security-performance.mdx",
+        "apps/docs/content/guides/database/postgres/testing-row-level-security.mdx",
+        "apps/docs/content/guides/realtime/authorization.mdx",
+        "apps/docs/content/guides/realtime/architecture.mdx",
+        "apps/docs/content/guides/functions/auth-headers.mdx",
+        "examples/product-sample-supabase-kt/build.gradle",
+        "supabase/config.toml"
+      ]
+    },
+    {
+      "name": "nest",
+      "remote": "https://github.com/nestjs/nest.git",
+      "commit": "bfebc75880b4b90f7e869a3bf3e691a6a1986783",
+      "latestRelease": "v12.6.3",
+      "releaseDate": "2026-11-26",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "licenseNeedle": "The MIT License",
+      "evidencePaths": [
+        "Readme.md",
+        "packages/core/injector/module.ts",
+        "packages/common/enums/version-type.enum.ts",
+        "packages/core/nest-application.ts",
+        "packages/microservices/enums/transport.enum.ts",
+        "packages/websockets",
+        "sample/19-auth-jwt/src/auth/auth.guard.ts",
+        "sample/02-gateways/src/events/events.gateway.ts",
+        "sample/37-outbox/README.md"
+      ]
+    },
+    {
+      "name": "keycloak",
+      "remote": "https://github.com/keycloak/keycloak.git",
+      "commit": "8e7f0ca5fe7ff65e724d0ac5ce2cd1a0d2ecefdc",
+      "latestRelease": "26.8.2",
+      "releaseDate": "2026-11-05",
+      "license": "Apache-2.0",
+      "licenseFile": "LICENSE.txt",
+      "licenseNeedle": "Apache License",
+      "evidencePaths": [
+        "README.md",
+        "services/src/main/java/org/keycloak/protocol/oidc/endpoints/AuthorizationEndpoint.java",
+        "services/src/main/java/org/keycloak/protocol/oidc/endpoints/TokenEndpoint.java",
+        "services/src/main/java/org/keycloak/protocol/oidc/endpoints/TokenIntrospectionEndpoint.java",
+        "services/src/main/java/org/keycloak/protocol/oidc/endpoints/TokenRevocationEndpoint.java",
+        "services/src/main/java/org/keycloak/protocol/oidc/endpoints/UserInfoEndpoint.java",
+        "server-spi/src/main/java/org/keycloak/models/RealmModel.java",
+        "server-spi/src/main/java/org/keycloak/models/OrganizationModel.java",
+        "authz/policy/common/src/main/java/org/keycloak/authorization/policy/provider",
+        "tests"
+      ]
+    }
+  ]
+}

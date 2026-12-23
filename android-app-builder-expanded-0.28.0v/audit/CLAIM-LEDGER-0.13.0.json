@@ -1,0 +1,21 @@
+{
+  "version": "0.13.0",
+  "date": "2026-12-12",
+  "claims": [
+    {
+      "claim": "Cloud inference remains the default; local is optional and gated.",
+      "evidence": "references/android-hybrid-inference/README.md",
+      "status": "design guidance"
+    },
+    {
+      "claim": "LiteRT-LM Kotlin API is described as stable by upstream; Gallery describes itself as experimental beta.",
+      "evidence": "references/android-hybrid-inference/evidence/runtime-assessment-2026-12-12.md",
+      "status": "official source review; upstream claim"
+    },
+    {
+      "claim": "No Android build or hardware benchmark was performed.",
+      "evidence": "CHANGELOG.md",
+      "status": "verified scope limitation"
+    }
+  ]
+}

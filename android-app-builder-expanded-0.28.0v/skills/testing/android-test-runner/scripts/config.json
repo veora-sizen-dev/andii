@@ -1,0 +1,6 @@
+{
+ "tool": "androidtest",
+ "id": "D-01",
+ "name": "android-test-runner",
+ "arch": "runner"
+}

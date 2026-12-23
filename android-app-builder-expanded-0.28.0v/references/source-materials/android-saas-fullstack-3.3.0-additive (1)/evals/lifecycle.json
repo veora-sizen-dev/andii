@@ -1,0 +1,19 @@
+{
+  "cases": [
+    {
+      "description": "state resumes from checkpoint",
+      "expected": "PASS"
+    },
+    {
+      "description": "failure becomes BLOCKED after bounded retries",
+      "expected": "PASS"
+    },
+    {
+      "description": "Stop rejects failing completion",
+      "expected": "PASS"
+    }
+  ],
+  "evidence": [],
+  "name": "lifecycle",
+  "status": "NOT RUN"
+}

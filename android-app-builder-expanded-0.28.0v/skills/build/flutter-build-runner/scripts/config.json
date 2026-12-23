@@ -1,0 +1,7 @@
+{
+ "kind": "flutter",
+ "id": "P-24-12",
+ "name": "flutter-build-runner",
+ "arch": "runner",
+ "tool": "flutter"
+}

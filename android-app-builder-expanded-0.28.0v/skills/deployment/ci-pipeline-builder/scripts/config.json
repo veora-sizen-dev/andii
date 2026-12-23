@@ -1,0 +1,6 @@
+{
+ "kind": "ci",
+ "id": "F-03",
+ "name": "ci-pipeline-builder",
+ "arch": "scaffold"
+}

@@ -1,0 +1,15 @@
+{
+  "format": "android-saas-builder-lock-v1",
+  "generated_by": "additive build",
+  "skills": [
+    {
+      "name": "android-saas-fullstack-v2.1",
+      "path": "./SKILL.md",
+      "source": "local-upload",
+      "pinned_ref": "sha256:2bc505f038a2b7405c15af100089f28bfe6f04f17b96011a3a61f885ebcac75",
+      "license": "see original package",
+      "status": "canonical",
+      "approval": "inherited"
+    }
+  ]
+}

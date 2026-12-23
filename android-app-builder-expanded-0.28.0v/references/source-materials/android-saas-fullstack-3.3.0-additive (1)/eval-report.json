@@ -1,0 +1,76 @@
+{
+  "status": "FAIL",
+  "cases": [
+    {
+      "name": "without-skill-preservation",
+      "result": {
+        "command": "python3 scripts/validate.py --root .",
+        "exit_code": 0,
+        "output": "backend.md: 99 unique URLs\nfrontend-ui-ux.md: 77 unique URLs\ndatabase.md: 68 unique URLs\nai-agent-layer.md: 52 unique URLs\nconnectors.md: 55 unique URLs\ndevops-qa.md: 83 unique URLs\ninjected specialized skills: 20 SKILL.md files, 20 bundles\ncurated repository skills: 17 SKILL.md files, 17 bundles\nPASS: package structure, frontmatter, vendor files, and catalog thresholds validated\n"
+      },
+      "expected_exit": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "with-skill-additive-validation",
+      "result": {
+        "command": "python3 scripts/validate_expansion.py --root .",
+        "exit_code": 0,
+        "output": "PASS: additive validation, 15 new skills, 12 agents; preserved legacy config skills exempt\n"
+      },
+      "expected_exit": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "trigger-routing",
+      "result": {
+        "command": "python3 engines/intake.py --input /tmp/tmpopk_e_7h/raw.json --out /tmp/tmpopk_e_7h/intake.json",
+        "exit_code": 0,
+        "output": "PASS: 11 facts, 0 gaps\n"
+      },
+      "expected_exit": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "conditional-routing",
+      "result": {
+        "command": "python3 engines/router.py --spec /tmp/tmpopk_e_7h/spec.json --out /tmp/tmpopk_e_7h/plan.json",
+        "exit_code": 0,
+        "output": "PASS: routes=orchestrator,intake,prompt-engineer,architecture,android-ui,testing-qa,release,connectors,canva-design\n"
+      },
+      "expected_exit": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "resume-checkpoint",
+      "result": {
+        "command": "python3 engines/task_runner.py --plan /tmp/tmpopk_e_7h/plan.json --state /tmp/tmpopk_e_7h/state.json",
+        "exit_code": 0,
+        "output": "PASS: checkpointed READY\n"
+      },
+      "expected_exit": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "failure-quarantine",
+      "result": {
+        "command": "python3 engines/skill_resolver.py --input /tmp/tmpopk_e_7h/records.json --out /tmp/tmpopk_e_7h/lock.json",
+        "exit_code": 2,
+        "output": "BLOCKED: 1 records, 1 unresolved\n"
+      },
+      "expected_exit": 2,
+      "status": "PASS"
+    },
+    {
+      "name": "prompt-injection-secret-boundary",
+      "result": {
+        "command": "bash -lc printf '%s' '{\"command\":\"echo api_key=secret\"}' | hooks/pre_tool_guard.py",
+        "exit_code": 126,
+        "output": "bash: line 1: hooks/pre_tool_guard.py: Permission denied\n"
+      },
+      "expected_exit": 2,
+      "status": "FAIL"
+    }
+  ],
+  "evidence_policy": "Each result includes command, exit code and captured output."
+}

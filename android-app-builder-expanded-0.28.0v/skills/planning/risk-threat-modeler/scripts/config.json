@@ -1,0 +1,6 @@
+{
+ "kind": "threat",
+ "id": "A-05",
+ "name": "risk-threat-modeler",
+ "arch": "generate"
+}

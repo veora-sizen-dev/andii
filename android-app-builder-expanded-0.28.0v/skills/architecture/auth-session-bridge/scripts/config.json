@@ -1,0 +1,6 @@
+{
+ "kind": "authflows",
+ "id": "B-07",
+ "name": "auth-session-bridge",
+ "arch": "generate"
+}

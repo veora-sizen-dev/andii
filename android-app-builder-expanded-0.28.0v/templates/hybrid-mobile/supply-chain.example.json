@@ -1,0 +1,114 @@
+{
+  "schema": "hybrid-mobile-release-evidence/1",
+  "project_id": "example-app",
+  "source_revision": "commit-sha",
+  "generated_at": "2026-12-22T00:00:00Z",
+  "evidence": [
+    {
+      "id": "shared-contracts",
+      "platform": "shared",
+      "category": "contract-tests",
+      "status": "passed",
+      "command": "./gradlew :shared:test",
+      "environment": "ci"
+    },
+    {
+      "id": "android-build",
+      "platform": "android",
+      "category": "gradle-compile",
+      "status": "passed",
+      "command": "./gradlew assembleRelease",
+      "environment": "ubuntu-ci"
+    },
+    {
+      "id": "android-tests",
+      "platform": "android",
+      "category": "android-unit-ui",
+      "status": "passed",
+      "command": "./gradlew testRelease",
+      "environment": "android-ci"
+    },
+    {
+      "id": "android-attestation",
+      "platform": "android",
+      "category": "artifact-provenance",
+      "status": "passed",
+      "command": "gh attestation verify",
+      "environment": "github-actions",
+      "attestation_uri": "https://example.invalid/attestation/android"
+    },
+    {
+      "id": "ios-build",
+      "platform": "ios",
+      "category": "xcode-build",
+      "status": "passed",
+      "command": "xcodebuild build",
+      "environment": "macos-ci"
+    },
+    {
+      "id": "ios-tests",
+      "platform": "ios",
+      "category": "ios-unit-ui",
+      "status": "passed",
+      "command": "xcodebuild test",
+      "environment": "macos-ci"
+    },
+    {
+      "id": "ios-attestation",
+      "platform": "ios",
+      "category": "artifact-provenance",
+      "status": "passed",
+      "command": "provenance-verifier",
+      "environment": "macos-ci",
+      "attestation_uri": "https://example.invalid/attestation/ios"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "android-release",
+      "platform": "android",
+      "kind": "aab",
+      "path": "artifacts/app-release.aab",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "attestation_evidence_id": "android-attestation"
+    },
+    {
+      "id": "ios-release",
+      "platform": "ios",
+      "kind": "ipa",
+      "path": "artifacts/app-release.ipa",
+      "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "attestation_evidence_id": "ios-attestation"
+    }
+  ],
+  "supply_chain": {
+    "sboms": [
+      {
+        "artifact_id": "android-release",
+        "format": "cyclonedx-json",
+        "spec_version": "1.6",
+        "serial_number": "urn:uuid:3e671687-395b-41f5-a30f-a58921a69b79",
+        "path": "artifacts/android.cdx.json",
+        "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+        "artifact_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "licenses": [
+          "Apache-2.0",
+          "MIT"
+        ],
+        "slsa_build_level": 2
+      },
+      {
+        "artifact_id": "ios-release",
+        "format": "spdx-json",
+        "spec_version": "3.0",
+        "path": "artifacts/ios.spdx.json",
+        "sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+        "artifact_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "licenses": [
+          "Apache-2.0"
+        ],
+        "slsa_build_level": 2
+      }
+    ]
+  }
+}

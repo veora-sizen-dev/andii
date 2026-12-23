@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "suite": "0.10.0-architecture-playbook",
+  "description": "Offline structural checks for the additive production architecture layer; not runtime production evidence.",
+  "cases": [
+    {"id":"ARCH10-001","title":"C4 and trust views exist","checks":["c4-views.md names context, containers, components, deployment and trust boundaries"]},
+    {"id":"ARCH10-002","title":"Every requested domain has one authority","checks":["domains-and-ownership.md covers users, tenants/workspaces, roles, plans, entitlements, sessions/messages, prompts, tools, files, usage ledger, jobs, audit events and support"]},
+    {"id":"ARCH10-003","title":"Contracts are machine-readable","checks":["OpenAPI 3.1 parses","AsyncAPI 3.1 parses","canonical envelope schema parses"]},
+    {"id":"ARCH10-004","title":"Provider-neutral ownership is explicit","checks":["identity, billing and AI execution ownership are distinct","Android has no provider credential boundary"]},
+    {"id":"ARCH10-005","title":"Failure and compatibility behavior is explicit","checks":["failure table includes idempotency, provider timeout, broker outage, deletion and failover","HTTP and event versioning rules exist"]},
+    {"id":"ARCH10-006","title":"Continuity is additive","checks":["0.9.0 members remain byte-identical except declared continuity files","new architecture references are versioned"]}
+  ]
+}

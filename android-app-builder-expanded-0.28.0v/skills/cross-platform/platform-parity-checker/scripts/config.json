@@ -1,0 +1,6 @@
+{
+ "kind": "parity",
+ "id": "H-01",
+ "name": "platform-parity-checker",
+ "arch": "validate"
+}

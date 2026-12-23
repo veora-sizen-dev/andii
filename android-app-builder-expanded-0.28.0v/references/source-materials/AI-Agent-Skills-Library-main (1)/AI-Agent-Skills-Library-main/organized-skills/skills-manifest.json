@@ -1,0 +1,3482 @@
+{
+  "schema": "organized-skills-manifest-v1",
+  "source_root": ".",
+  "organized_root": "organized-skills",
+  "total_skills_detected": 124,
+  "preservation_policy": "Original skill directories were not deleted. Each detected SKILL.md directory was copied into exactly one main category. Skill internals are preserved.",
+  "categories": [
+    {
+      "name": "frontend-ui-design",
+      "description": "Frontend interface design, UI styling, design systems, accessibility audits, visual guidelines, themes, and component-level presentation work.",
+      "skill_count": 24
+    },
+    {
+      "name": "responsive-mobile-navigation",
+      "description": "Responsive design, mobile navigation, touch behavior, drawers, overlays, viewport safety, and mobile UI debugging skills.",
+      "skill_count": 12
+    },
+    {
+      "name": "website-business-builds",
+      "description": "Website rebuilds, business-specific site generation, localized corporate websites, static site galleries, and contact/location sections.",
+      "skill_count": 6
+    },
+    {
+      "name": "brand-content-creation",
+      "description": "Brand identity, marketing assets, banners, slides, articles, humanized writing, copy polish, and content generation workflows.",
+      "skill_count": 12
+    },
+    {
+      "name": "engineering-workflows",
+      "description": "Implementation, codebase design, architecture improvement, domain modeling, prototyping, handoffs, and repository engineering workflows.",
+      "skill_count": 15
+    },
+    {
+      "name": "code-quality-testing",
+      "description": "Testing, debugging, reviews, merge conflict resolution, refactoring, pre-commit setup, Git guardrails, and code quality workflows.",
+      "skill_count": 16
+    },
+    {
+      "name": "product-planning-issues",
+      "description": "PRDs, issue creation, triage, QA sessions, decision mapping, refactor planning, and product/work planning flows.",
+      "skill_count": 10
+    },
+    {
+      "name": "knowledge-learning-writing",
+      "description": "Teaching, learning records, Obsidian vault workflows, ubiquitous language, article structure, and writing exploration/shaping skills.",
+      "skill_count": 13
+    },
+    {
+      "name": "automation-integrations-tools",
+      "description": "Setup utilities, external tool integrations, upload workflows, package setup helpers, and operational automation skills.",
+      "skill_count": 3
+    },
+    {
+      "name": "skill-authoring-meta",
+      "description": "Skills about writing, routing, auditing, organizing, or maintaining skill systems and meta-skill repositories.",
+      "skill_count": 13
+    }
+  ],
+  "skills": [
+    {
+      "original_path": ".system/imagegen",
+      "original_skill_file": ".system/imagegen/SKILL.md",
+      "original_name": "imagegen",
+      "purpose": "Generate or edit raster images when the task benefits from AI-created bitmap visuals such as photos, illustrations, textures, sprites, mockups, or transparent-background cutouts. Use when Codex should create a brand-new image, transform an existing image, or derive visual variants from references, and the output should be a bitmap asset rather than repo-native code or vector. Do not use when the task is better handled by editing existing SVG/vector/code-native assets, extending an established icon or logo system, or building the visual directly in HTML/CSS/canvas.",
+      "related_files": [
+        ".system/imagegen/LICENSE.txt",
+        ".system/imagegen/SKILL.md",
+        ".system/imagegen/agents/openai.yaml",
+        ".system/imagegen/assets/imagegen-small.svg",
+        ".system/imagegen/assets/imagegen.png",
+        ".system/imagegen/references/cli.md",
+        ".system/imagegen/references/codex-network.md",
+        ".system/imagegen/references/image-api.md",
+        ".system/imagegen/references/prompting.md",
+        ".system/imagegen/references/sample-prompts.md",
+        ".system/imagegen/scripts/image_gen.py",
+        ".system/imagegen/scripts/remove_chroma_key.py"
+      ],
+      "dependencies": [
+        "brand",
+        "design",
+        "implement",
+        "review"
+      ],
+      "category": "brand-content-creation",
+      "new_path": "organized-skills/brand-content-creation/.system/imagegen",
+      "new_skill_file": "organized-skills/brand-content-creation/.system/imagegen/SKILL.md"
+    },
+    {
+      "original_path": ".system/openai-docs",
+      "original_skill_file": ".system/openai-docs/SKILL.md",
+      "original_name": "openai-docs",
+      "purpose": "Use when the user asks how to build with OpenAI products or APIs, asks about Codex itself or choosing Codex surfaces, needs up-to-date official documentation with citations, help choosing the latest model for a use case, or model upgrade and prompt-upgrade guidance; use OpenAI docs MCP tools for non-Codex docs questions, use the Codex manual helper first for broad Codex self-knowledge, and restrict fallback browsing to official OpenAI domains.",
+      "related_files": [
+        ".system/openai-docs/LICENSE.txt",
+        ".system/openai-docs/SKILL.md",
+        ".system/openai-docs/agents/openai.yaml",
+        ".system/openai-docs/assets/openai-small.svg",
+        ".system/openai-docs/assets/openai.png",
+        ".system/openai-docs/references/latest-model.md",
+        ".system/openai-docs/references/prompting-guide.md",
+        ".system/openai-docs/references/upgrade-guide.md",
+        ".system/openai-docs/scripts/fetch-codex-manual.mjs",
+        ".system/openai-docs/scripts/resolve-latest-model-info.js"
+      ],
+      "dependencies": [
+        "design",
+        "implement",
+        "review"
+      ],
+      "category": "product-planning-issues",
+      "new_path": "organized-skills/product-planning-issues/.system/openai-docs",
+      "new_skill_file": "organized-skills/product-planning-issues/.system/openai-docs/SKILL.md"
+    },
+    {
+      "original_path": ".system/plugin-creator",
+      "original_skill_file": ".system/plugin-creator/SKILL.md",
+      "original_name": "plugin-creator",
+      "purpose": "Create and scaffold plugin directories for Codex with a required `.codex-plugin/plugin.json`, optional plugin folders/files, valid manifest defaults, and personal-marketplace entries by default. Use when Codex needs to create a new personal plugin, add optional plugin structure, generate or update marketplace entries for plugin ordering and availability metadata, or update an existing local plugin during development with the CLI-driven cachebuster and reinstall flow.",
+      "related_files": [
+        ".system/plugin-creator/SKILL.md",
+        ".system/plugin-creator/agents/openai.yaml",
+        ".system/plugin-creator/assets/plugin-creator-small.svg",
+        ".system/plugin-creator/assets/plugin-creator.png",
+        ".system/plugin-creator/references/installing-and-updating.md",
+        ".system/plugin-creator/references/plugin-json-spec.md",
+        ".system/plugin-creator/scripts/create_basic_plugin.py",
+        ".system/plugin-creator/scripts/read_marketplace_name.py",
+        ".system/plugin-creator/scripts/update_plugin_cachebuster.py",
+        ".system/plugin-creator/scripts/validate_plugin.py"
+      ],
+      "dependencies": [
+        "brand",
+        "handoff",
+        "skill-creator"
+      ],
+      "category": "automation-integrations-tools",
+      "new_path": "organized-skills/automation-integrations-tools/.system/plugin-creator",
+      "new_skill_file": "organized-skills/automation-integrations-tools/.system/plugin-creator/SKILL.md"
+    },
+    {
+      "original_path": ".system/skill-creator",
+      "original_skill_file": ".system/skill-creator/SKILL.md",
+      "original_name": "skill-creator",
+      "purpose": "Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends Codex's capabilities with specialized knowledge, workflows, or tool integrations.",
+      "related_files": [
+        ".system/skill-creator/license.txt",
+        ".system/skill-creator/SKILL.md",
+        ".system/skill-creator/agents/openai.yaml",
+        ".system/skill-creator/assets/skill-creator-small.svg",
+        ".system/skill-creator/assets/skill-creator.png",
+        ".system/skill-creator/references/openai_yaml.md",
+        ".system/skill-creator/scripts/generate_openai_yaml.py",
+        ".system/skill-creator/scripts/init_skill.py",
+        ".system/skill-creator/scripts/quick_validate.py"
+      ],
+      "dependencies": [
+        "brand",
+        "design",
+        "implement",
+        "review",
+        "slides"
+      ],
+      "category": "knowledge-learning-writing",
+      "new_path": "organized-skills/knowledge-learning-writing/.system/skill-creator",
+      "new_skill_file": "organized-skills/knowledge-learning-writing/.system/skill-creator/SKILL.md"
+    },
+    {
+      "original_path": ".system/skill-installer",
+      "original_skill_file": ".system/skill-installer/SKILL.md",
+      "original_name": "skill-installer",
+      "purpose": "Install Codex skills into $CODEX_HOME/skills from a curated list or a GitHub repo path. Use when a user asks to list installable skills, install a curated skill, or install a skill from another repo (including private repos).",
+      "related_files": [
+        ".system/skill-installer/LICENSE.txt",
+        ".system/skill-installer/SKILL.md",
+        ".system/skill-installer/agents/openai.yaml",
+        ".system/skill-installer/assets/skill-installer-small.svg",
+        ".system/skill-installer/assets/skill-installer.png",
+        ".system/skill-installer/scripts/github_utils.py",
+        ".system/skill-installer/scripts/install-skill-from-github.py",
+        ".system/skill-installer/scripts/list-skills.py"
+      ],
+      "dependencies": [],
+      "category": "automation-integrations-tools",
+      "new_path": "organized-skills/automation-integrations-tools/.system/skill-installer",
+      "new_skill_file": "organized-skills/automation-integrations-tools/.system/skill-installer/SKILL.md"
+    },
+    {
+      "original_path": "01-frontend-design",
+      "original_skill_file": "01-frontend-design/SKILL.md",
+      "original_name": "frontend-design",
+      "purpose": "Create distinctive, production-grade frontend interfaces with high design quality. Use this skill when the user asks to build web components, pages, or applications. Generates creative, polished code that avoids generic AI aesthetics.",
+      "related_files": [
+        "01-frontend-design/SKILL.md"
+      ],
+      "dependencies": [
+        "azerbaijan-website-build",
+        "brand",
+        "design",
+        "design-system",
+        "design-system-generator",
+        "implement",
+        "local-business-rebuild",
+        "website-rebuild"
+      ],
+      "category": "frontend-ui-design",
+      "new_path": "organized-skills/frontend-ui-design/01-frontend-design",
+      "new_skill_file": "organized-skills/frontend-ui-design/01-frontend-design/SKILL.md"
+    },
+    {
+      "original_path": "02-responsive-design",
+      "original_skill_file": "02-responsive-design/SKILL.md",
+      "original_name": "responsive-design",
+      "purpose": "Responsive web design sub-skill. Provides mobile-first layout patterns,",
+      "related_files": [
+        "02-responsive-design/SKILL.md"
+      ],
+      "dependencies": [
+        "design",
+        "frontend-design",
+        "implement",
+        "local-business-rebuild",
+        "qa",
+        "review",
+        "website-rebuild"
+      ],
+      "category": "responsive-mobile-navigation",
+      "new_path": "organized-skills/responsive-mobile-navigation/02-responsive-design",
+      "new_skill_file": "organized-skills/responsive-mobile-navigation/02-responsive-design/SKILL.md"
+    },
+    {
+      "original_path": "03-web-design-guidelines",
+      "original_skill_file": "03-web-design-guidelines/SKILL.md",
+      "original_name": "web-design-guidelines",
+      "purpose": "Review UI code for Web Interface Guidelines compliance. Use when asked to \"review my UI\", \"check accessibility\", \"audit design\", \"review UX\", or \"check my site against best practices\".",
+      "related_files": [
+        "03-web-design-guidelines/SKILL.md"
+      ],
+      "dependencies": [
+        "design",
+        "review"
+      ],
+      "category": "frontend-ui-design",
+      "new_path": "organized-skills/frontend-ui-design/03-web-design-guidelines",
+      "new_skill_file": "organized-skills/frontend-ui-design/03-web-design-guidelines/SKILL.md"
+    },
+    {
+      "original_path": "04-theme-factory",
+      "original_skill_file": "04-theme-factory/SKILL.md",
+      "original_name": "theme-factory",
+      "purpose": "Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can apply to any artifact that has been creating, or can generate a new theme on-the-fly.",
+      "related_files": [
+        "04-theme-factory/SKILL.md",
+        "04-theme-factory/design-md/arctic-frost.md",
+        "04-theme-factory/design-md/botanical-garden.md",
+        "04-theme-factory/design-md/desert-rose.md",
+        "04-theme-factory/design-md/forest-canopy.md",
+        "04-theme-factory/design-md/golden-hour.md",
+        "04-theme-factory/design-md/midnight-galaxy.md",
+        "04-theme-factory/design-md/modern-minimalist.md",
+        "04-theme-factory/design-md/ocean-depths.md",
+        "04-theme-factory/design-md/sunset-boulevard.md",
+        "04-theme-factory/design-md/tech-innovation.md",
+        "04-theme-factory/themes/arctic-frost.md",
+        "04-theme-factory/themes/botanical-garden.md",
+        "04-theme-factory/themes/desert-rose.md",
+        "04-theme-factory/themes/forest-canopy.md",
+        "04-theme-factory/themes/golden-hour.md",
+        "04-theme-factory/themes/midnight-galaxy.md",
+        "04-theme-factory/themes/modern-minimalist.md",
+        "04-theme-factory/themes/ocean-depths.md",
+        "04-theme-factory/themes/sunset-boulevard.md",
+        "04-theme-factory/themes/tech-innovation.md"
+      ],
+      "dependencies": [
+        "azerbaijan-website-build",
+        "design",
+        "local-business-rebuild",
+        "review",
+        "slides",
+        "website-rebuild"
+      ],
+      "category": "frontend-ui-design",
+      "new_path": "organized-skills/frontend-ui-design/04-theme-factory",
+      "new_skill_file": "organized-skills/frontend-ui-design/04-theme-factory/SKILL.md"
+    },
+    {
+      "original_path": "05-website-rebuild",
+      "original_skill_file": "05-website-rebuild/SKILL.md",
+      "original_name": "website-rebuild",
+      "purpose": "Full website rebuild agent. Takes an existing website URL and rebuilds it from",
+      "related_files": [
+        "05-website-rebuild/SKILL.md",
+        "05-website-rebuild/references/accessibility-spec.md",
+        "05-website-rebuild/references/design-rules.md",
+        "05-website-rebuild/references/nano-banana.md",
+        "05-website-rebuild/references/phase-details.md",
+        "05-website-rebuild/scripts/contrast-check.js"
+      ],
+      "dependencies": [
+        "brand",
+        "design",
+        "design-system",
+        "design-system-generator",
+        "frontend-design",
+        "implement",
+        "qa",
+        "review",
+        "web-design-guidelines"
+      ],
+      "category": "website-business-builds",
+      "new_path": "organized-skills/website-business-builds/05-website-rebuild",
+      "new_skill_file": "organized-skills/website-business-builds/05-website-rebuild/SKILL.md"
+    },
+    {
+      "original_path": "06-local-business-rebuild",
+      "original_skill_file": "06-local-business-rebuild/SKILL.md",
+      "original_name": "local-business-rebuild",
+      "purpose": "Build a stunning new website for a local business prospect. Adapted from the",
+      "related_files": [
+        "06-local-business-rebuild/SKILL.md",
+        "06-local-business-rebuild/references/accessibility-spec.md",
+        "06-local-business-rebuild/references/design-rules.md"
+      ],
+      "dependencies": [
+        "brand",
+        "design",
+        "design-system",
+        "design-system-generator",
+        "implement",
+        "qa",
+        "review",
+        "website-rebuild"
+      ],
+      "category": "website-business-builds",
+      "new_path": "organized-skills/website-business-builds/06-local-business-rebuild",
+      "new_skill_file": "organized-skills/website-business-builds/06-local-business-rebuild/SKILL.md"
+    },
+    {
+      "original_path": "07-azerbaijan-website-build",
+      "original_skill_file": "07-azerbaijan-website-build/SKILL.md",
+      "original_name": "azerbaijan-website-build",
+      "purpose": "Build premium tri-lingual websites from scratch for Azerbaijani businesses. Handles data gathering (website scrape, social media, or interview), brand development, and full Astro + Tailwind build with AZ/RU/EN language support.",
+      "related_files": [
+        "07-azerbaijan-website-build/SKILL.md",
+        "07-azerbaijan-website-build/references/accessibility-spec.md",
+        "07-azerbaijan-website-build/references/azerbaijani-design-guide.md",
+        "07-azerbaijan-website-build/references/design-rules.md",
+        "07-azerbaijan-website-build/references/i18n-spec.md",
+        "07-azerbaijan-website-build/references/interview-questionnaire.md",
+        "07-azerbaijan-website-build/references/nano-banana-logo.md",
+        "07-azerbaijan-website-build/scripts/contrast-check.js"
+      ],
+      "dependencies": [
+        "brand",
+        "design",
+        "design-system",
+        "design-system-generator",
+        "implement",
+        "qa",
+        "review"
+      ],
+      "category": "website-business-builds",
+      "new_path": "organized-skills/website-business-builds/07-azerbaijan-website-build",
+      "new_skill_file": "organized-skills/website-business-builds/07-azerbaijan-website-build/SKILL.md"
+    },
+    {
+      "original_path": "08-design-system-generator",
+      "original_skill_file": "08-design-system-generator/SKILL.md",
+      "original_name": "design-system-generator",
+      "purpose": "Generate a structured DESIGN.md file for any business or project. Produces a machine-readable design system specification that build pipelines consume during code generation. Based on VoltAgent/awesome-design-md format.",
+      "related_files": [
+        "08-design-system-generator/SKILL.md"
+      ],
+      "dependencies": [
+        "03-web-design-guidelines",
+        "05-website-rebuild",
+        "azerbaijan-website-build",
+        "brand",
+        "design",
+        "design-system",
+        "implement",
+        "local-business-rebuild",
+        "web-design-guidelines",
+        "website-rebuild"
+      ],
+      "category": "frontend-ui-design",
+      "new_path": "organized-skills/frontend-ui-design/08-design-system-generator",
+      "new_skill_file": "organized-skills/frontend-ui-design/08-design-system-generator/SKILL.md"
+    },
+    {
+      "original_path": "ask-matt",
+      "original_skill_file": "ask-matt/SKILL.md",
+      "original_name": "ask-matt",
+      "purpose": "Ask which skill or flow fits your situation. A router over the user-invoked skills in this repo.",
+      "related_files": [
+        "ask-matt/SKILL.md"
+      ],
+      "dependencies": [
+        "design",
+        "grill-me",
+        "grill-with-docs",
+        "grilling",
+        "handoff",
+        "implement",
+        "improve-codebase-architecture",
+        "prototype",
+        "setup-matt-pocock-skills",
+        "teach",
+        "to-issues",
+        "to-prd",
+        "triage",
+        "writing-great-skills"
+      ],
+      "category": "skill-authoring-meta",
+      "new_path": "organized-skills/skill-authoring-meta/ask-matt",
+      "new_skill_file": "organized-skills/skill-authoring-meta/ask-matt/SKILL.md"
+    },
+    {
+      "original_path": "banner-design",
+      "original_skill_file": "banner-design/SKILL.md",
+      "original_name": "banner-design",
+      "purpose": "Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with AI-generated visuals. Actions: design, create, generate banner. Platforms: Facebook, Twitter/X, LinkedIn, YouTube, Instagram, Google Display, website hero, print. Styles: minimalist, gradient, bold typography, photo-based, illustrated, geometric, retro, glassmorphism, 3D, neon, duotone, editorial, collage. Uses ui-ux-pro-max, frontend-design, ai-artist, ai-multimodal skills.",
+      "related_files": [
+        "banner-design/SKILL.md",
+        "banner-design/references/banner-sizes-and-styles.md"
+      ],
+      "dependencies": [
+        "brand",
+        "design",
+        "frontend-design",
+        "review",
+        "ui-ux-pro-max"
+      ],
+      "category": "brand-content-creation",
+      "new_path": "organized-skills/brand-content-creation/banner-design",
+      "new_skill_file": "organized-skills/brand-content-creation/banner-design/SKILL.md"
+    },
+    {
+      "original_path": "brand",
+      "original_skill_file": "brand/SKILL.md",
+      "original_name": "brand",
+      "purpose": "Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand compliance, style guides.",
+      "related_files": [
+        "brand/SKILL.md",
+        "brand/references/approval-checklist.md",
+        "brand/references/asset-organization.md",
+        "brand/references/brand-guideline-template.md",
+        "brand/references/color-palette-management.md",
+        "brand/references/consistency-checklist.md",
+        "brand/references/logo-usage-rules.md",
+        "brand/references/messaging-framework.md",
+        "brand/references/typography-specifications.md",
+        "brand/references/update.md",
+        "brand/references/visual-identity.md",
+        "brand/references/voice-framework.md",
+        "brand/scripts/extract-colors.cjs",
+        "brand/scripts/inject-brand-context.cjs",
+        "brand/scripts/sync-brand-to-tokens.cjs",
+        "brand/scripts/validate-asset.cjs",
+        "brand/templates/brand-guidelines-starter.md"
+      ],
+      "dependencies": [
+        "design",
+        "review"
+      ],
+      "category": "brand-content-creation",
+      "new_path": "organized-skills/brand-content-creation/brand",
+      "new_skill_file": "organized-skills/brand-content-creation/brand/SKILL.md"
+    },
+    {
+      "original_path": "claude-design-auditor-skill",
+      "original_skill_file": "claude-design-auditor-skill/SKILL.md",
+      "original_name": "design-auditor",
+      "purpose": "Audit designs against 19 rules across Figma files and code (HTML/CSS/React/Vue/Tailwind). Auto-detects framework and design system (MUI, Chakra, shadcn/ui, Ant Design, Radix, Bootstrap). Runs code superpowers across all 19 categories: aria, focus, contrast, tokens, responsive, motion, forms, navigation, spacing, states, microcopy, elevation, iconography/SVG. Flags color blindness risk. Audits dark patterns, ethical design, Nielsen's heuristics. Outputs before/after diffs, developer handoff reports, wireframe-to-spec. English and Korean. Triggers on: check my design, review my UI, audit my layout, is this accessible, design review, color contrast, WCAG, a11y, pixel perfect, Figma audit, CSS check, dark patterns, is this GDPR compliant, is this manipulative, is my form accessible, is my dark mode correct, wireframe to spec, heuristic review, Nielsen audit, usability heuristics, 디자인 검토, 접근성 확인, 색상 대비, 다크 패턴, 와이어프레임 스펙.",
+      "related_files": [
+        "claude-design-auditor-skill/README.md",
+        "claude-design-auditor-skill/README_KR.md",
+        "claude-design-auditor-skill/SKILL.md",
+        "claude-design-auditor-skill/references/animation.md",
+        "claude-design-auditor-skill/references/color.md",
+        "claude-design-auditor-skill/references/corner-radius.md",
+        "claude-design-auditor-skill/references/elevation.md",
+        "claude-design-auditor-skill/references/ethics.md",
+        "claude-design-auditor-skill/references/figma-mcp.md",
+        "claude-design-auditor-skill/references/heuristics.md",
+        "claude-design-auditor-skill/references/i18n.md",
+        "claude-design-auditor-skill/references/iconography.md",
+        "claude-design-auditor-skill/references/microcopy.md",
+        "claude-design-auditor-skill/references/navigation.md",
+        "claude-design-auditor-skill/references/spacing.md",
+        "claude-design-auditor-skill/references/states.md",
+        "claude-design-auditor-skill/references/tokens.md",
+        "claude-design-auditor-skill/references/typography.md"
+      ],
+      "dependencies": [
+        "brand",
+        "design",
+        "handoff",
+        "implement",
+        "review",
+        "teach"
+      ],
+      "category": "frontend-ui-design",
+      "new_path": "organized-skills/frontend-ui-design/claude-design-auditor-skill",
+      "new_skill_file": "organized-skills/frontend-ui-design/claude-design-auditor-skill/SKILL.md"
+    },
+    {
+      "original_path": "codebase-design",
+      "original_skill_file": "codebase-design/SKILL.md",
+      "original_name": "codebase-design",
+      "purpose": "Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when another skill needs the deep-module vocabulary.",
+      "related_files": [
+        "codebase-design/DEEPENING.md",
+        "codebase-design/DESIGN-IT-TWICE.md",
+        "codebase-design/SKILL.md"
+      ],
+      "dependencies": [
+        "design",
+        "implement"
+      ],
+      "category": "engineering-workflows",
+      "new_path": "organized-skills/engineering-workflows/codebase-design",
+      "new_skill_file": "organized-skills/engineering-workflows/codebase-design/SKILL.md"
+    },
+    {
+      "original_path": "contact-location-section",
+      "original_skill_file": "contact-location-section/SKILL.md",
+      "original_name": "contact-location-section",
+      "purpose": "No short description detected; original SKILL.md content is preserved.",
+      "related_files": [
+        "contact-location-section/SKILL.md"
+      ],
+      "dependencies": [],
+      "category": "website-business-builds",
+      "new_path": "organized-skills/website-business-builds/contact-location-section",
+      "new_skill_file": "organized-skills/website-business-builds/contact-location-section/SKILL.md"
+    },
+    {
+      "original_path": "decision-mapping",
+      "original_skill_file": "decision-mapping/SKILL.md",
+      "original_name": "decision-mapping",
+      "purpose": "Turn a loose idea into a sequenced map of investigation tickets, then drive them to resolution one at a time.",
+      "related_files": [
+        "decision-mapping/SKILL.md"
+      ],
+      "dependencies": [
+        "design",
+        "domain-modeling",
+        "grilling",
+        "implement",
+        "prototype",
+        "to-prd"
+      ],
+      "category": "product-planning-issues",
+      "new_path": "organized-skills/product-planning-issues/decision-mapping",
+      "new_skill_file": "organized-skills/product-planning-issues/decision-mapping/SKILL.md"
+    },
+    {
+      "original_path": "design-an-interface",
+      "original_skill_file": "design-an-interface/SKILL.md",
+      "original_name": "design-an-interface",
+      "purpose": "Generate multiple radically different interface designs for a module using parallel sub-agents. Use when user wants to design an API, explore interface options, compare module shapes, or mentions \"design it twice\".",
+      "related_files": [
+        "design-an-interface/SKILL.md"
+      ],
+      "dependencies": [
+        "design",
+        "implement"
+      ],
+      "category": "engineering-workflows",
+      "new_path": "organized-skills/engineering-workflows/design-an-interface",
+      "new_skill_file": "organized-skills/engineering-workflows/design-an-interface/SKILL.md"
+    },
+    {
+      "original_path": "design-system",
+      "original_skill_file": "design-system/SKILL.md",
+      "original_name": "design-system",
+      "purpose": "Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacing/typography scales, component specs, strategic slide creation. Use for design tokens, systematic design, brand-compliant presentations.",
+      "related_files": [
+        "design-system/SKILL.md",
+        "design-system/data/slide-backgrounds.csv",
+        "design-system/data/slide-charts.csv",
+        "design-system/data/slide-color-logic.csv",
+        "design-system/data/slide-copy.csv",
+        "design-system/data/slide-layout-logic.csv",
+        "design-system/data/slide-layouts.csv",
+        "design-system/data/slide-strategies.csv",
+        "design-system/data/slide-typography.csv",
+        "design-system/references/component-specs.md",
+        "design-system/references/component-tokens.md",
+        "design-system/references/primitive-tokens.md",
+        "design-system/references/semantic-tokens.md",
+        "design-system/references/states-and-variants.md",
+        "design-system/references/tailwind-integration.md",
+        "design-system/references/token-architecture.md",
+        "design-system/scripts/embed-tokens.cjs",
+        "design-system/scripts/fetch-background.py",
+        "design-system/scripts/generate-slide.py",
+        "design-system/scripts/generate-tokens.cjs",
+        "design-system/scripts/html-token-validator.py",
+        "design-system/scripts/search-slides.py",
+        "design-system/scripts/slide-token-validator.py",
+        "design-system/scripts/slide_search_core.py",
+        "design-system/scripts/validate-tokens.cjs",
+        "design-system/templates/design-tokens-starter.json"
+      ],
+      "dependencies": [
+        "brand",
+        "design",
+        "handoff",
+        "implement",
+        "slides",
+        "ui-styling"
+      ],
+      "category": "frontend-ui-design",
+      "new_path": "organized-skills/frontend-ui-design/design-system",
+      "new_skill_file": "organized-skills/frontend-ui-design/design-system/SKILL.md"
+    },
+    {
+      "original_path": "design",
+      "original_skill_file": "design/SKILL.md",
+      "original_name": "design",
+      "purpose": "Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.js), banner design (22 styles, social/ads/web/print), icon design (15 styles, SVG, Gemini 3.1 Pro), social photos (HTML→screenshot, multi-platform). Actions: design logo, create CIP, generate mockups, build slides, design banner, generate icon, create social photos, social media images, brand identity, design system. Platforms: Facebook, Twitter, LinkedIn, YouTube, Instagram, Pinterest, TikTok, Threads, Google Ads.",
+      "related_files": [
+        "design/SKILL.md",
+        "design/references/banner-sizes-and-styles.md",
+        "design/references/cip-deliverable-guide.md",
+        "design/references/cip-design.md",
+        "design/references/cip-prompt-engineering.md",
+        "design/references/cip-style-guide.md",
+        "design/references/design-routing.md",
+        "design/references/icon-design.md",
+        "design/references/logo-color-psychology.md",
+        "design/references/logo-design.md",
+        "design/references/logo-prompt-engineering.md",
+        "design/references/logo-style-guide.md",
+        "design/references/slides-copywriting-formulas.md",
+        "design/references/slides-create.md",
+        "design/references/slides-html-template.md",
+        "design/references/slides-layout-patterns.md",
+        "design/references/slides-strategies.md",
+        "design/references/slides.md",
+        "design/references/social-photos-design.md",
+        "design/scripts/cip/core.py",
+        "design/scripts/cip/generate.py",
+        "design/scripts/cip/render-html.py",
+        "design/scripts/cip/search.py",
+        "design/scripts/icon/generate.py",
+        "design/scripts/logo/core.py",
+        "design/scripts/logo/generate.py",
+        "design/scripts/logo/search.py",
+        "design/data/cip/deliverables.csv",
+        "design/data/cip/industries.csv",
+        "design/data/cip/mockup-contexts.csv",
+        "design/data/cip/styles.csv",
+        "design/data/icon/styles.csv",
+        "design/data/logo/colors.csv",
+        "design/data/logo/industries.csv",
+        "design/data/logo/styles.csv"
+      ],
+      "dependencies": [
+        "brand",
+        "design-system",
+        "frontend-design",
+        "implement",
+        "review",
+        "slides",
+        "ui-styling",
+        "ui-ux-pro-max"
+      ],
+      "category": "brand-content-creation",
+      "new_path": "organized-skills/brand-content-creation/design",
+      "new_skill_file": "organized-skills/brand-content-creation/design/SKILL.md"
+    },
+    {
+      "original_path": "diagnosing-bugs",
+      "original_skill_file": "diagnosing-bugs/SKILL.md",
+      "original_name": "diagnosing-bugs",
+      "purpose": "Diagnosis loop for hard bugs and performance regressions. Use when the user says \"diagnose\"/\"debug this\", or reports something broken/throwing/failing/slow.",
+      "related_files": [
+        "diagnosing-bugs/SKILL.md",
+        "diagnosing-bugs/scripts/hitl-loop.template.sh"
+      ],
+      "dependencies": [
+        "improve-codebase-architecture",
+        "prototype"
+      ],
+      "category": "code-quality-testing",
+      "new_path": "organized-skills/code-quality-testing/diagnosing-bugs",
+      "new_skill_file": "organized-skills/code-quality-testing/diagnosing-bugs/SKILL.md"
+    },
+    {
+      "original_path": "domain-modeling",
+      "original_skill_file": "domain-modeling/SKILL.md",
+      "original_name": "domain-modeling",
+      "purpose": "Build and sharpen a project's domain model. Use when the user wants to pin down domain terminology or a ubiquitous language, record an architectural decision, or when another skill needs to maintain the domain model.",
+      "related_files": [
+        "domain-modeling/ADR-FORMAT.md",
+        "domain-modeling/CONTEXT-FORMAT.md",
+        "domain-modeling/SKILL.md"
+      ],
+      "dependencies": [
+        "design",
+        "implement"
+      ],
+      "category": "engineering-workflows",
+      "new_path": "organized-skills/engineering-workflows/domain-modeling",
+      "new_skill_file": "organized-skills/engineering-workflows/domain-modeling/SKILL.md"
+    },
+    {
+      "original_path": "edit-article",
+      "original_skill_file": "edit-article/SKILL.md",
+      "original_name": "edit-article",
+      "purpose": "Edit and improve articles by restructuring sections, improving clarity, and tightening prose. Use when user wants to edit, revise, or improve an article draft.",
+      "related_files": [
+        "edit-article/SKILL.md"
+      ],
+      "dependencies": [],
+      "category": "brand-content-creation",
+      "new_path": "organized-skills/brand-content-creation/edit-article",
+      "new_skill_file": "organized-skills/brand-content-creation/edit-article/SKILL.md"
+    },
+    {
+      "original_path": "frontend-design",
+      "original_skill_file": "frontend-design/SKILL.md",
+      "original_name": "frontend-design",
+      "purpose": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+      "related_files": [
+        "frontend-design/LICENSE.txt",
+        "frontend-design/SKILL.md"
+      ],
+      "dependencies": [
+        "brand",
+        "design",
+        "review"
+      ],
+      "category": "frontend-ui-design",
+      "new_path": "organized-skills/frontend-ui-design/frontend-design",
+      "new_skill_file": "organized-skills/frontend-ui-design/frontend-design/SKILL.md"
+    },
+    {
+      "original_path": "git-guardrails-claude-code",
+      "original_skill_file": "git-guardrails-claude-code/SKILL.md",
+      "original_name": "git-guardrails-claude-code",
+      "purpose": "Set up Claude Code hooks to block dangerous git commands (push, reset --hard, clean, branch -D, etc.) before they execute. Use when user wants to prevent destructive git operations, add git safety hooks, or block git push/reset in Claude Code.",
+      "related_files": [
+        "git-guardrails-claude-code/SKILL.md",
+        "git-guardrails-claude-code/scripts/block-dangerous-git.sh"
+      ],
+      "dependencies": [],
+      "category": "code-quality-testing",
+      "new_path": "organized-skills/code-quality-testing/git-guardrails-claude-code",
+      "new_skill_file": "organized-skills/code-quality-testing/git-guardrails-claude-code/SKILL.md"
+    },
+    {
+      "original_path": "grill-me",
+      "original_skill_file": "grill-me/SKILL.md",
+      "original_name": "grill-me",
+      "purpose": "A relentless interview to sharpen a plan or design.",
+      "related_files": [
+        "grill-me/SKILL.md"
+      ],
+      "dependencies": [
+        "design",
+        "grilling"
+      ],
+      "category": "automation-integrations-tools",
+      "new_path": "organized-skills/automation-integrations-tools/grill-me",
+      "new_skill_file": "organized-skills/automation-integrations-tools/grill-me/SKILL.md"
+    },
+    {
+      "original_path": "grill-with-docs",
+      "original_skill_file": "grill-with-docs/SKILL.md",
+      "original_name": "grill-with-docs",
+      "purpose": "A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go.",
+      "related_files": [
+        "grill-with-docs/SKILL.md"
+      ],
+      "dependencies": [
+        "design",
+        "domain-modeling",
+        "grilling"
+      ],
+      "category": "knowledge-learning-writing",
+      "new_path": "organized-skills/knowledge-learning-writing/grill-with-docs",
+      "new_skill_file": "organized-skills/knowledge-learning-writing/grill-with-docs/SKILL.md"
+    },
+    {
+      "original_path": "grilling",
+      "original_skill_file": "grilling/SKILL.md",
+      "original_name": "grilling",
+      "purpose": "Interview the user relentlessly about a plan or design. Use when the user wants to stress-test a plan before building, or uses any 'grill' trigger phrases.",
+      "related_files": [
+        "grilling/SKILL.md"
+      ],
+      "dependencies": [
+        "design"
+      ],
+      "category": "engineering-workflows",
+      "new_path": "organized-skills/engineering-workflows/grilling",
+      "new_skill_file": "organized-skills/engineering-workflows/grilling/SKILL.md"
+    },
+    {
+      "original_path": "handoff",
+      "original_skill_file": "handoff/SKILL.md",
+      "original_name": "handoff",
+      "purpose": "Compact the current conversation into a handoff document for another agent to pick up.",
+      "related_files": [
+        "handoff/SKILL.md"
+      ],
+      "dependencies": [],
+      "category": "product-planning-issues",
+      "new_path": "organized-skills/product-planning-issues/handoff",
+      "new_skill_file": "organized-skills/product-planning-issues/handoff/SKILL.md"
+    },
+    {
+      "original_path": "humanizer",
+      "original_skill_file": "humanizer/SKILL.md",
+      "original_name": "humanizer",
+      "purpose": "version: 2.8.0",
+      "related_files": [
+        "humanizer/AGENTS.md",
+        "humanizer/LICENSE",
+        "humanizer/README.md",
+        "humanizer/SKILL.md"
+      ],
+      "dependencies": [
+        "design",
+        "review"
+      ],
+      "category": "brand-content-creation",
+      "new_path": "organized-skills/brand-content-creation/humanizer",
+      "new_skill_file": "organized-skills/brand-content-creation/humanizer/SKILL.md"
+    },
+    {
+      "original_path": "implement",
+      "original_skill_file": "implement/SKILL.md",
+      "original_name": "implement",
+      "purpose": "Implement a piece of work based on a PRD or set of issues.",
+      "related_files": [
+        "implement/SKILL.md"
+      ],
+      "dependencies": [
+        "review",
+        "tdd"
+      ],
+      "category": "engineering-workflows",
+      "new_path": "organized-skills/engineering-workflows/implement",
+      "new_skill_file": "organized-skills/engineering-workflows/implement/SKILL.md"
+    },
+    {
+      "original_path": "improve-codebase-architecture",
+      "original_skill_file": "improve-codebase-architecture/SKILL.md",
+      "original_name": "improve-codebase-architecture",
+      "purpose": "Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.",
+      "related_files": [
+        "improve-codebase-architecture/HTML-REPORT.md",
+        "improve-codebase-architecture/SKILL.md"
+      ],
+      "dependencies": [
+        "codebase-design",
+        "design",
+        "domain-modeling",
+        "grilling",
+        "implement",
+        "review"
+      ],
+      "category": "engineering-workflows",
+      "new_path": "organized-skills/engineering-workflows/improve-codebase-architecture",
+      "new_skill_file": "organized-skills/engineering-workflows/improve-codebase-architecture/SKILL.md"
+    },
+    {
+      "original_path": "loop-me",
+      "original_skill_file": "loop-me/SKILL.md",
+      "original_name": "loop-me",
+      "purpose": "Grill me about specs for the workflows I want to build, within this workspace.",
+      "related_files": [
+        "loop-me/SKILL.md"
+      ],
+      "dependencies": [
+        "design",
+        "grilling",
+        "implement",
+        "review"
+      ],
+      "category": "product-planning-issues",
+      "new_path": "organized-skills/product-planning-issues/loop-me",
+      "new_skill_file": "organized-skills/product-planning-issues/loop-me/SKILL.md"
+    },
+    {
+      "original_path": "material-3",
+      "original_skill_file": "material-3/SKILL.md",
+      "original_name": "material-3",
+      "purpose": "Implement Google's Material Design 3 (Material You) UI system. Primary: Jetpack Compose",
+      "related_files": [
+        "material-3/SKILL.md",
+        "material-3/references/color-system.md",
+        "material-3/references/component-catalog.md",
+        "material-3/references/layout-and-responsive.md",
+        "material-3/references/navigation-patterns.md",
+        "material-3/references/theming-and-dynamic-color.md",
+        "material-3/references/typography-and-shape.md"
+      ],
+      "dependencies": [
+        "design",
+        "frontend-design",
+        "implement",
+        "review"
+      ],
+      "category": "frontend-ui-design",
+      "new_path": "organized-skills/frontend-ui-design/material-3",
+      "new_skill_file": "organized-skills/frontend-ui-design/material-3/SKILL.md"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/deprecated/design-an-interface",
+      "original_skill_file": "mattpocock-skills/skills/deprecated/design-an-interface/SKILL.md",
+      "original_name": "design-an-interface",
+      "purpose": "Generate multiple radically different interface designs for a module using parallel sub-agents. Use when user wants to design an API, explore interface options, compare module shapes, or mentions \"design it twice\".",
+      "related_files": [
+        "mattpocock-skills/skills/deprecated/design-an-interface/SKILL.md"
+      ],
+      "dependencies": [
+        "design",
+        "implement"
+      ],
+      "category": "engineering-workflows",
+      "new_path": "organized-skills/engineering-workflows/mattpocock-skills/skills/deprecated/design-an-interface",
+      "new_skill_file": "organized-skills/engineering-workflows/mattpocock-skills/skills/deprecated/design-an-interface/SKILL.md"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/deprecated/qa",
+      "original_skill_file": "mattpocock-skills/skills/deprecated/qa/SKILL.md",
+      "original_name": "qa",
+      "purpose": "Interactive QA session where user reports bugs or issues conversationally, and the agent files GitHub issues. Explores the codebase in the background for context and domain language. Use when user wants to report bugs, do QA, file issues conversationally, or mentions \"QA session\".",
+      "related_files": [
+        "mattpocock-skills/skills/deprecated/qa/SKILL.md"
+      ],
+      "dependencies": [
+        "implement",
+        "review"
+      ],
+      "category": "product-planning-issues",
+      "new_path": "organized-skills/product-planning-issues/mattpocock-skills/skills/deprecated/qa",
+      "new_skill_file": "organized-skills/product-planning-issues/mattpocock-skills/skills/deprecated/qa/SKILL.md"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/deprecated/request-refactor-plan",
+      "original_skill_file": "mattpocock-skills/skills/deprecated/request-refactor-plan/SKILL.md",
+      "original_name": "request-refactor-plan",
+      "purpose": "Create a detailed refactor plan with tiny commits via user interview, then file it as a GitHub issue. Use when user wants to plan a refactor, create a refactoring RFC, or break a refactor into safe incremental steps.",
+      "related_files": [
+        "mattpocock-skills/skills/deprecated/request-refactor-plan/SKILL.md"
+      ],
+      "dependencies": [
+        "implement"
+      ],
+      "category": "code-quality-testing",
+      "new_path": "organized-skills/code-quality-testing/mattpocock-skills/skills/deprecated/request-refactor-plan",
+      "new_skill_file": "organized-skills/code-quality-testing/mattpocock-skills/skills/deprecated/request-refactor-plan/SKILL.md"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/deprecated/ubiquitous-language",
+      "original_skill_file": "mattpocock-skills/skills/deprecated/ubiquitous-language/SKILL.md",
+      "original_name": "ubiquitous-language",
+      "purpose": "Extract a DDD-style ubiquitous language glossary from the current conversation, flagging ambiguities and proposing canonical terms. Saves to UBIQUITOUS_LANGUAGE.md. Use when user wants to define domain terms, build a glossary, harden terminology, create a ubiquitous language, or mentions \"domain model\" or \"DDD\".",
+      "related_files": [
+        "mattpocock-skills/skills/deprecated/ubiquitous-language/SKILL.md"
+      ],
+      "dependencies": [
+        "implement"
+      ],
+      "category": "knowledge-learning-writing",
+      "new_path": "organized-skills/knowledge-learning-writing/mattpocock-skills/skills/deprecated/ubiquitous-language",
+      "new_skill_file": "organized-skills/knowledge-learning-writing/mattpocock-skills/skills/deprecated/ubiquitous-language/SKILL.md"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/engineering/ask-matt",
+      "original_skill_file": "mattpocock-skills/skills/engineering/ask-matt/SKILL.md",
+      "original_name": "ask-matt",
+      "purpose": "Ask which skill or flow fits your situation. A router over the user-invoked skills in this repo.",
+      "related_files": [
+        "mattpocock-skills/skills/engineering/ask-matt/SKILL.md"
+      ],
+      "dependencies": [
+        "design",
+        "grill-me",
+        "grill-with-docs",
+        "grilling",
+        "handoff",
+        "implement",
+        "improve-codebase-architecture",
+        "prototype",
+        "setup-matt-pocock-skills",
+        "teach",
+        "to-issues",
+        "to-prd",
+        "triage",
+        "writing-great-skills"
+      ],
+      "category": "skill-authoring-meta",
+      "new_path": "organized-skills/skill-authoring-meta/mattpocock-skills/skills/engineering/ask-matt",
+      "new_skill_file": "organized-skills/skill-authoring-meta/mattpocock-skills/skills/engineering/ask-matt/SKILL.md"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/engineering/codebase-design",
+      "original_skill_file": "mattpocock-skills/skills/engineering/codebase-design/SKILL.md",
+      "original_name": "codebase-design",
+      "purpose": "Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when another skill needs the deep-module vocabulary.",
+      "related_files": [
+        "mattpocock-skills/skills/engineering/codebase-design/DEEPENING.md",
+        "mattpocock-skills/skills/engineering/codebase-design/DESIGN-IT-TWICE.md",
+        "mattpocock-skills/skills/engineering/codebase-design/SKILL.md"
+      ],
+      "dependencies": [
+        "design",
+        "implement"
+      ],
+      "category": "engineering-workflows",
+      "new_path": "organized-skills/engineering-workflows/mattpocock-skills/skills/engineering/codebase-design",
+      "new_skill_file": "organized-skills/engineering-workflows/mattpocock-skills/skills/engineering/codebase-design/SKILL.md"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/engineering/diagnosing-bugs",
+      "original_skill_file": "mattpocock-skills/skills/engineering/diagnosing-bugs/SKILL.md",
+      "original_name": "diagnosing-bugs",
+      "purpose": "Diagnosis loop for hard bugs and performance regressions. Use when the user says \"diagnose\"/\"debug this\", or reports something broken/throwing/failing/slow.",
+      "related_files": [
+        "mattpocock-skills/skills/engineering/diagnosing-bugs/SKILL.md",
+        "mattpocock-skills/skills/engineering/diagnosing-bugs/scripts/hitl-loop.template.sh"
+      ],
+      "dependencies": [
+        "improve-codebase-architecture",
+        "prototype"
+      ],
+      "category": "code-quality-testing",
+      "new_path": "organized-skills/code-quality-testing/mattpocock-skills/skills/engineering/diagnosing-bugs",
+      "new_skill_file": "organized-skills/code-quality-testing/mattpocock-skills/skills/engineering/diagnosing-bugs/SKILL.md"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/engineering/domain-modeling",
+      "original_skill_file": "mattpocock-skills/skills/engineering/domain-modeling/SKILL.md",
+      "original_name": "domain-modeling",
+      "purpose": "Build and sharpen a project's domain model. Use when the user wants to pin down domain terminology or a ubiquitous language, record an architectural decision, or when another skill needs to maintain the domain model.",
+      "related_files": [
+        "mattpocock-skills/skills/engineering/domain-modeling/ADR-FORMAT.md",
+        "mattpocock-skills/skills/engineering/domain-modeling/CONTEXT-FORMAT.md",
+        "mattpocock-skills/skills/engineering/domain-modeling/SKILL.md"
+      ],
+      "dependencies": [
+        "design",
+        "implement"
+      ],
+      "category": "engineering-workflows",
+      "new_path": "organized-skills/engineering-workflows/mattpocock-skills/skills/engineering/domain-modeling",
+      "new_skill_file": "organized-skills/engineering-workflows/mattpocock-skills/skills/engineering/domain-modeling/SKILL.md"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/engineering/grill-with-docs",
+      "original_skill_file": "mattpocock-skills/skills/engineering/grill-with-docs/SKILL.md",
+      "original_name": "grill-with-docs",
+      "purpose": "A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go.",
+      "related_files": [
+        "mattpocock-skills/skills/engineering/grill-with-docs/SKILL.md"
+      ],
+      "dependencies": [
+        "design",
+        "domain-modeling",
+        "grilling"
+      ],
+      "category": "skill-authoring-meta",
+      "new_path": "organized-skills/skill-authoring-meta/mattpocock-skills/skills/engineering/grill-with-docs",
+      "new_skill_file": "organized-skills/skill-authoring-meta/mattpocock-skills/skills/engineering/grill-with-docs/SKILL.md"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/engineering/implement",
+      "original_skill_file": "mattpocock-skills/skills/engineering/implement/SKILL.md",
+      "original_name": "implement",
+      "purpose": "Implement a piece of work based on a PRD or set of issues.",
+      "related_files": [
+        "mattpocock-skills/skills/engineering/implement/SKILL.md"
+      ],
+      "dependencies": [
+        "review",
+        "tdd"
+      ],
+      "category": "engineering-workflows",
+      "new_path": "organized-skills/engineering-workflows/mattpocock-skills/skills/engineering/implement",
+      "new_skill_file": "organized-skills/engineering-workflows/mattpocock-skills/skills/engineering/implement/SKILL.md"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/engineering/improve-codebase-architecture",
+      "original_skill_file": "mattpocock-skills/skills/engineering/improve-codebase-architecture/SKILL.md",
+      "original_name": "improve-codebase-architecture",
+      "purpose": "Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.",
+      "related_files": [
+        "mattpocock-skills/skills/engineering/improve-codebase-architecture/HTML-REPORT.md",
+        "mattpocock-skills/skills/engineering/improve-codebase-architecture/SKILL.md"
+      ],
+      "dependencies": [
+        "codebase-design",
+        "design",
+        "domain-modeling",
+        "grilling",
+        "implement",
+        "review"
+      ],
+      "category": "engineering-workflows",
+      "new_path": "organized-skills/engineering-workflows/mattpocock-skills/skills/engineering/improve-codebase-architecture",
+      "new_skill_file": "organized-skills/engineering-workflows/mattpocock-skills/skills/engineering/improve-codebase-architecture/SKILL.md"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/engineering/prototype",
+      "original_skill_file": "mattpocock-skills/skills/engineering/prototype/SKILL.md",
+      "original_name": "prototype",
+      "purpose": "Build a throwaway prototype to flesh out a design — a runnable terminal app for state/business-logic questions, or several radically different UI variations toggleable from one route.",
+      "related_files": [
+        "mattpocock-skills/skills/engineering/prototype/LOGIC.md",
+        "mattpocock-skills/skills/engineering/prototype/SKILL.md",
+        "mattpocock-skills/skills/engineering/prototype/UI.md"
+      ],
+      "dependencies": [
+        "design"
+      ],
+      "category": "engineering-workflows",
+      "new_path": "organized-skills/engineering-workflows/mattpocock-skills/skills/engineering/prototype",
+      "new_skill_file": "organized-skills/engineering-workflows/mattpocock-skills/skills/engineering/prototype/SKILL.md"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/engineering/resolving-merge-conflicts",
+      "original_skill_file": "mattpocock-skills/skills/engineering/resolving-merge-conflicts/SKILL.md",
+      "original_name": "resolving-merge-conflicts",
+      "purpose": "Use when you need to resolve an in-progress git merge/rebase conflict.",
+      "related_files": [
+        "mattpocock-skills/skills/engineering/resolving-merge-conflicts/SKILL.md"
+      ],
+      "dependencies": [],
+      "category": "code-quality-testing",
+      "new_path": "organized-skills/code-quality-testing/mattpocock-skills/skills/engineering/resolving-merge-conflicts",
+      "new_skill_file": "organized-skills/code-quality-testing/mattpocock-skills/skills/engineering/resolving-merge-conflicts/SKILL.md"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/engineering/setup-matt-pocock-skills",
+      "original_skill_file": "mattpocock-skills/skills/engineering/setup-matt-pocock-skills/SKILL.md",
+      "original_name": "setup-matt-pocock-skills",
+      "purpose": "Configure this repo for the engineering skills — set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills.",
+      "related_files": [
+        "mattpocock-skills/skills/engineering/setup-matt-pocock-skills/domain.md",
+        "mattpocock-skills/skills/engineering/setup-matt-pocock-skills/issue-tracker-github.md",
+        "mattpocock-skills/skills/engineering/setup-matt-pocock-skills/issue-tracker-gitlab.md",
+        "mattpocock-skills/skills/engineering/setup-matt-pocock-skills/issue-tracker-local.md",
+        "mattpocock-skills/skills/engineering/setup-matt-pocock-skills/SKILL.md",
+        "mattpocock-skills/skills/engineering/setup-matt-pocock-skills/triage-labels.md"
+      ],
+      "dependencies": [
+        "design",
+        "diagnosing-bugs",
+        "implement",
+        "improve-codebase-architecture",
+        "qa",
+        "tdd",
+        "to-issues",
+        "to-prd",
+        "triage"
+      ],
+      "category": "skill-authoring-meta",
+      "new_path": "organized-skills/skill-authoring-meta/mattpocock-skills/skills/engineering/setup-matt-pocock-skills",
+      "new_skill_file": "organized-skills/skill-authoring-meta/mattpocock-skills/skills/engineering/setup-matt-pocock-skills/SKILL.md"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/engineering/tdd",
+      "original_skill_file": "mattpocock-skills/skills/engineering/tdd/SKILL.md",
+      "original_name": "tdd",
+      "purpose": "Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions \"red-green-refactor\", or wants integration tests.",
+      "related_files": [
+        "mattpocock-skills/skills/engineering/tdd/mocking.md",
+        "mattpocock-skills/skills/engineering/tdd/refactoring.md",
+        "mattpocock-skills/skills/engineering/tdd/SKILL.md",
+        "mattpocock-skills/skills/engineering/tdd/tests.md"
+      ],
+      "dependencies": [
+        "codebase-design",
+        "design",
+        "implement"
+      ],
+      "category": "code-quality-testing",
+      "new_path": "organized-skills/code-quality-testing/mattpocock-skills/skills/engineering/tdd",
+      "new_skill_file": "organized-skills/code-quality-testing/mattpocock-skills/skills/engineering/tdd/SKILL.md"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/engineering/to-issues",
+      "original_skill_file": "mattpocock-skills/skills/engineering/to-issues/SKILL.md",
+      "original_name": "to-issues",
+      "purpose": "Break a plan, spec, or PRD into independently-grabbable issues on the project issue tracker using tracer-bullet vertical slices.",
+      "related_files": [
+        "mattpocock-skills/skills/engineering/to-issues/SKILL.md"
+      ],
+      "dependencies": [
+        "implement",
+        "prototype",
+        "setup-matt-pocock-skills",
+        "triage"
+      ],
+      "category": "product-planning-issues",
+      "new_path": "organized-skills/product-planning-issues/mattpocock-skills/skills/engineering/to-issues",
+      "new_skill_file": "organized-skills/product-planning-issues/mattpocock-skills/skills/engineering/to-issues/SKILL.md"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/engineering/to-prd",
+      "original_skill_file": "mattpocock-skills/skills/engineering/to-prd/SKILL.md",
+      "original_name": "to-prd",
+      "purpose": "Turn the current conversation into a PRD and publish it to the project issue tracker — no interview, just synthesis of what you've already discussed.",
+      "related_files": [
+        "mattpocock-skills/skills/engineering/to-prd/SKILL.md"
+      ],
+      "dependencies": [
+        "implement",
+        "prototype",
+        "setup-matt-pocock-skills",
+        "triage"
+      ],
+      "category": "product-planning-issues",
+      "new_path": "organized-skills/product-planning-issues/mattpocock-skills/skills/engineering/to-prd",
+      "new_skill_file": "organized-skills/product-planning-issues/mattpocock-skills/skills/engineering/to-prd/SKILL.md"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/engineering/triage",
+      "original_skill_file": "mattpocock-skills/skills/engineering/triage/SKILL.md",
+      "original_name": "triage",
+      "purpose": "Move issues and external PRs through a state machine of triage roles — categorise, verify, grill if needed, and write agent-ready briefs.",
+      "related_files": [
+        "mattpocock-skills/skills/engineering/triage/AGENT-BRIEF.md",
+        "mattpocock-skills/skills/engineering/triage/OUT-OF-SCOPE.md",
+        "mattpocock-skills/skills/engineering/triage/SKILL.md"
+      ],
+      "dependencies": [
+        "design",
+        "domain-modeling",
+        "grilling",
+        "implement",
+        "setup-matt-pocock-skills"
+      ],
+      "category": "product-planning-issues",
+      "new_path": "organized-skills/product-planning-issues/mattpocock-skills/skills/engineering/triage",
+      "new_skill_file": "organized-skills/product-planning-issues/mattpocock-skills/skills/engineering/triage/SKILL.md"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/in-progress/decision-mapping",
+      "original_skill_file": "mattpocock-skills/skills/in-progress/decision-mapping/SKILL.md",
+      "original_name": "decision-mapping",
+      "purpose": "Turn a loose idea into a sequenced map of investigation tickets, then drive them to resolution one at a time.",
+      "related_files": [
+        "mattpocock-skills/skills/in-progress/decision-mapping/SKILL.md"
+      ],
+      "dependencies": [
+        "design",
+        "domain-modeling",
+        "grilling",
+        "implement",
+        "prototype",
+        "to-prd"
+      ],
+      "category": "product-planning-issues",
+      "new_path": "organized-skills/product-planning-issues/mattpocock-skills/skills/in-progress/decision-mapping",
+      "new_skill_file": "organized-skills/product-planning-issues/mattpocock-skills/skills/in-progress/decision-mapping/SKILL.md"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/in-progress/loop-me",
+      "original_skill_file": "mattpocock-skills/skills/in-progress/loop-me/SKILL.md",
+      "original_name": "loop-me",
+      "purpose": "Grill me about specs for the workflows I want to build, within this workspace.",
+      "related_files": [
+        "mattpocock-skills/skills/in-progress/loop-me/SKILL.md"
+      ],
+      "dependencies": [
+        "design",
+        "grilling",
+        "implement",
+        "review"
+      ],
+      "category": "skill-authoring-meta",
+      "new_path": "organized-skills/skill-authoring-meta/mattpocock-skills/skills/in-progress/loop-me",
+      "new_skill_file": "organized-skills/skill-authoring-meta/mattpocock-skills/skills/in-progress/loop-me/SKILL.md"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/in-progress/review",
+      "original_skill_file": "mattpocock-skills/skills/in-progress/review/SKILL.md",
+      "original_name": "review",
+      "purpose": "Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes — Standards (does the code follow this repo's documented coding standards?) and Spec (does the code match what the originating issue/PRD asked for?). Runs both reviews in parallel sub-agents and reports them side by side. Use when the user wants to review a branch, a PR, work-in-progress changes, or asks to \"review since X\".",
+      "related_files": [
+        "mattpocock-skills/skills/in-progress/review/SKILL.md"
+      ],
+      "dependencies": [
+        "implement",
+        "setup-matt-pocock-skills"
+      ],
+      "category": "code-quality-testing",
+      "new_path": "organized-skills/code-quality-testing/mattpocock-skills/skills/in-progress/review",
+      "new_skill_file": "organized-skills/code-quality-testing/mattpocock-skills/skills/in-progress/review/SKILL.md"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/in-progress/writing-beats",
+      "original_skill_file": "mattpocock-skills/skills/in-progress/writing-beats/SKILL.md",
+      "original_name": "writing-beats",
+      "purpose": "Writing, exploit — assemble raw material into a journey of beats, grounding each term before a beat leans on it.",
+      "related_files": [
+        "mattpocock-skills/skills/in-progress/writing-beats/SKILL.md"
+      ],
+      "dependencies": [
+        "review"
+      ],
+      "category": "knowledge-learning-writing",
+      "new_path": "organized-skills/knowledge-learning-writing/mattpocock-skills/skills/in-progress/writing-beats",
+      "new_skill_file": "organized-skills/knowledge-learning-writing/mattpocock-skills/skills/in-progress/writing-beats/SKILL.md"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/in-progress/writing-fragments",
+      "original_skill_file": "mattpocock-skills/skills/in-progress/writing-fragments/SKILL.md",
+      "original_name": "writing-fragments",
+      "purpose": "Writing, explore — mine raw fragments, no structure yet.",
+      "related_files": [
+        "mattpocock-skills/skills/in-progress/writing-fragments/SKILL.md"
+      ],
+      "dependencies": [
+        "grilling"
+      ],
+      "category": "knowledge-learning-writing",
+      "new_path": "organized-skills/knowledge-learning-writing/mattpocock-skills/skills/in-progress/writing-fragments",
+      "new_skill_file": "organized-skills/knowledge-learning-writing/mattpocock-skills/skills/in-progress/writing-fragments/SKILL.md"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/in-progress/writing-shape",
+      "original_skill_file": "mattpocock-skills/skills/in-progress/writing-shape/SKILL.md",
+      "original_name": "writing-shape",
+      "purpose": "Writing, exploit — shape raw material into an article, paragraph by paragraph.",
+      "related_files": [
+        "mattpocock-skills/skills/in-progress/writing-shape/SKILL.md"
+      ],
+      "dependencies": [
+        "grilling"
+      ],
+      "category": "knowledge-learning-writing",
+      "new_path": "organized-skills/knowledge-learning-writing/mattpocock-skills/skills/in-progress/writing-shape",
+      "new_skill_file": "organized-skills/knowledge-learning-writing/mattpocock-skills/skills/in-progress/writing-shape/SKILL.md"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/misc/git-guardrails-claude-code",
+      "original_skill_file": "mattpocock-skills/skills/misc/git-guardrails-claude-code/SKILL.md",
+      "original_name": "git-guardrails-claude-code",
+      "purpose": "Set up Claude Code hooks to block dangerous git commands (push, reset --hard, clean, branch -D, etc.) before they execute. Use when user wants to prevent destructive git operations, add git safety hooks, or block git push/reset in Claude Code.",
+      "related_files": [
+        "mattpocock-skills/skills/misc/git-guardrails-claude-code/SKILL.md",
+        "mattpocock-skills/skills/misc/git-guardrails-claude-code/scripts/block-dangerous-git.sh"
+      ],
+      "dependencies": [],
+      "category": "code-quality-testing",
+      "new_path": "organized-skills/code-quality-testing/mattpocock-skills/skills/misc/git-guardrails-claude-code",
+      "new_skill_file": "organized-skills/code-quality-testing/mattpocock-skills/skills/misc/git-guardrails-claude-code/SKILL.md"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/misc/migrate-to-shoehorn",
+      "original_skill_file": "mattpocock-skills/skills/misc/migrate-to-shoehorn/SKILL.md",
+      "original_name": "migrate-to-shoehorn",
+      "purpose": "Migrate test files from `as` type assertions to @total-typescript/shoehorn. Use when user mentions shoehorn, wants to replace `as` in tests, or needs partial test data.",
+      "related_files": [
+        "mattpocock-skills/skills/misc/migrate-to-shoehorn/SKILL.md"
+      ],
+      "dependencies": [],
+      "category": "code-quality-testing",
+      "new_path": "organized-skills/code-quality-testing/mattpocock-skills/skills/misc/migrate-to-shoehorn",
+      "new_skill_file": "organized-skills/code-quality-testing/mattpocock-skills/skills/misc/migrate-to-shoehorn/SKILL.md"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/misc/scaffold-exercises",
+      "original_skill_file": "mattpocock-skills/skills/misc/scaffold-exercises/SKILL.md",
+      "original_name": "scaffold-exercises",
+      "purpose": "Create exercise directory structures with sections, problems, solutions, and explainers that pass linting. Use when user wants to scaffold exercises, create exercise stubs, or set up a new course section.",
+      "related_files": [
+        "mattpocock-skills/skills/misc/scaffold-exercises/SKILL.md"
+      ],
+      "dependencies": [
+        "implement"
+      ],
+      "category": "skill-authoring-meta",
+      "new_path": "organized-skills/skill-authoring-meta/mattpocock-skills/skills/misc/scaffold-exercises",
+      "new_skill_file": "organized-skills/skill-authoring-meta/mattpocock-skills/skills/misc/scaffold-exercises/SKILL.md"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/misc/setup-pre-commit",
+      "original_skill_file": "mattpocock-skills/skills/misc/setup-pre-commit/SKILL.md",
+      "original_name": "setup-pre-commit",
+      "purpose": "Set up Husky pre-commit hooks with lint-staged (Prettier), type checking, and tests in the current repo. Use when user wants to add pre-commit hooks, set up Husky, configure lint-staged, or add commit-time formatting/typechecking/testing.",
+      "related_files": [
+        "mattpocock-skills/skills/misc/setup-pre-commit/SKILL.md"
+      ],
+      "dependencies": [],
+      "category": "code-quality-testing",
+      "new_path": "organized-skills/code-quality-testing/mattpocock-skills/skills/misc/setup-pre-commit",
+      "new_skill_file": "organized-skills/code-quality-testing/mattpocock-skills/skills/misc/setup-pre-commit/SKILL.md"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/personal/edit-article",
+      "original_skill_file": "mattpocock-skills/skills/personal/edit-article/SKILL.md",
+      "original_name": "edit-article",
+      "purpose": "Edit and improve articles by restructuring sections, improving clarity, and tightening prose. Use when user wants to edit, revise, or improve an article draft.",
+      "related_files": [
+        "mattpocock-skills/skills/personal/edit-article/SKILL.md"
+      ],
+      "dependencies": [],
+      "category": "skill-authoring-meta",
+      "new_path": "organized-skills/skill-authoring-meta/mattpocock-skills/skills/personal/edit-article",
+      "new_skill_file": "organized-skills/skill-authoring-meta/mattpocock-skills/skills/personal/edit-article/SKILL.md"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/personal/obsidian-vault",
+      "original_skill_file": "mattpocock-skills/skills/personal/obsidian-vault/SKILL.md",
+      "original_name": "obsidian-vault",
+      "purpose": "Search, create, and manage notes in the Obsidian vault with wikilinks and index notes. Use when user wants to find, create, or organize notes in Obsidian.",
+      "related_files": [
+        "mattpocock-skills/skills/personal/obsidian-vault/SKILL.md"
+      ],
+      "dependencies": [],
+      "category": "knowledge-learning-writing",
+      "new_path": "organized-skills/knowledge-learning-writing/mattpocock-skills/skills/personal/obsidian-vault",
+      "new_skill_file": "organized-skills/knowledge-learning-writing/mattpocock-skills/skills/personal/obsidian-vault/SKILL.md"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/productivity/grill-me",
+      "original_skill_file": "mattpocock-skills/skills/productivity/grill-me/SKILL.md",
+      "original_name": "grill-me",
+      "purpose": "A relentless interview to sharpen a plan or design.",
+      "related_files": [
+        "mattpocock-skills/skills/productivity/grill-me/SKILL.md"
+      ],
+      "dependencies": [
+        "design",
+        "grilling"
+      ],
+      "category": "skill-authoring-meta",
+      "new_path": "organized-skills/skill-authoring-meta/mattpocock-skills/skills/productivity/grill-me",
+      "new_skill_file": "organized-skills/skill-authoring-meta/mattpocock-skills/skills/productivity/grill-me/SKILL.md"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/productivity/grilling",
+      "original_skill_file": "mattpocock-skills/skills/productivity/grilling/SKILL.md",
+      "original_name": "grilling",
+      "purpose": "Interview the user relentlessly about a plan or design. Use when the user wants to stress-test a plan before building, or uses any 'grill' trigger phrases.",
+      "related_files": [
+        "mattpocock-skills/skills/productivity/grilling/SKILL.md"
+      ],
+      "dependencies": [
+        "design"
+      ],
+      "category": "skill-authoring-meta",
+      "new_path": "organized-skills/skill-authoring-meta/mattpocock-skills/skills/productivity/grilling",
+      "new_skill_file": "organized-skills/skill-authoring-meta/mattpocock-skills/skills/productivity/grilling/SKILL.md"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/productivity/handoff",
+      "original_skill_file": "mattpocock-skills/skills/productivity/handoff/SKILL.md",
+      "original_name": "handoff",
+      "purpose": "Compact the current conversation into a handoff document for another agent to pick up.",
+      "related_files": [
+        "mattpocock-skills/skills/productivity/handoff/SKILL.md"
+      ],
+      "dependencies": [],
+      "category": "engineering-workflows",
+      "new_path": "organized-skills/engineering-workflows/mattpocock-skills/skills/productivity/handoff",
+      "new_skill_file": "organized-skills/engineering-workflows/mattpocock-skills/skills/productivity/handoff/SKILL.md"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/productivity/teach",
+      "original_skill_file": "mattpocock-skills/skills/productivity/teach/SKILL.md",
+      "original_name": "teach",
+      "purpose": "Teach the user a new skill or concept, within this workspace.",
+      "related_files": [
+        "mattpocock-skills/skills/productivity/teach/GLOSSARY-FORMAT.md",
+        "mattpocock-skills/skills/productivity/teach/LEARNING-RECORD-FORMAT.md",
+        "mattpocock-skills/skills/productivity/teach/MISSION-FORMAT.md",
+        "mattpocock-skills/skills/productivity/teach/RESOURCES-FORMAT.md",
+        "mattpocock-skills/skills/productivity/teach/SKILL.md"
+      ],
+      "dependencies": [
+        "design",
+        "review"
+      ],
+      "category": "knowledge-learning-writing",
+      "new_path": "organized-skills/knowledge-learning-writing/mattpocock-skills/skills/productivity/teach",
+      "new_skill_file": "organized-skills/knowledge-learning-writing/mattpocock-skills/skills/productivity/teach/SKILL.md"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/productivity/writing-great-skills",
+      "original_skill_file": "mattpocock-skills/skills/productivity/writing-great-skills/SKILL.md",
+      "original_name": "writing-great-skills",
+      "purpose": "Reference for writing and editing skills well — the vocabulary and principles that make a skill predictable.",
+      "related_files": [
+        "mattpocock-skills/skills/productivity/writing-great-skills/GLOSSARY.md",
+        "mattpocock-skills/skills/productivity/writing-great-skills/SKILL.md"
+      ],
+      "dependencies": [
+        "review",
+        "tdd"
+      ],
+      "category": "knowledge-learning-writing",
+      "new_path": "organized-skills/knowledge-learning-writing/mattpocock-skills/skills/productivity/writing-great-skills",
+      "new_skill_file": "organized-skills/knowledge-learning-writing/mattpocock-skills/skills/productivity/writing-great-skills/SKILL.md"
+    },
+    {
+      "original_path": "migrate-to-shoehorn",
+      "original_skill_file": "migrate-to-shoehorn/SKILL.md",
+      "original_name": "migrate-to-shoehorn",
+      "purpose": "Migrate test files from `as` type assertions to @total-typescript/shoehorn. Use when user mentions shoehorn, wants to replace `as` in tests, or needs partial test data.",
+      "related_files": [
+        "migrate-to-shoehorn/SKILL.md"
+      ],
+      "dependencies": [],
+      "category": "code-quality-testing",
+      "new_path": "organized-skills/code-quality-testing/migrate-to-shoehorn",
+      "new_skill_file": "organized-skills/code-quality-testing/migrate-to-shoehorn/SKILL.md"
+    },
+    {
+      "original_path": "mobile-bootstrap-offcanvas-navbar",
+      "original_skill_file": "mobile-bootstrap-offcanvas-navbar/SKILL.md",
+      "original_name": "mobile-bootstrap-offcanvas-navbar",
+      "purpose": "Use when building or fixing mobile-first navbar collapse, offcanvas drawers, ARIA-expanded sync, overflow handling, and Bootstrap-like responsive navigation.",
+      "related_files": [
+        "mobile-bootstrap-offcanvas-navbar/SKILL.md"
+      ],
+      "dependencies": [],
+      "category": "responsive-mobile-navigation",
+      "new_path": "organized-skills/responsive-mobile-navigation/mobile-bootstrap-offcanvas-navbar",
+      "new_skill_file": "organized-skills/responsive-mobile-navigation/mobile-bootstrap-offcanvas-navbar/SKILL.md"
+    },
+    {
+      "original_path": "mobile-hamburger-navigation",
+      "original_skill_file": "mobile-hamburger-navigation/SKILL.md",
+      "original_name": "mobile-hamburger-navigation",
+      "purpose": "Fail-safe guidance for mobile hamburger navigation in static HTML/CSS/Vanilla JS sites.",
+      "related_files": [
+        "mobile-hamburger-navigation/SKILL.md"
+      ],
+      "dependencies": [],
+      "category": "responsive-mobile-navigation",
+      "new_path": "organized-skills/responsive-mobile-navigation/mobile-hamburger-navigation",
+      "new_skill_file": "organized-skills/responsive-mobile-navigation/mobile-hamburger-navigation/SKILL.md"
+    },
+    {
+      "original_path": "mobile-headlessui-accessible-overlay",
+      "original_skill_file": "mobile-headlessui-accessible-overlay/SKILL.md",
+      "original_name": "mobile-headlessui-accessible-overlay",
+      "purpose": "Use when building accessible mobile menus, dialogs, popovers, disclosure panels, focus management, keyboard behavior, and ARIA state inspired by Headless UI.",
+      "related_files": [
+        "mobile-headlessui-accessible-overlay/SKILL.md"
+      ],
+      "dependencies": [],
+      "category": "responsive-mobile-navigation",
+      "new_path": "organized-skills/responsive-mobile-navigation/mobile-headlessui-accessible-overlay",
+      "new_skill_file": "organized-skills/responsive-mobile-navigation/mobile-headlessui-accessible-overlay/SKILL.md"
+    },
+    {
+      "original_path": "mobile-ionic-gesture-scroll",
+      "original_skill_file": "mobile-ionic-gesture-scroll/SKILL.md",
+      "original_name": "mobile-ionic-gesture-scroll",
+      "purpose": "Use when debugging real mobile gesture, scroll, menu, modal, content, and safe-area bugs inspired by Ionic mobile app and website patterns.",
+      "related_files": [
+        "mobile-ionic-gesture-scroll/SKILL.md"
+      ],
+      "dependencies": [],
+      "category": "responsive-mobile-navigation",
+      "new_path": "organized-skills/responsive-mobile-navigation/mobile-ionic-gesture-scroll",
+      "new_skill_file": "organized-skills/responsive-mobile-navigation/mobile-ionic-gesture-scroll/SKILL.md"
+    },
+    {
+      "original_path": "mobile-mui-drawer-repair",
+      "original_skill_file": "mobile-mui-drawer-repair/SKILL.md",
+      "original_name": "mobile-mui-drawer-repair",
+      "purpose": "Use when building or fixing real mobile website navigation with React/MUI-like drawer, menu, dialog, overlay, breakpoint switching, scroll lock, and iOS/Android mobile bugs.",
+      "related_files": [
+        "mobile-mui-drawer-repair/SKILL.md"
+      ],
+      "dependencies": [],
+      "category": "responsive-mobile-navigation",
+      "new_path": "organized-skills/responsive-mobile-navigation/mobile-mui-drawer-repair",
+      "new_skill_file": "organized-skills/responsive-mobile-navigation/mobile-mui-drawer-repair/SKILL.md"
+    },
+    {
+      "original_path": "mobile-only-responsive-navigation",
+      "original_skill_file": "mobile-only-responsive-navigation/SKILL.md",
+      "original_name": "mobile-only-responsive-navigation",
+      "purpose": "Mobile-only responsive navigation guidance for RTL Persian sites. Use when improving hamburger menus, drawers, touch targets, and mobile theme controls without changing desktop layout.",
+      "related_files": [
+        "mobile-only-responsive-navigation/SKILL.md"
+      ],
+      "dependencies": [
+        "brand",
+        "design"
+      ],
+      "category": "responsive-mobile-navigation",
+      "new_path": "organized-skills/responsive-mobile-navigation/mobile-only-responsive-navigation",
+      "new_skill_file": "organized-skills/responsive-mobile-navigation/mobile-only-responsive-navigation/SKILL.md"
+    },
+    {
+      "original_path": "mobile-sticky-drawer-theme-glitch",
+      "original_skill_file": "mobile-sticky-drawer-theme-glitch/SKILL.md",
+      "original_name": "mobile-sticky-drawer-theme-glitch",
+      "purpose": "Diagnose and fix mobile-only hamburger drawer bugs caused by sticky headers, fixed nav/backdrop layers, scroll locking, and broad theme-switch transitions in static HTML/CSS/Vanilla JS sites. Use when a mobile menu works at the top of the page but breaks after scrolling, or when changing light/dark theme causes flicker, jumps, or drawer glitches while desktop must remain unchanged.",
+      "related_files": [
+        "mobile-sticky-drawer-theme-glitch/SKILL.md"
+      ],
+      "dependencies": [],
+      "category": "frontend-ui-design",
+      "new_path": "organized-skills/frontend-ui-design/mobile-sticky-drawer-theme-glitch",
+      "new_skill_file": "organized-skills/frontend-ui-design/mobile-sticky-drawer-theme-glitch/SKILL.md"
+    },
+    {
+      "original_path": "mobile-swiper-touch-conflicts",
+      "original_skill_file": "mobile-swiper-touch-conflicts/SKILL.md",
+      "original_name": "mobile-swiper-touch-conflicts",
+      "purpose": "Use when building or repairing mobile carousels, sliders, horizontal swipe regions, touch-action, axis detection, and vertical scroll conflicts.",
+      "related_files": [
+        "mobile-swiper-touch-conflicts/SKILL.md"
+      ],
+      "dependencies": [],
+      "category": "responsive-mobile-navigation",
+      "new_path": "organized-skills/responsive-mobile-navigation/mobile-swiper-touch-conflicts",
+      "new_skill_file": "organized-skills/responsive-mobile-navigation/mobile-swiper-touch-conflicts/SKILL.md"
+    },
+    {
+      "original_path": "mobile-tailwind-responsive-policy",
+      "original_skill_file": "mobile-tailwind-responsive-policy/SKILL.md",
+      "original_name": "mobile-tailwind-responsive-policy",
+      "purpose": "Use when creating mobile-first responsive CSS, Tailwind-like utility layouts, viewport-safe sections, accessible utilities, hover/touch variants, and reduced-motion policies.",
+      "related_files": [
+        "mobile-tailwind-responsive-policy/SKILL.md"
+      ],
+      "dependencies": [],
+      "category": "responsive-mobile-navigation",
+      "new_path": "organized-skills/responsive-mobile-navigation/mobile-tailwind-responsive-policy",
+      "new_skill_file": "organized-skills/responsive-mobile-navigation/mobile-tailwind-responsive-policy/SKILL.md"
+    },
+    {
+      "original_path": "mobile-ui-debugging",
+      "original_skill_file": "mobile-ui-debugging/SKILL.md",
+      "original_name": "mobile-ui-debugging",
+      "purpose": "Debug checklist for mobile UI lockups caused by overlays, z-index, and stale scroll locks.",
+      "related_files": [
+        "mobile-ui-debugging/SKILL.md"
+      ],
+      "dependencies": [],
+      "category": "responsive-mobile-navigation",
+      "new_path": "organized-skills/responsive-mobile-navigation/mobile-ui-debugging",
+      "new_skill_file": "organized-skills/responsive-mobile-navigation/mobile-ui-debugging/SKILL.md"
+    },
+    {
+      "original_path": "mobile-ux-responsive-navigation-notes",
+      "original_skill_file": "mobile-ux-responsive-navigation-notes/SKILL.md",
+      "original_name": "mobile-ux-responsive-navigation-notes",
+      "purpose": "Curated notes adapted from reviewed public Agent Skill repositories for mobile UX, responsive navigation, accessibility, and anti-slop frontend polish.",
+      "related_files": [
+        "mobile-ux-responsive-navigation-notes/SKILL.md"
+      ],
+      "dependencies": [
+        "design",
+        "frontend-design",
+        "review"
+      ],
+      "category": "responsive-mobile-navigation",
+      "new_path": "organized-skills/responsive-mobile-navigation/mobile-ux-responsive-navigation-notes",
+      "new_skill_file": "organized-skills/responsive-mobile-navigation/mobile-ux-responsive-navigation-notes/SKILL.md"
+    },
+    {
+      "original_path": "obsidian-vault",
+      "original_skill_file": "obsidian-vault/SKILL.md",
+      "original_name": "obsidian-vault",
+      "purpose": "Search, create, and manage notes in the Obsidian vault with wikilinks and index notes. Use when user wants to find, create, or organize notes in Obsidian.",
+      "related_files": [
+        "obsidian-vault/SKILL.md"
+      ],
+      "dependencies": [],
+      "category": "knowledge-learning-writing",
+      "new_path": "organized-skills/knowledge-learning-writing/obsidian-vault",
+      "new_skill_file": "organized-skills/knowledge-learning-writing/obsidian-vault/SKILL.md"
+    },
+    {
+      "original_path": "persian-corporate-copy-ui-polish",
+      "original_skill_file": "persian-corporate-copy-ui-polish/SKILL.md",
+      "original_name": "persian-corporate-copy-ui-polish",
+      "purpose": "Polishes Persian corporate website copy, calls to action, typography, UI text, and UX presentation for HTML, CSS, and Vanilla JS projects.",
+      "related_files": [
+        "persian-corporate-copy-ui-polish/SKILL.md"
+      ],
+      "dependencies": [
+        "design",
+        "frontend-design",
+        "humanizer",
+        "persian-engineering-corporate-site",
+        "review"
+      ],
+      "category": "brand-content-creation",
+      "new_path": "organized-skills/brand-content-creation/persian-corporate-copy-ui-polish",
+      "new_skill_file": "organized-skills/brand-content-creation/persian-corporate-copy-ui-polish/SKILL.md"
+    },
+    {
+      "original_path": "persian-engineering-corporate-site",
+      "original_skill_file": "persian-engineering-corporate-site/SKILL.md",
+      "original_name": "persian-engineering-corporate-site",
+      "purpose": "Guides the creation and polishing of Persian engineering and corporate websites with RTL-aware HTML, CSS, Vanilla JS, typography, and business-focused content structure.",
+      "related_files": [
+        "persian-engineering-corporate-site/SKILL.md"
+      ],
+      "dependencies": [],
+      "category": "website-business-builds",
+      "new_path": "organized-skills/website-business-builds/persian-engineering-corporate-site",
+      "new_skill_file": "organized-skills/website-business-builds/persian-engineering-corporate-site/SKILL.md"
+    },
+    {
+      "original_path": "prototype",
+      "original_skill_file": "prototype/SKILL.md",
+      "original_name": "prototype",
+      "purpose": "Build a throwaway prototype to flesh out a design — a runnable terminal app for state/business-logic questions, or several radically different UI variations toggleable from one route.",
+      "related_files": [
+        "prototype/LOGIC.md",
+        "prototype/SKILL.md",
+        "prototype/UI.md"
+      ],
+      "dependencies": [
+        "design"
+      ],
+      "category": "engineering-workflows",
+      "new_path": "organized-skills/engineering-workflows/prototype",
+      "new_skill_file": "organized-skills/engineering-workflows/prototype/SKILL.md"
+    },
+    {
+      "original_path": "qa",
+      "original_skill_file": "qa/SKILL.md",
+      "original_name": "qa",
+      "purpose": "Interactive QA session where user reports bugs or issues conversationally, and the agent files GitHub issues. Explores the codebase in the background for context and domain language. Use when user wants to report bugs, do QA, file issues conversationally, or mentions \"QA session\".",
+      "related_files": [
+        "qa/SKILL.md"
+      ],
+      "dependencies": [
+        "implement",
+        "review"
+      ],
+      "category": "product-planning-issues",
+      "new_path": "organized-skills/product-planning-issues/qa",
+      "new_skill_file": "organized-skills/product-planning-issues/qa/SKILL.md"
+    },
+    {
+      "original_path": "request-refactor-plan",
+      "original_skill_file": "request-refactor-plan/SKILL.md",
+      "original_name": "request-refactor-plan",
+      "purpose": "Create a detailed refactor plan with tiny commits via user interview, then file it as a GitHub issue. Use when user wants to plan a refactor, create a refactoring RFC, or break a refactor into safe incremental steps.",
+      "related_files": [
+        "request-refactor-plan/SKILL.md"
+      ],
+      "dependencies": [
+        "implement"
+      ],
+      "category": "code-quality-testing",
+      "new_path": "organized-skills/code-quality-testing/request-refactor-plan",
+      "new_skill_file": "organized-skills/code-quality-testing/request-refactor-plan/SKILL.md"
+    },
+    {
+      "original_path": "resolving-merge-conflicts",
+      "original_skill_file": "resolving-merge-conflicts/SKILL.md",
+      "original_name": "resolving-merge-conflicts",
+      "purpose": "Use when you need to resolve an in-progress git merge/rebase conflict.",
+      "related_files": [
+        "resolving-merge-conflicts/SKILL.md"
+      ],
+      "dependencies": [],
+      "category": "code-quality-testing",
+      "new_path": "organized-skills/code-quality-testing/resolving-merge-conflicts",
+      "new_skill_file": "organized-skills/code-quality-testing/resolving-merge-conflicts/SKILL.md"
+    },
+    {
+      "original_path": "responsive-css-mobile-viewport",
+      "original_skill_file": "responsive-css-mobile-viewport/SKILL.md",
+      "original_name": "responsive-css-mobile-viewport",
+      "purpose": "Mobile-only CSS guardrails for drawers, backdrops, viewport units, and z-index.",
+      "related_files": [
+        "responsive-css-mobile-viewport/SKILL.md"
+      ],
+      "dependencies": [],
+      "category": "responsive-mobile-navigation",
+      "new_path": "organized-skills/responsive-mobile-navigation/responsive-css-mobile-viewport",
+      "new_skill_file": "organized-skills/responsive-mobile-navigation/responsive-css-mobile-viewport/SKILL.md"
+    },
+    {
+      "original_path": "review",
+      "original_skill_file": "review/SKILL.md",
+      "original_name": "review",
+      "purpose": "Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes — Standards (does the code follow this repo's documented coding standards?) and Spec (does the code match what the originating issue/PRD asked for?). Runs both reviews in parallel sub-agents and reports them side by side. Use when the user wants to review a branch, a PR, work-in-progress changes, or asks to \"review since X\".",
+      "related_files": [
+        "review/SKILL.md"
+      ],
+      "dependencies": [
+        "implement",
+        "setup-matt-pocock-skills"
+      ],
+      "category": "code-quality-testing",
+      "new_path": "organized-skills/code-quality-testing/review",
+      "new_skill_file": "organized-skills/code-quality-testing/review/SKILL.md"
+    },
+    {
+      "original_path": "scaffold-exercises",
+      "original_skill_file": "scaffold-exercises/SKILL.md",
+      "original_name": "scaffold-exercises",
+      "purpose": "Create exercise directory structures with sections, problems, solutions, and explainers that pass linting. Use when user wants to scaffold exercises, create exercise stubs, or set up a new course section.",
+      "related_files": [
+        "scaffold-exercises/SKILL.md"
+      ],
+      "dependencies": [
+        "implement"
+      ],
+      "category": "engineering-workflows",
+      "new_path": "organized-skills/engineering-workflows/scaffold-exercises",
+      "new_skill_file": "organized-skills/engineering-workflows/scaffold-exercises/SKILL.md"
+    },
+    {
+      "original_path": "setup-matt-pocock-skills",
+      "original_skill_file": "setup-matt-pocock-skills/SKILL.md",
+      "original_name": "setup-matt-pocock-skills",
+      "purpose": "Configure this repo for the engineering skills — set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills.",
+      "related_files": [
+        "setup-matt-pocock-skills/domain.md",
+        "setup-matt-pocock-skills/issue-tracker-github.md",
+        "setup-matt-pocock-skills/issue-tracker-gitlab.md",
+        "setup-matt-pocock-skills/issue-tracker-local.md",
+        "setup-matt-pocock-skills/SKILL.md",
+        "setup-matt-pocock-skills/triage-labels.md"
+      ],
+      "dependencies": [
+        "design",
+        "diagnosing-bugs",
+        "implement",
+        "improve-codebase-architecture",
+        "qa",
+        "tdd",
+        "to-issues",
+        "to-prd",
+        "triage"
+      ],
+      "category": "skill-authoring-meta",
+      "new_path": "organized-skills/skill-authoring-meta/setup-matt-pocock-skills",
+      "new_skill_file": "organized-skills/skill-authoring-meta/setup-matt-pocock-skills/SKILL.md"
+    },
+    {
+      "original_path": "setup-pre-commit",
+      "original_skill_file": "setup-pre-commit/SKILL.md",
+      "original_name": "setup-pre-commit",
+      "purpose": "Set up Husky pre-commit hooks with lint-staged (Prettier), type checking, and tests in the current repo. Use when user wants to add pre-commit hooks, set up Husky, configure lint-staged, or add commit-time formatting/typechecking/testing.",
+      "related_files": [
+        "setup-pre-commit/SKILL.md"
+      ],
+      "dependencies": [],
+      "category": "code-quality-testing",
+      "new_path": "organized-skills/code-quality-testing/setup-pre-commit",
+      "new_skill_file": "organized-skills/code-quality-testing/setup-pre-commit/SKILL.md"
+    },
+    {
+      "original_path": "slides",
+      "original_skill_file": "slides/SKILL.md",
+      "original_name": "slides",
+      "purpose": "Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies.",
+      "related_files": [
+        "slides/SKILL.md",
+        "slides/references/copywriting-formulas.md",
+        "slides/references/create.md",
+        "slides/references/html-template.md",
+        "slides/references/layout-patterns.md",
+        "slides/references/slide-strategies.md"
+      ],
+      "dependencies": [
+        "design"
+      ],
+      "category": "brand-content-creation",
+      "new_path": "organized-skills/brand-content-creation/slides",
+      "new_skill_file": "organized-skills/brand-content-creation/slides/SKILL.md"
+    },
+    {
+      "original_path": "static-project-gallery-upload",
+      "original_skill_file": "static-project-gallery-upload/SKILL.md",
+      "original_name": "static-project-gallery-upload",
+      "purpose": "Use when a user provides project/portfolio/gallery images for a static website and wants them displayed on the site, exact duplicate images removed, visually related building views kept together, images optimized, and a host upload folder such as \"UP FILE\" prepared. Triggers include Persian requests like \"عکس پروژه ها\", \"تکراری نباشن\", \"توی سایت نمایش داده بشن\", \"فایل های هاست\", \"UP FILE\".",
+      "related_files": [
+        "static-project-gallery-upload/SKILL.md"
+      ],
+      "dependencies": [
+        "design"
+      ],
+      "category": "website-business-builds",
+      "new_path": "organized-skills/website-business-builds/static-project-gallery-upload",
+      "new_skill_file": "organized-skills/website-business-builds/static-project-gallery-upload/SKILL.md"
+    },
+    {
+      "original_path": "tdd",
+      "original_skill_file": "tdd/SKILL.md",
+      "original_name": "tdd",
+      "purpose": "Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions \"red-green-refactor\", or wants integration tests.",
+      "related_files": [
+        "tdd/mocking.md",
+        "tdd/refactoring.md",
+        "tdd/SKILL.md",
+        "tdd/tests.md"
+      ],
+      "dependencies": [
+        "codebase-design",
+        "design",
+        "implement"
+      ],
+      "category": "code-quality-testing",
+      "new_path": "organized-skills/code-quality-testing/tdd",
+      "new_skill_file": "organized-skills/code-quality-testing/tdd/SKILL.md"
+    },
+    {
+      "original_path": "teach",
+      "original_skill_file": "teach/SKILL.md",
+      "original_name": "teach",
+      "purpose": "Teach the user a new skill or concept, within this workspace.",
+      "related_files": [
+        "teach/GLOSSARY-FORMAT.md",
+        "teach/LEARNING-RECORD-FORMAT.md",
+        "teach/MISSION-FORMAT.md",
+        "teach/RESOURCES-FORMAT.md",
+        "teach/SKILL.md"
+      ],
+      "dependencies": [
+        "design",
+        "review"
+      ],
+      "category": "knowledge-learning-writing",
+      "new_path": "organized-skills/knowledge-learning-writing/teach",
+      "new_skill_file": "organized-skills/knowledge-learning-writing/teach/SKILL.md"
+    },
+    {
+      "original_path": "to-issues",
+      "original_skill_file": "to-issues/SKILL.md",
+      "original_name": "to-issues",
+      "purpose": "Break a plan, spec, or PRD into independently-grabbable issues on the project issue tracker using tracer-bullet vertical slices.",
+      "related_files": [
+        "to-issues/SKILL.md"
+      ],
+      "dependencies": [
+        "implement",
+        "prototype",
+        "setup-matt-pocock-skills",
+        "triage"
+      ],
+      "category": "skill-authoring-meta",
+      "new_path": "organized-skills/skill-authoring-meta/to-issues",
+      "new_skill_file": "organized-skills/skill-authoring-meta/to-issues/SKILL.md"
+    },
+    {
+      "original_path": "to-prd",
+      "original_skill_file": "to-prd/SKILL.md",
+      "original_name": "to-prd",
+      "purpose": "Turn the current conversation into a PRD and publish it to the project issue tracker — no interview, just synthesis of what you've already discussed.",
+      "related_files": [
+        "to-prd/SKILL.md"
+      ],
+      "dependencies": [
+        "implement",
+        "prototype",
+        "setup-matt-pocock-skills",
+        "triage"
+      ],
+      "category": "skill-authoring-meta",
+      "new_path": "organized-skills/skill-authoring-meta/to-prd",
+      "new_skill_file": "organized-skills/skill-authoring-meta/to-prd/SKILL.md"
+    },
+    {
+      "original_path": "triage",
+      "original_skill_file": "triage/SKILL.md",
+      "original_name": "triage",
+      "purpose": "Move issues and external PRs through a state machine of triage roles — categorise, verify, grill if needed, and write agent-ready briefs.",
+      "related_files": [
+        "triage/AGENT-BRIEF.md",
+        "triage/OUT-OF-SCOPE.md",
+        "triage/SKILL.md"
+      ],
+      "dependencies": [
+        "design",
+        "domain-modeling",
+        "grilling",
+        "implement",
+        "setup-matt-pocock-skills"
+      ],
+      "category": "skill-authoring-meta",
+      "new_path": "organized-skills/skill-authoring-meta/triage",
+      "new_skill_file": "organized-skills/skill-authoring-meta/triage/SKILL.md"
+    },
+    {
+      "original_path": "ubiquitous-language",
+      "original_skill_file": "ubiquitous-language/SKILL.md",
+      "original_name": "ubiquitous-language",
+      "purpose": "Extract a DDD-style ubiquitous language glossary from the current conversation, flagging ambiguities and proposing canonical terms. Saves to UBIQUITOUS_LANGUAGE.md. Use when user wants to define domain terms, build a glossary, harden terminology, create a ubiquitous language, or mentions \"domain model\" or \"DDD\".",
+      "related_files": [
+        "ubiquitous-language/SKILL.md"
+      ],
+      "dependencies": [
+        "implement"
+      ],
+      "category": "knowledge-learning-writing",
+      "new_path": "organized-skills/knowledge-learning-writing/ubiquitous-language",
+      "new_skill_file": "organized-skills/knowledge-learning-writing/ubiquitous-language/SKILL.md"
+    },
+    {
+      "original_path": "ui-styling",
+      "original_skill_file": "ui-styling/SKILL.md",
+      "original_name": "ui-styling",
+      "purpose": "Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs. Use when building user interfaces, implementing design systems, creating responsive layouts, adding accessible components (dialogs, dropdowns, forms, tables), customizing themes and colors, implementing dark mode, generating visual designs and posters, or establishing consistent styling patterns across applications.",
+      "related_files": [
+        "ui-styling/LICENSE.txt",
+        "ui-styling/SKILL.md",
+        "ui-styling/canvas-fonts/ArsenalSC-OFL.txt",
+        "ui-styling/canvas-fonts/ArsenalSC-Regular.ttf",
+        "ui-styling/canvas-fonts/BigShoulders-Bold.ttf",
+        "ui-styling/canvas-fonts/BigShoulders-OFL.txt",
+        "ui-styling/canvas-fonts/BigShoulders-Regular.ttf",
+        "ui-styling/canvas-fonts/Boldonse-OFL.txt",
+        "ui-styling/canvas-fonts/Boldonse-Regular.ttf",
+        "ui-styling/canvas-fonts/BricolageGrotesque-Bold.ttf",
+        "ui-styling/canvas-fonts/BricolageGrotesque-OFL.txt",
+        "ui-styling/canvas-fonts/BricolageGrotesque-Regular.ttf",
+        "ui-styling/canvas-fonts/CrimsonPro-Bold.ttf",
+        "ui-styling/canvas-fonts/CrimsonPro-Italic.ttf",
+        "ui-styling/canvas-fonts/CrimsonPro-OFL.txt",
+        "ui-styling/canvas-fonts/CrimsonPro-Regular.ttf",
+        "ui-styling/canvas-fonts/DMMono-OFL.txt",
+        "ui-styling/canvas-fonts/DMMono-Regular.ttf",
+        "ui-styling/canvas-fonts/EricaOne-OFL.txt",
+        "ui-styling/canvas-fonts/EricaOne-Regular.ttf",
+        "ui-styling/canvas-fonts/GeistMono-Bold.ttf",
+        "ui-styling/canvas-fonts/GeistMono-OFL.txt",
+        "ui-styling/canvas-fonts/GeistMono-Regular.ttf",
+        "ui-styling/canvas-fonts/Gloock-OFL.txt",
+        "ui-styling/canvas-fonts/Gloock-Regular.ttf",
+        "ui-styling/canvas-fonts/IBMPlexMono-Bold.ttf",
+        "ui-styling/canvas-fonts/IBMPlexMono-OFL.txt",
+        "ui-styling/canvas-fonts/IBMPlexMono-Regular.ttf",
+        "ui-styling/canvas-fonts/IBMPlexSerif-Bold.ttf",
+        "ui-styling/canvas-fonts/IBMPlexSerif-BoldItalic.ttf",
+        "ui-styling/canvas-fonts/IBMPlexSerif-Italic.ttf",
+        "ui-styling/canvas-fonts/IBMPlexSerif-Regular.ttf",
+        "ui-styling/canvas-fonts/InstrumentSans-Bold.ttf",
+        "ui-styling/canvas-fonts/InstrumentSans-BoldItalic.ttf",
+        "ui-styling/canvas-fonts/InstrumentSans-Italic.ttf",
+        "ui-styling/canvas-fonts/InstrumentSans-OFL.txt",
+        "ui-styling/canvas-fonts/InstrumentSans-Regular.ttf",
+        "ui-styling/canvas-fonts/InstrumentSerif-Italic.ttf",
+        "ui-styling/canvas-fonts/InstrumentSerif-Regular.ttf",
+        "ui-styling/canvas-fonts/Italiana-OFL.txt",
+        "ui-styling/canvas-fonts/Italiana-Regular.ttf",
+        "ui-styling/canvas-fonts/JetBrainsMono-Bold.ttf",
+        "ui-styling/canvas-fonts/JetBrainsMono-OFL.txt",
+        "ui-styling/canvas-fonts/JetBrainsMono-Regular.ttf",
+        "ui-styling/canvas-fonts/Jura-Light.ttf",
+        "ui-styling/canvas-fonts/Jura-Medium.ttf",
+        "ui-styling/canvas-fonts/Jura-OFL.txt",
+        "ui-styling/canvas-fonts/LibreBaskerville-OFL.txt",
+        "ui-styling/canvas-fonts/LibreBaskerville-Regular.ttf",
+        "ui-styling/canvas-fonts/Lora-Bold.ttf",
+        "ui-styling/canvas-fonts/Lora-BoldItalic.ttf",
+        "ui-styling/canvas-fonts/Lora-Italic.ttf",
+        "ui-styling/canvas-fonts/Lora-OFL.txt",
+        "ui-styling/canvas-fonts/Lora-Regular.ttf",
+        "ui-styling/canvas-fonts/NationalPark-Bold.ttf",
+        "ui-styling/canvas-fonts/NationalPark-OFL.txt",
+        "ui-styling/canvas-fonts/NationalPark-Regular.ttf",
+        "ui-styling/canvas-fonts/NothingYouCouldDo-OFL.txt",
+        "ui-styling/canvas-fonts/NothingYouCouldDo-Regular.ttf",
+        "ui-styling/canvas-fonts/Outfit-Bold.ttf",
+        "ui-styling/canvas-fonts/Outfit-OFL.txt",
+        "ui-styling/canvas-fonts/Outfit-Regular.ttf",
+        "ui-styling/canvas-fonts/PixelifySans-Medium.ttf",
+        "ui-styling/canvas-fonts/PixelifySans-OFL.txt",
+        "ui-styling/canvas-fonts/PoiretOne-OFL.txt",
+        "ui-styling/canvas-fonts/PoiretOne-Regular.ttf",
+        "ui-styling/canvas-fonts/RedHatMono-Bold.ttf",
+        "ui-styling/canvas-fonts/RedHatMono-OFL.txt",
+        "ui-styling/canvas-fonts/RedHatMono-Regular.ttf",
+        "ui-styling/canvas-fonts/Silkscreen-OFL.txt",
+        "ui-styling/canvas-fonts/Silkscreen-Regular.ttf",
+        "ui-styling/canvas-fonts/SmoochSans-Medium.ttf",
+        "ui-styling/canvas-fonts/SmoochSans-OFL.txt",
+        "ui-styling/canvas-fonts/Tektur-Medium.ttf",
+        "ui-styling/canvas-fonts/Tektur-OFL.txt",
+        "ui-styling/canvas-fonts/Tektur-Regular.ttf",
+        "ui-styling/canvas-fonts/WorkSans-Bold.ttf",
+        "ui-styling/canvas-fonts/WorkSans-BoldItalic.ttf",
+        "ui-styling/canvas-fonts/WorkSans-Italic.ttf",
+        "ui-styling/canvas-fonts/WorkSans-OFL.txt",
+        "ui-styling/canvas-fonts/WorkSans-Regular.ttf",
+        "ui-styling/canvas-fonts/YoungSerif-OFL.txt",
+        "ui-styling/canvas-fonts/YoungSerif-Regular.ttf",
+        "ui-styling/references/canvas-design-system.md",
+        "ui-styling/references/shadcn-accessibility.md",
+        "ui-styling/references/shadcn-components.md",
+        "ui-styling/references/shadcn-theming.md",
+        "ui-styling/references/tailwind-customization.md",
+        "ui-styling/references/tailwind-responsive.md",
+        "ui-styling/references/tailwind-utilities.md",
+        "ui-styling/scripts/.coverage",
+        "ui-styling/scripts/requirements.txt",
+        "ui-styling/scripts/shadcn_add.py",
+        "ui-styling/scripts/tailwind_config_gen.py",
+        "ui-styling/scripts/tests/coverage-ui.json",
+        "ui-styling/scripts/tests/requirements.txt",
+        "ui-styling/scripts/tests/test_shadcn_add.py",
+        "ui-styling/scripts/tests/test_tailwind_config_gen.py"
+      ],
+      "dependencies": [
+        "brand",
+        "design",
+        "design-system",
+        "implement"
+      ],
+      "category": "frontend-ui-design",
+      "new_path": "organized-skills/frontend-ui-design/ui-styling",
+      "new_skill_file": "organized-skills/frontend-ui-design/ui-styling/SKILL.md"
+    },
+    {
+      "original_path": "ui-ux-pro-max-skill/.claude/skills/banner-design",
+      "original_skill_file": "ui-ux-pro-max-skill/.claude/skills/banner-design/SKILL.md",
+      "original_name": "banner-design",
+      "purpose": "Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with AI-generated visuals. Actions: design, create, generate banner. Platforms: Facebook, Twitter/X, LinkedIn, YouTube, Instagram, Google Display, website hero, print. Styles: minimalist, gradient, bold typography, photo-based, illustrated, geometric, retro, glassmorphism, 3D, neon, duotone, editorial, collage. Uses ui-ux-pro-max, frontend-design, ai-artist, ai-multimodal skills.",
+      "related_files": [
+        "ui-ux-pro-max-skill/.claude/skills/banner-design/SKILL.md",
+        "ui-ux-pro-max-skill/.claude/skills/banner-design/references/banner-sizes-and-styles.md"
+      ],
+      "dependencies": [
+        "brand",
+        "design",
+        "frontend-design",
+        "review",
+        "ui-ux-pro-max"
+      ],
+      "category": "frontend-ui-design",
+      "new_path": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/.claude/skills/banner-design",
+      "new_skill_file": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/.claude/skills/banner-design/SKILL.md"
+    },
+    {
+      "original_path": "ui-ux-pro-max-skill/.claude/skills/brand",
+      "original_skill_file": "ui-ux-pro-max-skill/.claude/skills/brand/SKILL.md",
+      "original_name": "brand",
+      "purpose": "Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand compliance, style guides.",
+      "related_files": [
+        "ui-ux-pro-max-skill/.claude/skills/brand/SKILL.md",
+        "ui-ux-pro-max-skill/.claude/skills/brand/references/approval-checklist.md",
+        "ui-ux-pro-max-skill/.claude/skills/brand/references/asset-organization.md",
+        "ui-ux-pro-max-skill/.claude/skills/brand/references/brand-guideline-template.md",
+        "ui-ux-pro-max-skill/.claude/skills/brand/references/color-palette-management.md",
+        "ui-ux-pro-max-skill/.claude/skills/brand/references/consistency-checklist.md",
+        "ui-ux-pro-max-skill/.claude/skills/brand/references/logo-usage-rules.md",
+        "ui-ux-pro-max-skill/.claude/skills/brand/references/messaging-framework.md",
+        "ui-ux-pro-max-skill/.claude/skills/brand/references/typography-specifications.md",
+        "ui-ux-pro-max-skill/.claude/skills/brand/references/update.md",
+        "ui-ux-pro-max-skill/.claude/skills/brand/references/visual-identity.md",
+        "ui-ux-pro-max-skill/.claude/skills/brand/references/voice-framework.md",
+        "ui-ux-pro-max-skill/.claude/skills/brand/scripts/extract-colors.cjs",
+        "ui-ux-pro-max-skill/.claude/skills/brand/scripts/inject-brand-context.cjs",
+        "ui-ux-pro-max-skill/.claude/skills/brand/scripts/sync-brand-to-tokens.cjs",
+        "ui-ux-pro-max-skill/.claude/skills/brand/scripts/validate-asset.cjs",
+        "ui-ux-pro-max-skill/.claude/skills/brand/templates/brand-guidelines-starter.md"
+      ],
+      "dependencies": [
+        "design",
+        "review"
+      ],
+      "category": "frontend-ui-design",
+      "new_path": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/.claude/skills/brand",
+      "new_skill_file": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/.claude/skills/brand/SKILL.md"
+    },
+    {
+      "original_path": "ui-ux-pro-max-skill/.claude/skills/design-system",
+      "original_skill_file": "ui-ux-pro-max-skill/.claude/skills/design-system/SKILL.md",
+      "original_name": "design-system",
+      "purpose": "Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacing/typography scales, component specs, strategic slide creation. Use for design tokens, systematic design, brand-compliant presentations.",
+      "related_files": [
+        "ui-ux-pro-max-skill/.claude/skills/design-system/SKILL.md",
+        "ui-ux-pro-max-skill/.claude/skills/design-system/data/slide-backgrounds.csv",
+        "ui-ux-pro-max-skill/.claude/skills/design-system/data/slide-charts.csv",
+        "ui-ux-pro-max-skill/.claude/skills/design-system/data/slide-color-logic.csv",
+        "ui-ux-pro-max-skill/.claude/skills/design-system/data/slide-copy.csv",
+        "ui-ux-pro-max-skill/.claude/skills/design-system/data/slide-layout-logic.csv",
+        "ui-ux-pro-max-skill/.claude/skills/design-system/data/slide-layouts.csv",
+        "ui-ux-pro-max-skill/.claude/skills/design-system/data/slide-strategies.csv",
+        "ui-ux-pro-max-skill/.claude/skills/design-system/data/slide-typography.csv",
+        "ui-ux-pro-max-skill/.claude/skills/design-system/references/component-specs.md",
+        "ui-ux-pro-max-skill/.claude/skills/design-system/references/component-tokens.md",
+        "ui-ux-pro-max-skill/.claude/skills/design-system/references/primitive-tokens.md",
+        "ui-ux-pro-max-skill/.claude/skills/design-system/references/semantic-tokens.md",
+        "ui-ux-pro-max-skill/.claude/skills/design-system/references/states-and-variants.md",
+        "ui-ux-pro-max-skill/.claude/skills/design-system/references/tailwind-integration.md",
+        "ui-ux-pro-max-skill/.claude/skills/design-system/references/token-architecture.md",
+        "ui-ux-pro-max-skill/.claude/skills/design-system/scripts/embed-tokens.cjs",
+        "ui-ux-pro-max-skill/.claude/skills/design-system/scripts/fetch-background.py",
+        "ui-ux-pro-max-skill/.claude/skills/design-system/scripts/generate-slide.py",
+        "ui-ux-pro-max-skill/.claude/skills/design-system/scripts/generate-tokens.cjs",
+        "ui-ux-pro-max-skill/.claude/skills/design-system/scripts/html-token-validator.py",
+        "ui-ux-pro-max-skill/.claude/skills/design-system/scripts/search-slides.py",
+        "ui-ux-pro-max-skill/.claude/skills/design-system/scripts/slide-token-validator.py",
+        "ui-ux-pro-max-skill/.claude/skills/design-system/scripts/slide_search_core.py",
+        "ui-ux-pro-max-skill/.claude/skills/design-system/scripts/validate-tokens.cjs",
+        "ui-ux-pro-max-skill/.claude/skills/design-system/templates/design-tokens-starter.json"
+      ],
+      "dependencies": [
+        "brand",
+        "design",
+        "handoff",
+        "implement",
+        "slides",
+        "ui-styling"
+      ],
+      "category": "frontend-ui-design",
+      "new_path": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/.claude/skills/design-system",
+      "new_skill_file": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/.claude/skills/design-system/SKILL.md"
+    },
+    {
+      "original_path": "ui-ux-pro-max-skill/.claude/skills/design",
+      "original_skill_file": "ui-ux-pro-max-skill/.claude/skills/design/SKILL.md",
+      "original_name": "design",
+      "purpose": "Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.js), banner design (22 styles, social/ads/web/print), icon design (15 styles, SVG, Gemini 3.1 Pro), social photos (HTML→screenshot, multi-platform). Actions: design logo, create CIP, generate mockups, build slides, design banner, generate icon, create social photos, social media images, brand identity, design system. Platforms: Facebook, Twitter, LinkedIn, YouTube, Instagram, Pinterest, TikTok, Threads, Google Ads.",
+      "related_files": [
+        "ui-ux-pro-max-skill/.claude/skills/design/SKILL.md",
+        "ui-ux-pro-max-skill/.claude/skills/design/references/banner-sizes-and-styles.md",
+        "ui-ux-pro-max-skill/.claude/skills/design/references/cip-deliverable-guide.md",
+        "ui-ux-pro-max-skill/.claude/skills/design/references/cip-design.md",
+        "ui-ux-pro-max-skill/.claude/skills/design/references/cip-prompt-engineering.md",
+        "ui-ux-pro-max-skill/.claude/skills/design/references/cip-style-guide.md",
+        "ui-ux-pro-max-skill/.claude/skills/design/references/design-routing.md",
+        "ui-ux-pro-max-skill/.claude/skills/design/references/icon-design.md",
+        "ui-ux-pro-max-skill/.claude/skills/design/references/logo-color-psychology.md",
+        "ui-ux-pro-max-skill/.claude/skills/design/references/logo-design.md",
+        "ui-ux-pro-max-skill/.claude/skills/design/references/logo-prompt-engineering.md",
+        "ui-ux-pro-max-skill/.claude/skills/design/references/logo-style-guide.md",
+        "ui-ux-pro-max-skill/.claude/skills/design/references/slides-copywriting-formulas.md",
+        "ui-ux-pro-max-skill/.claude/skills/design/references/slides-create.md",
+        "ui-ux-pro-max-skill/.claude/skills/design/references/slides-html-template.md",
+        "ui-ux-pro-max-skill/.claude/skills/design/references/slides-layout-patterns.md",
+        "ui-ux-pro-max-skill/.claude/skills/design/references/slides-strategies.md",
+        "ui-ux-pro-max-skill/.claude/skills/design/references/slides.md",
+        "ui-ux-pro-max-skill/.claude/skills/design/references/social-photos-design.md",
+        "ui-ux-pro-max-skill/.claude/skills/design/scripts/cip/core.py",
+        "ui-ux-pro-max-skill/.claude/skills/design/scripts/cip/generate.py",
+        "ui-ux-pro-max-skill/.claude/skills/design/scripts/cip/render-html.py",
+        "ui-ux-pro-max-skill/.claude/skills/design/scripts/cip/search.py",
+        "ui-ux-pro-max-skill/.claude/skills/design/scripts/icon/generate.py",
+        "ui-ux-pro-max-skill/.claude/skills/design/scripts/logo/core.py",
+        "ui-ux-pro-max-skill/.claude/skills/design/scripts/logo/generate.py",
+        "ui-ux-pro-max-skill/.claude/skills/design/scripts/logo/search.py",
+        "ui-ux-pro-max-skill/.claude/skills/design/data/cip/deliverables.csv",
+        "ui-ux-pro-max-skill/.claude/skills/design/data/cip/industries.csv",
+        "ui-ux-pro-max-skill/.claude/skills/design/data/cip/mockup-contexts.csv",
+        "ui-ux-pro-max-skill/.claude/skills/design/data/cip/styles.csv",
+        "ui-ux-pro-max-skill/.claude/skills/design/data/icon/styles.csv",
+        "ui-ux-pro-max-skill/.claude/skills/design/data/logo/colors.csv",
+        "ui-ux-pro-max-skill/.claude/skills/design/data/logo/industries.csv",
+        "ui-ux-pro-max-skill/.claude/skills/design/data/logo/styles.csv"
+      ],
+      "dependencies": [
+        "brand",
+        "design-system",
+        "frontend-design",
+        "implement",
+        "review",
+        "slides",
+        "ui-styling",
+        "ui-ux-pro-max"
+      ],
+      "category": "frontend-ui-design",
+      "new_path": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/.claude/skills/design",
+      "new_skill_file": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/.claude/skills/design/SKILL.md"
+    },
+    {
+      "original_path": "ui-ux-pro-max-skill/.claude/skills/slides",
+      "original_skill_file": "ui-ux-pro-max-skill/.claude/skills/slides/SKILL.md",
+      "original_name": "slides",
+      "purpose": "Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies.",
+      "related_files": [
+        "ui-ux-pro-max-skill/.claude/skills/slides/SKILL.md",
+        "ui-ux-pro-max-skill/.claude/skills/slides/references/copywriting-formulas.md",
+        "ui-ux-pro-max-skill/.claude/skills/slides/references/create.md",
+        "ui-ux-pro-max-skill/.claude/skills/slides/references/html-template.md",
+        "ui-ux-pro-max-skill/.claude/skills/slides/references/layout-patterns.md",
+        "ui-ux-pro-max-skill/.claude/skills/slides/references/slide-strategies.md"
+      ],
+      "dependencies": [
+        "design"
+      ],
+      "category": "frontend-ui-design",
+      "new_path": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/.claude/skills/slides",
+      "new_skill_file": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/.claude/skills/slides/SKILL.md"
+    },
+    {
+      "original_path": "ui-ux-pro-max-skill/.claude/skills/ui-styling",
+      "original_skill_file": "ui-ux-pro-max-skill/.claude/skills/ui-styling/SKILL.md",
+      "original_name": "ui-styling",
+      "purpose": "Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs. Use when building user interfaces, implementing design systems, creating responsive layouts, adding accessible components (dialogs, dropdowns, forms, tables), customizing themes and colors, implementing dark mode, generating visual designs and posters, or establishing consistent styling patterns across applications.",
+      "related_files": [
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/LICENSE.txt",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/SKILL.md",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/ArsenalSC-OFL.txt",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/ArsenalSC-Regular.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/BigShoulders-Bold.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/BigShoulders-OFL.txt",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/BigShoulders-Regular.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Boldonse-OFL.txt",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Boldonse-Regular.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/BricolageGrotesque-Bold.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/BricolageGrotesque-OFL.txt",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/BricolageGrotesque-Regular.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/CrimsonPro-Bold.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/CrimsonPro-Italic.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/CrimsonPro-OFL.txt",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/CrimsonPro-Regular.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/DMMono-OFL.txt",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/DMMono-Regular.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/EricaOne-OFL.txt",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/EricaOne-Regular.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/GeistMono-Bold.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/GeistMono-OFL.txt",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/GeistMono-Regular.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Gloock-OFL.txt",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Gloock-Regular.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/IBMPlexMono-Bold.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/IBMPlexMono-OFL.txt",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/IBMPlexMono-Regular.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/IBMPlexSerif-Bold.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/IBMPlexSerif-BoldItalic.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/IBMPlexSerif-Italic.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/IBMPlexSerif-Regular.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/InstrumentSans-Bold.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/InstrumentSans-BoldItalic.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/InstrumentSans-Italic.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/InstrumentSans-OFL.txt",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/InstrumentSans-Regular.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/InstrumentSerif-Italic.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/InstrumentSerif-Regular.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Italiana-OFL.txt",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Italiana-Regular.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/JetBrainsMono-Bold.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/JetBrainsMono-OFL.txt",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/JetBrainsMono-Regular.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Jura-Light.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Jura-Medium.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Jura-OFL.txt",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/LibreBaskerville-OFL.txt",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/LibreBaskerville-Regular.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Lora-Bold.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Lora-BoldItalic.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Lora-Italic.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Lora-OFL.txt",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Lora-Regular.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/NationalPark-Bold.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/NationalPark-OFL.txt",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/NationalPark-Regular.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/NothingYouCouldDo-OFL.txt",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/NothingYouCouldDo-Regular.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Outfit-Bold.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Outfit-OFL.txt",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Outfit-Regular.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/PixelifySans-Medium.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/PixelifySans-OFL.txt",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/PoiretOne-OFL.txt",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/PoiretOne-Regular.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/RedHatMono-Bold.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/RedHatMono-OFL.txt",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/RedHatMono-Regular.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Silkscreen-OFL.txt",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Silkscreen-Regular.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/SmoochSans-Medium.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/SmoochSans-OFL.txt",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Tektur-Medium.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Tektur-OFL.txt",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Tektur-Regular.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/WorkSans-Bold.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/WorkSans-BoldItalic.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/WorkSans-Italic.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/WorkSans-OFL.txt",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/WorkSans-Regular.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/YoungSerif-OFL.txt",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/YoungSerif-Regular.ttf",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/references/canvas-design-system.md",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/references/shadcn-accessibility.md",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/references/shadcn-components.md",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/references/shadcn-theming.md",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/references/tailwind-customization.md",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/references/tailwind-responsive.md",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/references/tailwind-utilities.md",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/scripts/.coverage",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/scripts/requirements.txt",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/scripts/shadcn_add.py",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/scripts/tailwind_config_gen.py",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/scripts/tests/coverage-ui.json",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/scripts/tests/requirements.txt",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/scripts/tests/test_shadcn_add.py",
+        "ui-ux-pro-max-skill/.claude/skills/ui-styling/scripts/tests/test_tailwind_config_gen.py"
+      ],
+      "dependencies": [
+        "brand",
+        "design",
+        "design-system",
+        "implement"
+      ],
+      "category": "frontend-ui-design",
+      "new_path": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/.claude/skills/ui-styling",
+      "new_skill_file": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/.claude/skills/ui-styling/SKILL.md"
+    },
+    {
+      "original_path": "ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max",
+      "original_skill_file": "ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/SKILL.md",
+      "original_name": "ui-ux-pro-max",
+      "purpose": "UI/UX design intelligence for web and mobile. Includes 50+ styles, 161 color palettes, 57 font pairings, 161 product types, 99 UX guidelines, and 25 chart types across 10 stacks (React, Next.js, Vue, Svelte, SwiftUI, React Native, Flutter, Tailwind, shadcn/ui, and HTML/CSS). Actions: plan, build, create, design, implement, review, fix, improve, optimize, enhance, refactor, and check UI/UX code. Projects: website, landing page, dashboard, admin panel, e-commerce, SaaS, portfolio, blog, and mobile app. Elements: button, modal, navbar, sidebar, card, table, form, and chart. Styles: glassmorphism, claymorphism, minimalism, brutalism, neumorphism, bento grid, dark mode, responsive, skeuomorphism, and flat design. Topics: color systems, accessibility, animation, layout, typography, font pairing, spacing, interaction states, shadow, and gradient. Integrations: shadcn/ui MCP for component search and examples.",
+      "related_files": [
+        "ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data",
+        "ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts",
+        "ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/SKILL.md"
+      ],
+      "dependencies": [
+        "brand",
+        "design",
+        "design-system",
+        "implement",
+        "review"
+      ],
+      "category": "frontend-ui-design",
+      "new_path": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max",
+      "new_skill_file": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/SKILL.md"
+    },
+    {
+      "original_path": "ui-ux-pro-max-skill/cli/assets/skills/banner-design",
+      "original_skill_file": "ui-ux-pro-max-skill/cli/assets/skills/banner-design/SKILL.md",
+      "original_name": "banner-design",
+      "purpose": "Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with AI-generated visuals. Actions: design, create, generate banner. Platforms: Facebook, Twitter/X, LinkedIn, YouTube, Instagram, Google Display, website hero, print. Styles: minimalist, gradient, bold typography, photo-based, illustrated, geometric, retro, glassmorphism, 3D, neon, duotone, editorial, collage. Uses ui-ux-pro-max, frontend-design, ai-artist, ai-multimodal skills.",
+      "related_files": [
+        "ui-ux-pro-max-skill/cli/assets/skills/banner-design/SKILL.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/banner-design/references/banner-sizes-and-styles.md"
+      ],
+      "dependencies": [
+        "brand",
+        "design",
+        "frontend-design",
+        "review",
+        "ui-ux-pro-max"
+      ],
+      "category": "frontend-ui-design",
+      "new_path": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/cli/assets/skills/banner-design",
+      "new_skill_file": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/cli/assets/skills/banner-design/SKILL.md"
+    },
+    {
+      "original_path": "ui-ux-pro-max-skill/cli/assets/skills/brand",
+      "original_skill_file": "ui-ux-pro-max-skill/cli/assets/skills/brand/SKILL.md",
+      "original_name": "brand",
+      "purpose": "Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand compliance, style guides.",
+      "related_files": [
+        "ui-ux-pro-max-skill/cli/assets/skills/brand/SKILL.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/brand/references/approval-checklist.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/brand/references/asset-organization.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/brand/references/brand-guideline-template.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/brand/references/color-palette-management.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/brand/references/consistency-checklist.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/brand/references/logo-usage-rules.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/brand/references/messaging-framework.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/brand/references/typography-specifications.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/brand/references/update.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/brand/references/visual-identity.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/brand/references/voice-framework.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/brand/scripts/extract-colors.cjs",
+        "ui-ux-pro-max-skill/cli/assets/skills/brand/scripts/inject-brand-context.cjs",
+        "ui-ux-pro-max-skill/cli/assets/skills/brand/scripts/sync-brand-to-tokens.cjs",
+        "ui-ux-pro-max-skill/cli/assets/skills/brand/scripts/validate-asset.cjs",
+        "ui-ux-pro-max-skill/cli/assets/skills/brand/templates/brand-guidelines-starter.md"
+      ],
+      "dependencies": [
+        "design",
+        "review"
+      ],
+      "category": "frontend-ui-design",
+      "new_path": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/cli/assets/skills/brand",
+      "new_skill_file": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/cli/assets/skills/brand/SKILL.md"
+    },
+    {
+      "original_path": "ui-ux-pro-max-skill/cli/assets/skills/design-system",
+      "original_skill_file": "ui-ux-pro-max-skill/cli/assets/skills/design-system/SKILL.md",
+      "original_name": "design-system",
+      "purpose": "Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacing/typography scales, component specs, strategic slide creation. Use for design tokens, systematic design, brand-compliant presentations.",
+      "related_files": [
+        "ui-ux-pro-max-skill/cli/assets/skills/design-system/SKILL.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/design-system/data/slide-backgrounds.csv",
+        "ui-ux-pro-max-skill/cli/assets/skills/design-system/data/slide-charts.csv",
+        "ui-ux-pro-max-skill/cli/assets/skills/design-system/data/slide-color-logic.csv",
+        "ui-ux-pro-max-skill/cli/assets/skills/design-system/data/slide-copy.csv",
+        "ui-ux-pro-max-skill/cli/assets/skills/design-system/data/slide-layout-logic.csv",
+        "ui-ux-pro-max-skill/cli/assets/skills/design-system/data/slide-layouts.csv",
+        "ui-ux-pro-max-skill/cli/assets/skills/design-system/data/slide-strategies.csv",
+        "ui-ux-pro-max-skill/cli/assets/skills/design-system/data/slide-typography.csv",
+        "ui-ux-pro-max-skill/cli/assets/skills/design-system/references/component-specs.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/design-system/references/component-tokens.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/design-system/references/primitive-tokens.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/design-system/references/semantic-tokens.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/design-system/references/states-and-variants.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/design-system/references/tailwind-integration.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/design-system/references/token-architecture.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/design-system/scripts/embed-tokens.cjs",
+        "ui-ux-pro-max-skill/cli/assets/skills/design-system/scripts/fetch-background.py",
+        "ui-ux-pro-max-skill/cli/assets/skills/design-system/scripts/generate-slide.py",
+        "ui-ux-pro-max-skill/cli/assets/skills/design-system/scripts/generate-tokens.cjs",
+        "ui-ux-pro-max-skill/cli/assets/skills/design-system/scripts/html-token-validator.py",
+        "ui-ux-pro-max-skill/cli/assets/skills/design-system/scripts/search-slides.py",
+        "ui-ux-pro-max-skill/cli/assets/skills/design-system/scripts/slide-token-validator.py",
+        "ui-ux-pro-max-skill/cli/assets/skills/design-system/scripts/slide_search_core.py",
+        "ui-ux-pro-max-skill/cli/assets/skills/design-system/scripts/validate-tokens.cjs",
+        "ui-ux-pro-max-skill/cli/assets/skills/design-system/templates/design-tokens-starter.json"
+      ],
+      "dependencies": [
+        "brand",
+        "design",
+        "handoff",
+        "implement",
+        "slides",
+        "ui-styling"
+      ],
+      "category": "frontend-ui-design",
+      "new_path": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/cli/assets/skills/design-system",
+      "new_skill_file": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/cli/assets/skills/design-system/SKILL.md"
+    },
+    {
+      "original_path": "ui-ux-pro-max-skill/cli/assets/skills/design",
+      "original_skill_file": "ui-ux-pro-max-skill/cli/assets/skills/design/SKILL.md",
+      "original_name": "design",
+      "purpose": "Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.js), banner design (22 styles, social/ads/web/print), icon design (15 styles, SVG, Gemini 3.1 Pro), social photos (HTML→screenshot, multi-platform). Actions: design logo, create CIP, generate mockups, build slides, design banner, generate icon, create social photos, social media images, brand identity, design system. Platforms: Facebook, Twitter, LinkedIn, YouTube, Instagram, Pinterest, TikTok, Threads, Google Ads.",
+      "related_files": [
+        "ui-ux-pro-max-skill/cli/assets/skills/design/SKILL.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/design/references/banner-sizes-and-styles.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/design/references/cip-deliverable-guide.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/design/references/cip-design.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/design/references/cip-prompt-engineering.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/design/references/cip-style-guide.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/design/references/design-routing.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/design/references/icon-design.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/design/references/logo-color-psychology.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/design/references/logo-design.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/design/references/logo-prompt-engineering.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/design/references/logo-style-guide.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/design/references/slides-copywriting-formulas.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/design/references/slides-create.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/design/references/slides-html-template.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/design/references/slides-layout-patterns.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/design/references/slides-strategies.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/design/references/slides.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/design/references/social-photos-design.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/design/scripts/cip/core.py",
+        "ui-ux-pro-max-skill/cli/assets/skills/design/scripts/cip/generate.py",
+        "ui-ux-pro-max-skill/cli/assets/skills/design/scripts/cip/render-html.py",
+        "ui-ux-pro-max-skill/cli/assets/skills/design/scripts/cip/search.py",
+        "ui-ux-pro-max-skill/cli/assets/skills/design/scripts/icon/generate.py",
+        "ui-ux-pro-max-skill/cli/assets/skills/design/scripts/logo/core.py",
+        "ui-ux-pro-max-skill/cli/assets/skills/design/scripts/logo/generate.py",
+        "ui-ux-pro-max-skill/cli/assets/skills/design/scripts/logo/search.py",
+        "ui-ux-pro-max-skill/cli/assets/skills/design/data/cip/deliverables.csv",
+        "ui-ux-pro-max-skill/cli/assets/skills/design/data/cip/industries.csv",
+        "ui-ux-pro-max-skill/cli/assets/skills/design/data/cip/mockup-contexts.csv",
+        "ui-ux-pro-max-skill/cli/assets/skills/design/data/cip/styles.csv",
+        "ui-ux-pro-max-skill/cli/assets/skills/design/data/icon/styles.csv",
+        "ui-ux-pro-max-skill/cli/assets/skills/design/data/logo/colors.csv",
+        "ui-ux-pro-max-skill/cli/assets/skills/design/data/logo/industries.csv",
+        "ui-ux-pro-max-skill/cli/assets/skills/design/data/logo/styles.csv"
+      ],
+      "dependencies": [
+        "brand",
+        "design-system",
+        "frontend-design",
+        "implement",
+        "review",
+        "slides",
+        "ui-styling",
+        "ui-ux-pro-max"
+      ],
+      "category": "frontend-ui-design",
+      "new_path": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/cli/assets/skills/design",
+      "new_skill_file": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/cli/assets/skills/design/SKILL.md"
+    },
+    {
+      "original_path": "ui-ux-pro-max-skill/cli/assets/skills/slides",
+      "original_skill_file": "ui-ux-pro-max-skill/cli/assets/skills/slides/SKILL.md",
+      "original_name": "slides",
+      "purpose": "Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies.",
+      "related_files": [
+        "ui-ux-pro-max-skill/cli/assets/skills/slides/SKILL.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/slides/references/copywriting-formulas.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/slides/references/create.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/slides/references/html-template.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/slides/references/layout-patterns.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/slides/references/slide-strategies.md"
+      ],
+      "dependencies": [
+        "design"
+      ],
+      "category": "frontend-ui-design",
+      "new_path": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/cli/assets/skills/slides",
+      "new_skill_file": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/cli/assets/skills/slides/SKILL.md"
+    },
+    {
+      "original_path": "ui-ux-pro-max-skill/cli/assets/skills/ui-styling",
+      "original_skill_file": "ui-ux-pro-max-skill/cli/assets/skills/ui-styling/SKILL.md",
+      "original_name": "ui-styling",
+      "purpose": "Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs. Use when building user interfaces, implementing design systems, creating responsive layouts, adding accessible components (dialogs, dropdowns, forms, tables), customizing themes and colors, implementing dark mode, generating visual designs and posters, or establishing consistent styling patterns across applications.",
+      "related_files": [
+        "ui-ux-pro-max-skill/cli/assets/skills/ui-styling/LICENSE.txt",
+        "ui-ux-pro-max-skill/cli/assets/skills/ui-styling/SKILL.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/ui-styling/references/canvas-design-system.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/ui-styling/references/shadcn-accessibility.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/ui-styling/references/shadcn-components.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/ui-styling/references/shadcn-theming.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/ui-styling/references/tailwind-customization.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/ui-styling/references/tailwind-responsive.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/ui-styling/references/tailwind-utilities.md",
+        "ui-ux-pro-max-skill/cli/assets/skills/ui-styling/scripts/requirements.txt",
+        "ui-ux-pro-max-skill/cli/assets/skills/ui-styling/scripts/shadcn_add.py",
+        "ui-ux-pro-max-skill/cli/assets/skills/ui-styling/scripts/tailwind_config_gen.py",
+        "ui-ux-pro-max-skill/cli/assets/skills/ui-styling/scripts/tests/coverage-ui.json",
+        "ui-ux-pro-max-skill/cli/assets/skills/ui-styling/scripts/tests/requirements.txt",
+        "ui-ux-pro-max-skill/cli/assets/skills/ui-styling/scripts/tests/test_shadcn_add.py",
+        "ui-ux-pro-max-skill/cli/assets/skills/ui-styling/scripts/tests/test_tailwind_config_gen.py"
+      ],
+      "dependencies": [
+        "brand",
+        "design",
+        "design-system",
+        "implement"
+      ],
+      "category": "frontend-ui-design",
+      "new_path": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/cli/assets/skills/ui-styling",
+      "new_skill_file": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/cli/assets/skills/ui-styling/SKILL.md"
+    },
+    {
+      "original_path": "ui-ux-pro-max",
+      "original_skill_file": "ui-ux-pro-max/SKILL.md",
+      "original_name": "ui-ux-pro-max",
+      "purpose": "UI/UX design intelligence for web and mobile. Includes 50+ styles, 161 color palettes, 57 font pairings, 161 product types, 99 UX guidelines, and 25 chart types across 10 stacks (React, Next.js, Vue, Svelte, SwiftUI, React Native, Flutter, Tailwind, shadcn/ui, and HTML/CSS). Actions: plan, build, create, design, implement, review, fix, improve, optimize, enhance, refactor, and check UI/UX code. Projects: website, landing page, dashboard, admin panel, e-commerce, SaaS, portfolio, blog, and mobile app. Elements: button, modal, navbar, sidebar, card, table, form, and chart. Styles: glassmorphism, claymorphism, minimalism, brutalism, neumorphism, bento grid, dark mode, responsive, skeuomorphism, and flat design. Topics: color systems, accessibility, animation, layout, typography, font pairing, spacing, interaction states, shadow, and gradient. Integrations: shadcn/ui MCP for component search and examples.",
+      "related_files": [
+        "ui-ux-pro-max/data",
+        "ui-ux-pro-max/scripts",
+        "ui-ux-pro-max/SKILL.md"
+      ],
+      "dependencies": [
+        "brand",
+        "design",
+        "design-system",
+        "implement",
+        "review"
+      ],
+      "category": "frontend-ui-design",
+      "new_path": "organized-skills/frontend-ui-design/ui-ux-pro-max",
+      "new_skill_file": "organized-skills/frontend-ui-design/ui-ux-pro-max/SKILL.md"
+    },
+    {
+      "original_path": "vanilla-js-safe-menu",
+      "original_skill_file": "vanilla-js-safe-menu/SKILL.md",
+      "original_name": "vanilla-js-safe-menu",
+      "purpose": "Safe Vanilla JS event-handling notes for mobile menus without external dependencies.",
+      "related_files": [
+        "vanilla-js-safe-menu/SKILL.md"
+      ],
+      "dependencies": [],
+      "category": "brand-content-creation",
+      "new_path": "organized-skills/brand-content-creation/vanilla-js-safe-menu",
+      "new_skill_file": "organized-skills/brand-content-creation/vanilla-js-safe-menu/SKILL.md"
+    },
+    {
+      "original_path": "writing-beats",
+      "original_skill_file": "writing-beats/SKILL.md",
+      "original_name": "writing-beats",
+      "purpose": "Writing, exploit — assemble raw material into a journey of beats, grounding each term before a beat leans on it.",
+      "related_files": [
+        "writing-beats/SKILL.md"
+      ],
+      "dependencies": [
+        "review"
+      ],
+      "category": "brand-content-creation",
+      "new_path": "organized-skills/brand-content-creation/writing-beats",
+      "new_skill_file": "organized-skills/brand-content-creation/writing-beats/SKILL.md"
+    },
+    {
+      "original_path": "writing-fragments",
+      "original_skill_file": "writing-fragments/SKILL.md",
+      "original_name": "writing-fragments",
+      "purpose": "Writing, explore — mine raw fragments, no structure yet.",
+      "related_files": [
+        "writing-fragments/SKILL.md"
+      ],
+      "dependencies": [
+        "grilling"
+      ],
+      "category": "brand-content-creation",
+      "new_path": "organized-skills/brand-content-creation/writing-fragments",
+      "new_skill_file": "organized-skills/brand-content-creation/writing-fragments/SKILL.md"
+    },
+    {
+      "original_path": "writing-great-skills",
+      "original_skill_file": "writing-great-skills/SKILL.md",
+      "original_name": "writing-great-skills",
+      "purpose": "Reference for writing and editing skills well — the vocabulary and principles that make a skill predictable.",
+      "related_files": [
+        "writing-great-skills/GLOSSARY.md",
+        "writing-great-skills/SKILL.md"
+      ],
+      "dependencies": [
+        "review",
+        "tdd"
+      ],
+      "category": "knowledge-learning-writing",
+      "new_path": "organized-skills/knowledge-learning-writing/writing-great-skills",
+      "new_skill_file": "organized-skills/knowledge-learning-writing/writing-great-skills/SKILL.md"
+    },
+    {
+      "original_path": "writing-shape",
+      "original_skill_file": "writing-shape/SKILL.md",
+      "original_name": "writing-shape",
+      "purpose": "Writing, exploit — shape raw material into an article, paragraph by paragraph.",
+      "related_files": [
+        "writing-shape/SKILL.md"
+      ],
+      "dependencies": [
+        "grilling"
+      ],
+      "category": "brand-content-creation",
+      "new_path": "organized-skills/brand-content-creation/writing-shape",
+      "new_skill_file": "organized-skills/brand-content-creation/writing-shape/SKILL.md"
+    }
+  ],
+  "mapping": [
+    {
+      "original_path": ".system/imagegen",
+      "new_path": "organized-skills/brand-content-creation/.system/imagegen",
+      "category": "brand-content-creation",
+      "original_name": "imagegen"
+    },
+    {
+      "original_path": ".system/openai-docs",
+      "new_path": "organized-skills/product-planning-issues/.system/openai-docs",
+      "category": "product-planning-issues",
+      "original_name": "openai-docs"
+    },
+    {
+      "original_path": ".system/plugin-creator",
+      "new_path": "organized-skills/automation-integrations-tools/.system/plugin-creator",
+      "category": "automation-integrations-tools",
+      "original_name": "plugin-creator"
+    },
+    {
+      "original_path": ".system/skill-creator",
+      "new_path": "organized-skills/knowledge-learning-writing/.system/skill-creator",
+      "category": "knowledge-learning-writing",
+      "original_name": "skill-creator"
+    },
+    {
+      "original_path": ".system/skill-installer",
+      "new_path": "organized-skills/automation-integrations-tools/.system/skill-installer",
+      "category": "automation-integrations-tools",
+      "original_name": "skill-installer"
+    },
+    {
+      "original_path": "01-frontend-design",
+      "new_path": "organized-skills/frontend-ui-design/01-frontend-design",
+      "category": "frontend-ui-design",
+      "original_name": "frontend-design"
+    },
+    {
+      "original_path": "02-responsive-design",
+      "new_path": "organized-skills/responsive-mobile-navigation/02-responsive-design",
+      "category": "responsive-mobile-navigation",
+      "original_name": "responsive-design"
+    },
+    {
+      "original_path": "03-web-design-guidelines",
+      "new_path": "organized-skills/frontend-ui-design/03-web-design-guidelines",
+      "category": "frontend-ui-design",
+      "original_name": "web-design-guidelines"
+    },
+    {
+      "original_path": "04-theme-factory",
+      "new_path": "organized-skills/frontend-ui-design/04-theme-factory",
+      "category": "frontend-ui-design",
+      "original_name": "theme-factory"
+    },
+    {
+      "original_path": "05-website-rebuild",
+      "new_path": "organized-skills/website-business-builds/05-website-rebuild",
+      "category": "website-business-builds",
+      "original_name": "website-rebuild"
+    },
+    {
+      "original_path": "06-local-business-rebuild",
+      "new_path": "organized-skills/website-business-builds/06-local-business-rebuild",
+      "category": "website-business-builds",
+      "original_name": "local-business-rebuild"
+    },
+    {
+      "original_path": "07-azerbaijan-website-build",
+      "new_path": "organized-skills/website-business-builds/07-azerbaijan-website-build",
+      "category": "website-business-builds",
+      "original_name": "azerbaijan-website-build"
+    },
+    {
+      "original_path": "08-design-system-generator",
+      "new_path": "organized-skills/frontend-ui-design/08-design-system-generator",
+      "category": "frontend-ui-design",
+      "original_name": "design-system-generator"
+    },
+    {
+      "original_path": "ask-matt",
+      "new_path": "organized-skills/skill-authoring-meta/ask-matt",
+      "category": "skill-authoring-meta",
+      "original_name": "ask-matt"
+    },
+    {
+      "original_path": "banner-design",
+      "new_path": "organized-skills/brand-content-creation/banner-design",
+      "category": "brand-content-creation",
+      "original_name": "banner-design"
+    },
+    {
+      "original_path": "brand",
+      "new_path": "organized-skills/brand-content-creation/brand",
+      "category": "brand-content-creation",
+      "original_name": "brand"
+    },
+    {
+      "original_path": "claude-design-auditor-skill",
+      "new_path": "organized-skills/frontend-ui-design/claude-design-auditor-skill",
+      "category": "frontend-ui-design",
+      "original_name": "design-auditor"
+    },
+    {
+      "original_path": "codebase-design",
+      "new_path": "organized-skills/engineering-workflows/codebase-design",
+      "category": "engineering-workflows",
+      "original_name": "codebase-design"
+    },
+    {
+      "original_path": "contact-location-section",
+      "new_path": "organized-skills/website-business-builds/contact-location-section",
+      "category": "website-business-builds",
+      "original_name": "contact-location-section"
+    },
+    {
+      "original_path": "decision-mapping",
+      "new_path": "organized-skills/product-planning-issues/decision-mapping",
+      "category": "product-planning-issues",
+      "original_name": "decision-mapping"
+    },
+    {
+      "original_path": "design-an-interface",
+      "new_path": "organized-skills/engineering-workflows/design-an-interface",
+      "category": "engineering-workflows",
+      "original_name": "design-an-interface"
+    },
+    {
+      "original_path": "design-system",
+      "new_path": "organized-skills/frontend-ui-design/design-system",
+      "category": "frontend-ui-design",
+      "original_name": "design-system"
+    },
+    {
+      "original_path": "design",
+      "new_path": "organized-skills/brand-content-creation/design",
+      "category": "brand-content-creation",
+      "original_name": "design"
+    },
+    {
+      "original_path": "diagnosing-bugs",
+      "new_path": "organized-skills/code-quality-testing/diagnosing-bugs",
+      "category": "code-quality-testing",
+      "original_name": "diagnosing-bugs"
+    },
+    {
+      "original_path": "domain-modeling",
+      "new_path": "organized-skills/engineering-workflows/domain-modeling",
+      "category": "engineering-workflows",
+      "original_name": "domain-modeling"
+    },
+    {
+      "original_path": "edit-article",
+      "new_path": "organized-skills/brand-content-creation/edit-article",
+      "category": "brand-content-creation",
+      "original_name": "edit-article"
+    },
+    {
+      "original_path": "frontend-design",
+      "new_path": "organized-skills/frontend-ui-design/frontend-design",
+      "category": "frontend-ui-design",
+      "original_name": "frontend-design"
+    },
+    {
+      "original_path": "git-guardrails-claude-code",
+      "new_path": "organized-skills/code-quality-testing/git-guardrails-claude-code",
+      "category": "code-quality-testing",
+      "original_name": "git-guardrails-claude-code"
+    },
+    {
+      "original_path": "grill-me",
+      "new_path": "organized-skills/automation-integrations-tools/grill-me",
+      "category": "automation-integrations-tools",
+      "original_name": "grill-me"
+    },
+    {
+      "original_path": "grill-with-docs",
+      "new_path": "organized-skills/knowledge-learning-writing/grill-with-docs",
+      "category": "knowledge-learning-writing",
+      "original_name": "grill-with-docs"
+    },
+    {
+      "original_path": "grilling",
+      "new_path": "organized-skills/engineering-workflows/grilling",
+      "category": "engineering-workflows",
+      "original_name": "grilling"
+    },
+    {
+      "original_path": "handoff",
+      "new_path": "organized-skills/product-planning-issues/handoff",
+      "category": "product-planning-issues",
+      "original_name": "handoff"
+    },
+    {
+      "original_path": "humanizer",
+      "new_path": "organized-skills/brand-content-creation/humanizer",
+      "category": "brand-content-creation",
+      "original_name": "humanizer"
+    },
+    {
+      "original_path": "implement",
+      "new_path": "organized-skills/engineering-workflows/implement",
+      "category": "engineering-workflows",
+      "original_name": "implement"
+    },
+    {
+      "original_path": "improve-codebase-architecture",
+      "new_path": "organized-skills/engineering-workflows/improve-codebase-architecture",
+      "category": "engineering-workflows",
+      "original_name": "improve-codebase-architecture"
+    },
+    {
+      "original_path": "loop-me",
+      "new_path": "organized-skills/product-planning-issues/loop-me",
+      "category": "product-planning-issues",
+      "original_name": "loop-me"
+    },
+    {
+      "original_path": "material-3",
+      "new_path": "organized-skills/frontend-ui-design/material-3",
+      "category": "frontend-ui-design",
+      "original_name": "material-3"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/deprecated/design-an-interface",
+      "new_path": "organized-skills/engineering-workflows/mattpocock-skills/skills/deprecated/design-an-interface",
+      "category": "engineering-workflows",
+      "original_name": "design-an-interface"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/deprecated/qa",
+      "new_path": "organized-skills/product-planning-issues/mattpocock-skills/skills/deprecated/qa",
+      "category": "product-planning-issues",
+      "original_name": "qa"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/deprecated/request-refactor-plan",
+      "new_path": "organized-skills/code-quality-testing/mattpocock-skills/skills/deprecated/request-refactor-plan",
+      "category": "code-quality-testing",
+      "original_name": "request-refactor-plan"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/deprecated/ubiquitous-language",
+      "new_path": "organized-skills/knowledge-learning-writing/mattpocock-skills/skills/deprecated/ubiquitous-language",
+      "category": "knowledge-learning-writing",
+      "original_name": "ubiquitous-language"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/engineering/ask-matt",
+      "new_path": "organized-skills/skill-authoring-meta/mattpocock-skills/skills/engineering/ask-matt",
+      "category": "skill-authoring-meta",
+      "original_name": "ask-matt"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/engineering/codebase-design",
+      "new_path": "organized-skills/engineering-workflows/mattpocock-skills/skills/engineering/codebase-design",
+      "category": "engineering-workflows",
+      "original_name": "codebase-design"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/engineering/diagnosing-bugs",
+      "new_path": "organized-skills/code-quality-testing/mattpocock-skills/skills/engineering/diagnosing-bugs",
+      "category": "code-quality-testing",
+      "original_name": "diagnosing-bugs"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/engineering/domain-modeling",
+      "new_path": "organized-skills/engineering-workflows/mattpocock-skills/skills/engineering/domain-modeling",
+      "category": "engineering-workflows",
+      "original_name": "domain-modeling"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/engineering/grill-with-docs",
+      "new_path": "organized-skills/skill-authoring-meta/mattpocock-skills/skills/engineering/grill-with-docs",
+      "category": "skill-authoring-meta",
+      "original_name": "grill-with-docs"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/engineering/implement",
+      "new_path": "organized-skills/engineering-workflows/mattpocock-skills/skills/engineering/implement",
+      "category": "engineering-workflows",
+      "original_name": "implement"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/engineering/improve-codebase-architecture",
+      "new_path": "organized-skills/engineering-workflows/mattpocock-skills/skills/engineering/improve-codebase-architecture",
+      "category": "engineering-workflows",
+      "original_name": "improve-codebase-architecture"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/engineering/prototype",
+      "new_path": "organized-skills/engineering-workflows/mattpocock-skills/skills/engineering/prototype",
+      "category": "engineering-workflows",
+      "original_name": "prototype"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/engineering/resolving-merge-conflicts",
+      "new_path": "organized-skills/code-quality-testing/mattpocock-skills/skills/engineering/resolving-merge-conflicts",
+      "category": "code-quality-testing",
+      "original_name": "resolving-merge-conflicts"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/engineering/setup-matt-pocock-skills",
+      "new_path": "organized-skills/skill-authoring-meta/mattpocock-skills/skills/engineering/setup-matt-pocock-skills",
+      "category": "skill-authoring-meta",
+      "original_name": "setup-matt-pocock-skills"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/engineering/tdd",
+      "new_path": "organized-skills/code-quality-testing/mattpocock-skills/skills/engineering/tdd",
+      "category": "code-quality-testing",
+      "original_name": "tdd"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/engineering/to-issues",
+      "new_path": "organized-skills/product-planning-issues/mattpocock-skills/skills/engineering/to-issues",
+      "category": "product-planning-issues",
+      "original_name": "to-issues"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/engineering/to-prd",
+      "new_path": "organized-skills/product-planning-issues/mattpocock-skills/skills/engineering/to-prd",
+      "category": "product-planning-issues",
+      "original_name": "to-prd"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/engineering/triage",
+      "new_path": "organized-skills/product-planning-issues/mattpocock-skills/skills/engineering/triage",
+      "category": "product-planning-issues",
+      "original_name": "triage"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/in-progress/decision-mapping",
+      "new_path": "organized-skills/product-planning-issues/mattpocock-skills/skills/in-progress/decision-mapping",
+      "category": "product-planning-issues",
+      "original_name": "decision-mapping"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/in-progress/loop-me",
+      "new_path": "organized-skills/skill-authoring-meta/mattpocock-skills/skills/in-progress/loop-me",
+      "category": "skill-authoring-meta",
+      "original_name": "loop-me"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/in-progress/review",
+      "new_path": "organized-skills/code-quality-testing/mattpocock-skills/skills/in-progress/review",
+      "category": "code-quality-testing",
+      "original_name": "review"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/in-progress/writing-beats",
+      "new_path": "organized-skills/knowledge-learning-writing/mattpocock-skills/skills/in-progress/writing-beats",
+      "category": "knowledge-learning-writing",
+      "original_name": "writing-beats"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/in-progress/writing-fragments",
+      "new_path": "organized-skills/knowledge-learning-writing/mattpocock-skills/skills/in-progress/writing-fragments",
+      "category": "knowledge-learning-writing",
+      "original_name": "writing-fragments"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/in-progress/writing-shape",
+      "new_path": "organized-skills/knowledge-learning-writing/mattpocock-skills/skills/in-progress/writing-shape",
+      "category": "knowledge-learning-writing",
+      "original_name": "writing-shape"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/misc/git-guardrails-claude-code",
+      "new_path": "organized-skills/code-quality-testing/mattpocock-skills/skills/misc/git-guardrails-claude-code",
+      "category": "code-quality-testing",
+      "original_name": "git-guardrails-claude-code"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/misc/migrate-to-shoehorn",
+      "new_path": "organized-skills/code-quality-testing/mattpocock-skills/skills/misc/migrate-to-shoehorn",
+      "category": "code-quality-testing",
+      "original_name": "migrate-to-shoehorn"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/misc/scaffold-exercises",
+      "new_path": "organized-skills/skill-authoring-meta/mattpocock-skills/skills/misc/scaffold-exercises",
+      "category": "skill-authoring-meta",
+      "original_name": "scaffold-exercises"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/misc/setup-pre-commit",
+      "new_path": "organized-skills/code-quality-testing/mattpocock-skills/skills/misc/setup-pre-commit",
+      "category": "code-quality-testing",
+      "original_name": "setup-pre-commit"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/personal/edit-article",
+      "new_path": "organized-skills/skill-authoring-meta/mattpocock-skills/skills/personal/edit-article",
+      "category": "skill-authoring-meta",
+      "original_name": "edit-article"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/personal/obsidian-vault",
+      "new_path": "organized-skills/knowledge-learning-writing/mattpocock-skills/skills/personal/obsidian-vault",
+      "category": "knowledge-learning-writing",
+      "original_name": "obsidian-vault"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/productivity/grill-me",
+      "new_path": "organized-skills/skill-authoring-meta/mattpocock-skills/skills/productivity/grill-me",
+      "category": "skill-authoring-meta",
+      "original_name": "grill-me"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/productivity/grilling",
+      "new_path": "organized-skills/skill-authoring-meta/mattpocock-skills/skills/productivity/grilling",
+      "category": "skill-authoring-meta",
+      "original_name": "grilling"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/productivity/handoff",
+      "new_path": "organized-skills/engineering-workflows/mattpocock-skills/skills/productivity/handoff",
+      "category": "engineering-workflows",
+      "original_name": "handoff"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/productivity/teach",
+      "new_path": "organized-skills/knowledge-learning-writing/mattpocock-skills/skills/productivity/teach",
+      "category": "knowledge-learning-writing",
+      "original_name": "teach"
+    },
+    {
+      "original_path": "mattpocock-skills/skills/productivity/writing-great-skills",
+      "new_path": "organized-skills/knowledge-learning-writing/mattpocock-skills/skills/productivity/writing-great-skills",
+      "category": "knowledge-learning-writing",
+      "original_name": "writing-great-skills"
+    },
+    {
+      "original_path": "migrate-to-shoehorn",
+      "new_path": "organized-skills/code-quality-testing/migrate-to-shoehorn",
+      "category": "code-quality-testing",
+      "original_name": "migrate-to-shoehorn"
+    },
+    {
+      "original_path": "mobile-bootstrap-offcanvas-navbar",
+      "new_path": "organized-skills/responsive-mobile-navigation/mobile-bootstrap-offcanvas-navbar",
+      "category": "responsive-mobile-navigation",
+      "original_name": "mobile-bootstrap-offcanvas-navbar"
+    },
+    {
+      "original_path": "mobile-hamburger-navigation",
+      "new_path": "organized-skills/responsive-mobile-navigation/mobile-hamburger-navigation",
+      "category": "responsive-mobile-navigation",
+      "original_name": "mobile-hamburger-navigation"
+    },
+    {
+      "original_path": "mobile-headlessui-accessible-overlay",
+      "new_path": "organized-skills/responsive-mobile-navigation/mobile-headlessui-accessible-overlay",
+      "category": "responsive-mobile-navigation",
+      "original_name": "mobile-headlessui-accessible-overlay"
+    },
+    {
+      "original_path": "mobile-ionic-gesture-scroll",
+      "new_path": "organized-skills/responsive-mobile-navigation/mobile-ionic-gesture-scroll",
+      "category": "responsive-mobile-navigation",
+      "original_name": "mobile-ionic-gesture-scroll"
+    },
+    {
+      "original_path": "mobile-mui-drawer-repair",
+      "new_path": "organized-skills/responsive-mobile-navigation/mobile-mui-drawer-repair",
+      "category": "responsive-mobile-navigation",
+      "original_name": "mobile-mui-drawer-repair"
+    },
+    {
+      "original_path": "mobile-only-responsive-navigation",
+      "new_path": "organized-skills/responsive-mobile-navigation/mobile-only-responsive-navigation",
+      "category": "responsive-mobile-navigation",
+      "original_name": "mobile-only-responsive-navigation"
+    },
+    {
+      "original_path": "mobile-sticky-drawer-theme-glitch",
+      "new_path": "organized-skills/frontend-ui-design/mobile-sticky-drawer-theme-glitch",
+      "category": "frontend-ui-design",
+      "original_name": "mobile-sticky-drawer-theme-glitch"
+    },
+    {
+      "original_path": "mobile-swiper-touch-conflicts",
+      "new_path": "organized-skills/responsive-mobile-navigation/mobile-swiper-touch-conflicts",
+      "category": "responsive-mobile-navigation",
+      "original_name": "mobile-swiper-touch-conflicts"
+    },
+    {
+      "original_path": "mobile-tailwind-responsive-policy",
+      "new_path": "organized-skills/responsive-mobile-navigation/mobile-tailwind-responsive-policy",
+      "category": "responsive-mobile-navigation",
+      "original_name": "mobile-tailwind-responsive-policy"
+    },
+    {
+      "original_path": "mobile-ui-debugging",
+      "new_path": "organized-skills/responsive-mobile-navigation/mobile-ui-debugging",
+      "category": "responsive-mobile-navigation",
+      "original_name": "mobile-ui-debugging"
+    },
+    {
+      "original_path": "mobile-ux-responsive-navigation-notes",
+      "new_path": "organized-skills/responsive-mobile-navigation/mobile-ux-responsive-navigation-notes",
+      "category": "responsive-mobile-navigation",
+      "original_name": "mobile-ux-responsive-navigation-notes"
+    },
+    {
+      "original_path": "obsidian-vault",
+      "new_path": "organized-skills/knowledge-learning-writing/obsidian-vault",
+      "category": "knowledge-learning-writing",
+      "original_name": "obsidian-vault"
+    },
+    {
+      "original_path": "persian-corporate-copy-ui-polish",
+      "new_path": "organized-skills/brand-content-creation/persian-corporate-copy-ui-polish",
+      "category": "brand-content-creation",
+      "original_name": "persian-corporate-copy-ui-polish"
+    },
+    {
+      "original_path": "persian-engineering-corporate-site",
+      "new_path": "organized-skills/website-business-builds/persian-engineering-corporate-site",
+      "category": "website-business-builds",
+      "original_name": "persian-engineering-corporate-site"
+    },
+    {
+      "original_path": "prototype",
+      "new_path": "organized-skills/engineering-workflows/prototype",
+      "category": "engineering-workflows",
+      "original_name": "prototype"
+    },
+    {
+      "original_path": "qa",
+      "new_path": "organized-skills/product-planning-issues/qa",
+      "category": "product-planning-issues",
+      "original_name": "qa"
+    },
+    {
+      "original_path": "request-refactor-plan",
+      "new_path": "organized-skills/code-quality-testing/request-refactor-plan",
+      "category": "code-quality-testing",
+      "original_name": "request-refactor-plan"
+    },
+    {
+      "original_path": "resolving-merge-conflicts",
+      "new_path": "organized-skills/code-quality-testing/resolving-merge-conflicts",
+      "category": "code-quality-testing",
+      "original_name": "resolving-merge-conflicts"
+    },
+    {
+      "original_path": "responsive-css-mobile-viewport",
+      "new_path": "organized-skills/responsive-mobile-navigation/responsive-css-mobile-viewport",
+      "category": "responsive-mobile-navigation",
+      "original_name": "responsive-css-mobile-viewport"
+    },
+    {
+      "original_path": "review",
+      "new_path": "organized-skills/code-quality-testing/review",
+      "category": "code-quality-testing",
+      "original_name": "review"
+    },
+    {
+      "original_path": "scaffold-exercises",
+      "new_path": "organized-skills/engineering-workflows/scaffold-exercises",
+      "category": "engineering-workflows",
+      "original_name": "scaffold-exercises"
+    },
+    {
+      "original_path": "setup-matt-pocock-skills",
+      "new_path": "organized-skills/skill-authoring-meta/setup-matt-pocock-skills",
+      "category": "skill-authoring-meta",
+      "original_name": "setup-matt-pocock-skills"
+    },
+    {
+      "original_path": "setup-pre-commit",
+      "new_path": "organized-skills/code-quality-testing/setup-pre-commit",
+      "category": "code-quality-testing",
+      "original_name": "setup-pre-commit"
+    },
+    {
+      "original_path": "slides",
+      "new_path": "organized-skills/brand-content-creation/slides",
+      "category": "brand-content-creation",
+      "original_name": "slides"
+    },
+    {
+      "original_path": "static-project-gallery-upload",
+      "new_path": "organized-skills/website-business-builds/static-project-gallery-upload",
+      "category": "website-business-builds",
+      "original_name": "static-project-gallery-upload"
+    },
+    {
+      "original_path": "tdd",
+      "new_path": "organized-skills/code-quality-testing/tdd",
+      "category": "code-quality-testing",
+      "original_name": "tdd"
+    },
+    {
+      "original_path": "teach",
+      "new_path": "organized-skills/knowledge-learning-writing/teach",
+      "category": "knowledge-learning-writing",
+      "original_name": "teach"
+    },
+    {
+      "original_path": "to-issues",
+      "new_path": "organized-skills/skill-authoring-meta/to-issues",
+      "category": "skill-authoring-meta",
+      "original_name": "to-issues"
+    },
+    {
+      "original_path": "to-prd",
+      "new_path": "organized-skills/skill-authoring-meta/to-prd",
+      "category": "skill-authoring-meta",
+      "original_name": "to-prd"
+    },
+    {
+      "original_path": "triage",
+      "new_path": "organized-skills/skill-authoring-meta/triage",
+      "category": "skill-authoring-meta",
+      "original_name": "triage"
+    },
+    {
+      "original_path": "ubiquitous-language",
+      "new_path": "organized-skills/knowledge-learning-writing/ubiquitous-language",
+      "category": "knowledge-learning-writing",
+      "original_name": "ubiquitous-language"
+    },
+    {
+      "original_path": "ui-styling",
+      "new_path": "organized-skills/frontend-ui-design/ui-styling",
+      "category": "frontend-ui-design",
+      "original_name": "ui-styling"
+    },
+    {
+      "original_path": "ui-ux-pro-max-skill/.claude/skills/banner-design",
+      "new_path": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/.claude/skills/banner-design",
+      "category": "frontend-ui-design",
+      "original_name": "banner-design"
+    },
+    {
+      "original_path": "ui-ux-pro-max-skill/.claude/skills/brand",
+      "new_path": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/.claude/skills/brand",
+      "category": "frontend-ui-design",
+      "original_name": "brand"
+    },
+    {
+      "original_path": "ui-ux-pro-max-skill/.claude/skills/design-system",
+      "new_path": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/.claude/skills/design-system",
+      "category": "frontend-ui-design",
+      "original_name": "design-system"
+    },
+    {
+      "original_path": "ui-ux-pro-max-skill/.claude/skills/design",
+      "new_path": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/.claude/skills/design",
+      "category": "frontend-ui-design",
+      "original_name": "design"
+    },
+    {
+      "original_path": "ui-ux-pro-max-skill/.claude/skills/slides",
+      "new_path": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/.claude/skills/slides",
+      "category": "frontend-ui-design",
+      "original_name": "slides"
+    },
+    {
+      "original_path": "ui-ux-pro-max-skill/.claude/skills/ui-styling",
+      "new_path": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/.claude/skills/ui-styling",
+      "category": "frontend-ui-design",
+      "original_name": "ui-styling"
+    },
+    {
+      "original_path": "ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max",
+      "new_path": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max",
+      "category": "frontend-ui-design",
+      "original_name": "ui-ux-pro-max"
+    },
+    {
+      "original_path": "ui-ux-pro-max-skill/cli/assets/skills/banner-design",
+      "new_path": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/cli/assets/skills/banner-design",
+      "category": "frontend-ui-design",
+      "original_name": "banner-design"
+    },
+    {
+      "original_path": "ui-ux-pro-max-skill/cli/assets/skills/brand",
+      "new_path": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/cli/assets/skills/brand",
+      "category": "frontend-ui-design",
+      "original_name": "brand"
+    },
+    {
+      "original_path": "ui-ux-pro-max-skill/cli/assets/skills/design-system",
+      "new_path": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/cli/assets/skills/design-system",
+      "category": "frontend-ui-design",
+      "original_name": "design-system"
+    },
+    {
+      "original_path": "ui-ux-pro-max-skill/cli/assets/skills/design",
+      "new_path": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/cli/assets/skills/design",
+      "category": "frontend-ui-design",
+      "original_name": "design"
+    },
+    {
+      "original_path": "ui-ux-pro-max-skill/cli/assets/skills/slides",
+      "new_path": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/cli/assets/skills/slides",
+      "category": "frontend-ui-design",
+      "original_name": "slides"
+    },
+    {
+      "original_path": "ui-ux-pro-max-skill/cli/assets/skills/ui-styling",
+      "new_path": "organized-skills/frontend-ui-design/ui-ux-pro-max-skill/cli/assets/skills/ui-styling",
+      "category": "frontend-ui-design",
+      "original_name": "ui-styling"
+    },
+    {
+      "original_path": "ui-ux-pro-max",
+      "new_path": "organized-skills/frontend-ui-design/ui-ux-pro-max",
+      "category": "frontend-ui-design",
+      "original_name": "ui-ux-pro-max"
+    },
+    {
+      "original_path": "vanilla-js-safe-menu",
+      "new_path": "organized-skills/brand-content-creation/vanilla-js-safe-menu",
+      "category": "brand-content-creation",
+      "original_name": "vanilla-js-safe-menu"
+    },
+    {
+      "original_path": "writing-beats",
+      "new_path": "organized-skills/brand-content-creation/writing-beats",
+      "category": "brand-content-creation",
+      "original_name": "writing-beats"
+    },
+    {
+      "original_path": "writing-fragments",
+      "new_path": "organized-skills/brand-content-creation/writing-fragments",
+      "category": "brand-content-creation",
+      "original_name": "writing-fragments"
+    },
+    {
+      "original_path": "writing-great-skills",
+      "new_path": "organized-skills/knowledge-learning-writing/writing-great-skills",
+      "category": "knowledge-learning-writing",
+      "original_name": "writing-great-skills"
+    },
+    {
+      "original_path": "writing-shape",
+      "new_path": "organized-skills/brand-content-creation/writing-shape",
+      "category": "brand-content-creation",
+      "original_name": "writing-shape"
+    }
+  ]
+}

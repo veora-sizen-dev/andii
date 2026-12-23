@@ -1,0 +1,4 @@
+Final verification run 2026-12-12T00:21:22Z
+Command: gradle --no-daemon :app:testDebugUnitTest :feature:inbox:testDebugUnitTest :core:data:testDebugUnitTest :core:designsystem:testDebugUnitTest :feature:inbox:verifyRoborazziDebug -Probolectric.dependency.dir=/opt/robolectric-deps
+EXIT=0
+

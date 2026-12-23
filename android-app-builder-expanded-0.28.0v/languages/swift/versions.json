@@ -1,0 +1,15 @@
+{
+ "language_pack": "swift",
+ "name": "Swift",
+ "pinned": {
+  "language": "Swift 6.4.4 stable (14 Dec 2026, Xcode 27.3)",
+  "package_manager": "SPM (Swift Package Manager)",
+  "linters": [
+   "SwiftLint (.swiftlint.yml)"
+  ],
+  "formatters": [
+   "SwiftFormat (.swiftformat)"
+  ]
+ },
+ "note": "Do NOT bundle compilers/SDKs/IDEs. Bootstrap scripts install user-local toolchains only with explicit user action; verify-env only checks."
+}

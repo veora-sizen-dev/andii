@@ -1,0 +1,6 @@
+{
+ "kind": "easlanes",
+ "id": "P-24-28",
+ "name": "eas-release-lanes",
+ "arch": "generate"
+}

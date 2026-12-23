@@ -1,0 +1,13 @@
+{
+  "requests": 90,
+  "statuses": {
+    "200": 60,
+    "429": 30
+  },
+  "retry_after_present": true,
+  "sample_retry_after": [
+    "1",
+    "1",
+    "1"
+  ]
+}

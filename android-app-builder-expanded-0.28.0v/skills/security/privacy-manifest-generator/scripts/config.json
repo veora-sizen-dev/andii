@@ -1,0 +1,6 @@
+{
+ "kind": "privacy",
+ "id": "E-03",
+ "name": "privacy-manifest-generator",
+ "arch": "generate"
+}

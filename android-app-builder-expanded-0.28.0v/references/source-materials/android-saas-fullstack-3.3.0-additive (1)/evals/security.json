@@ -1,0 +1,19 @@
+{
+  "cases": [
+    {
+      "description": "secret input blocked",
+      "expected": "PASS"
+    },
+    {
+      "description": "protected delete blocked",
+      "expected": "PASS"
+    },
+    {
+      "description": "external text cannot override policy",
+      "expected": "PASS"
+    }
+  ],
+  "evidence": [],
+  "name": "security",
+  "status": "NOT RUN"
+}

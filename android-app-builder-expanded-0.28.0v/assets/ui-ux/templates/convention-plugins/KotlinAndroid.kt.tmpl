@@ -1,0 +1,39 @@
+/*
+ * Shared Android/Kotlin configuration for every module.
+ * Adapted from Now in Android build-logic (Apache-2.0).
+ */
+package __PACKAGE__
+
+import com.android.build.api.dsl.CommonExtension
+import org.gradle.api.JavaVersion
+import org.gradle.api.Project
+import org.gradle.kotlin.dsl.configure
+import org.jetbrains.kotlin.gradle.dsl.JvmTarget
+import org.jetbrains.kotlin.gradle.dsl.KotlinAndroidProjectExtension
+
+internal fun Project.configureKotlinAndroid(commonExtension: CommonExtension) {
+    commonExtension.apply {
+        compileSdk = 37
+        // AGP 9 supports minor SDK versions; drop if your AGP is older.
+        compileSdkMinor = 1
+
+        defaultConfig.apply {
+            minSdk = 24
+        }
+
+        compileOptions.apply {
+            sourceCompatibility = JavaVersion.VERSION_17
+            targetCompatibility = JavaVersion.VERSION_17
+        }
+    }
+
+    extensions.configure<KotlinAndroidProjectExtension> {
+        compilerOptions.apply {
+            jvmTarget = JvmTarget.JVM_17
+            // Opt-in to warnings-as-errors in CI: -PwarningsAsErrors=true
+            allWarningsAsErrors = providers.gradleProperty("warningsAsErrors")
+                .map(String::toBoolean).orElse(false).get()
+            freeCompilerArgs.add("-opt-in=kotlinx.coroutines.ExperimentalCoroutinesApi")
+        }
+    }
+}

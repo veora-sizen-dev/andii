@@ -1,0 +1,28 @@
+{
+  "schema_version": "android-app-builder-change-manifest/1",
+  "cycle": "010",
+  "version": "0.8.0",
+  "mode": "additive-audit",
+  "input_archive": "android-app-builder-expanded-0.7.0.skill",
+  "input_sha256": "35a3aa461a52d4d6adcae7ea99c9df6d1426d4b75851a0b0e6998c7a64bbb31f",
+  "preservation_policy": "all original ZIP member bytes and embedded source-archive bytes must remain unchanged",
+  "new_artifacts": [
+    "audit/GAP-MATRIX-0.8.0.md",
+    "audit/EXPANSION-BACKLOG-0.8.0.md",
+    "audit/DEPENDENCY-DECISION-REGISTER-0.8.0.md",
+    "audit/ACCEPTANCE-RUBRIC-0.8.0.md",
+    "audit/CLAIM-LEDGER-0.8.0.json",
+    "audit/PRESERVATION-REPORT-0.8.0.md",
+    "audit/CHANGE-MANIFEST-0.8.0.json",
+    "evals/audit/cases.json",
+    "scripts/audit/verify_preservation.py"
+  ],
+  "updated_continuity": [
+    "manifest.json",
+    "CHANGELOG.md",
+    "CHECKPOINT.md",
+    "EVOLUTION.md",
+    "HANDOFF.md"
+  ],
+  "status": "final-package-verification-required-at-build-time"
+}

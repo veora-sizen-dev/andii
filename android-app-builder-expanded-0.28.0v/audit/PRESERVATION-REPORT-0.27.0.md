@@ -1,0 +1,3 @@
+# 1. Preservation Report — 0.26.0v -> 0.27.0v
+
+Baseline: 4,537 files hashed from verified 0.26.0v. Identical: 4449; changed: 88 (pre-correction count; name/version corrections on 2026-12-23 touched only docs + SKILL.md frontmatter — see CHANGELOG correction note; re-count in audit/CHANGE-MANIFEST-0.27.0.json) (shared engine additive extension propagated to all run.py, validator EXPECTED, INDEX, dependency map, `.evolution/` state, continuity docs); missing: 0. New: 15 skill folders, 15 tests, references/{android,ios,hybrid,saas,shared}/ (5), SOURCES.md, STATE.md, audit gap/research reports. Accumulation rule honored: nothing deleted, shortened, or renamed.

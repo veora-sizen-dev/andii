@@ -1,0 +1,54 @@
+asyncapi: 3.1.0
+info:
+  title: Global AI SaaS Domain Events
+  version: 1.0.0
+  description: Provider-neutral events published through an outbox and durable broker.
+defaultContentType: application/json
+servers:
+  production:
+    host: events.example.invalid
+    protocol: kafka
+channels:
+  aiSessionMessageAccepted:
+    address: tenant.{workspaceId}.ai.session.message.accepted.v1
+    parameters:
+      workspaceId: {description: Workspace UUID}
+    messages:
+      messageAccepted: {$ref: '#/components/messages/MessageAccepted'}
+  usageFinalized:
+    address: tenant.{workspaceId}.usage.finalized.v1
+    parameters:
+      workspaceId: {description: Workspace UUID}
+    messages:
+      usageFinalized: {$ref: '#/components/messages/UsageFinalized'}
+operations:
+  publishMessageAccepted:
+    action: send
+    channel: { $ref: '#/channels/aiSessionMessageAccepted' }
+    messages: [{ $ref: '#/channels/aiSessionMessageAccepted/messages/messageAccepted' }]
+  publishUsageFinalized:
+    action: send
+    channel: { $ref: '#/channels/usageFinalized' }
+    messages: [{ $ref: '#/channels/usageFinalized/messages/usageFinalized' }]
+components:
+  messages:
+    MessageAccepted:
+      name: ai.session.message.accepted
+      title: Accepted user message
+      payload: {$ref: './domain-envelope.schema.json'}
+    UsageFinalized:
+      name: usage.finalized
+      title: Finalized usage record
+      payload:
+        allOf:
+          - {$ref: './domain-envelope.schema.json'}
+          - type: object
+            required: [data]
+            properties:
+              data:
+                type: object
+                required: [usageId, units, unitType]
+                properties:
+                  usageId: {type: string, format: uuid}
+                  units: {type: number, minimum: 0}
+                  unitType: {type: string, enum: [tokens, seconds, bytes, requests]}

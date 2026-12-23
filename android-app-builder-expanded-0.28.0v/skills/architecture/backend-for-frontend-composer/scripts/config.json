@@ -1,0 +1,6 @@
+{
+ "kind": "bffcomposer",
+ "id": "P-24-11",
+ "name": "backend-for-frontend-composer",
+ "arch": "generate"
+}

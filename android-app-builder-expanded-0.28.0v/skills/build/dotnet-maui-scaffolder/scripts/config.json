@@ -1,0 +1,6 @@
+{
+ "id": "Y-01",
+ "name": "dotnet-maui-scaffolder",
+ "arch": "generate",
+ "kind": "mauiscaffold"
+}

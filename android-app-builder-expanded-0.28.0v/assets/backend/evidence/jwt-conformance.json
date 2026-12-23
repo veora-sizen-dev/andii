@@ -1,0 +1,49 @@
+{
+  "issuer": "http://127.0.0.1:8081/realms/saas-reference",
+  "audience": "saas-api",
+  "summary": {
+    "total": 7,
+    "passed": 7,
+    "failed": 0
+  },
+  "checks": [
+    {
+      "check": "header-algorithm",
+      "ok": true,
+      "detail": "RS256"
+    },
+    {
+      "check": "signature-and-standard-claims",
+      "ok": true,
+      "detail": "verified"
+    },
+    {
+      "check": "tenant-claim-present",
+      "ok": true,
+      "detail": "tenant-a"
+    },
+    {
+      "check": "tenant-claim-value",
+      "ok": true,
+      "detail": "got='tenant-a' expected='tenant-a'"
+    },
+    {
+      "check": "subject-present",
+      "ok": true,
+      "detail": "dbf53dbc-6e9a-452a-9b00-bd0531aa178b"
+    },
+    {
+      "check": "audience-list-or-string",
+      "ok": true,
+      "detail": [
+        "saas-api",
+        "account"
+      ]
+    },
+    {
+      "check": "expiry-present",
+      "ok": true,
+      "detail": 1797040161
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "manifest": "references/backend/repositories/evidence.json",
+  "reposRoot": "/home/ubuntu/work/repos",
+  "summary": {
+    "repositories": 4,
+    "passed": 4,
+    "failed": 0,
+    "missing": 0
+  },
+  "results": [
+    {
+      "name": "appwrite",
+      "repo": "/home/ubuntu/work/repos/appwrite",
+      "checks": [
+        {
+          "check": "directory",
+          "ok": true,
+          "detail": "present"
+        },
+        {
+          "check": "commit",
+          "ok": true,
+          "detail": "HEAD=c41036ec720ab13af26e03f25c2d765b0db3e008 expected=c41036ec720ab13af26e03f25c2d765b0db3e008"
+        },
+        {
+          "check": "license-file",
+          "ok": true,
+          "detail": "LICENSE"
+        },
+        {
+          "check": "license-text",
+          "ok": true,
+          "detail": "needle='Redistribution and use in source and binary forms'"
+        },
+        {
+          "check": "evidence:README.md",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:app/controllers/shared/api.php",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:src/Appwrite/Abuse/Limit.php",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:src/Appwrite/Auth/OAuth2/PKCE.php",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:src/Appwrite/Auth/OAuth2/Oidc.php",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:src/Appwrite/Platform/Permission.php",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:src/Appwrite/Storage/Encryption.php",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:src/Appwrite/Platform/Modules/Functions/Workers/Jobs.php",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:app/realtime.php",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:src/Appwrite/Realtime/Message/Handlers/Authentication.php",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:src/Appwrite/SDK/Specification/Format/OpenAPI3.php",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:src/Appwrite/Platform/Modules/GraphQL/Http/GraphQL/Create.php",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:phpunit.xml",
+          "ok": true,
+          "detail": "exists"
+        }
+      ],
+      "ok": true
+    },
+    {
+      "name": "supabase",
+      "repo": "/home/ubuntu/work/repos/supabase",
+      "checks": [
+        {
+          "check": "directory",
+          "ok": true,
+          "detail": "present"
+        },
+        {
+          "check": "commit",
+          "ok": true,
+          "detail": "HEAD=6cf74b7e208c3682e80d6fc0046357675a48177d expected=6cf74b7e208c3682e80d6fc0046357675a48177d"
+        },
+        {
+          "check": "license-file",
+          "ok": true,
+          "detail": "LICENSE"
+        },
+        {
+          "check": "license-text",
+          "ok": true,
+          "detail": "needle='Apache License'"
+        },
+        {
+          "check": "evidence:README.md",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:docker/docker-compose.yml",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:apps/docs/content/guides/auth/rate-limits.mdx",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:apps/docs/content/guides/database/postgres/row-level-security.mdx",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:apps/docs/content/guides/database/postgres/row-level-security-performance.mdx",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:apps/docs/content/guides/database/postgres/testing-row-level-security.mdx",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:apps/docs/content/guides/realtime/authorization.mdx",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:apps/docs/content/guides/realtime/architecture.mdx",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:apps/docs/content/guides/functions/auth-headers.mdx",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:examples/product-sample-supabase-kt/build.gradle",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:supabase/config.toml",
+          "ok": true,
+          "detail": "exists"
+        }
+      ],
+      "ok": true
+    },
+    {
+      "name": "nest",
+      "repo": "/home/ubuntu/work/repos/nest",
+      "checks": [
+        {
+          "check": "directory",
+          "ok": true,
+          "detail": "present"
+        },
+        {
+          "check": "commit",
+          "ok": true,
+          "detail": "HEAD=bfebc75880b4b90f7e869a3bf3e691a6a1986783 expected=bfebc75880b4b90f7e869a3bf3e691a6a1986783"
+        },
+        {
+          "check": "license-file",
+          "ok": true,
+          "detail": "LICENSE"
+        },
+        {
+          "check": "license-text",
+          "ok": true,
+          "detail": "needle='The MIT License'"
+        },
+        {
+          "check": "evidence:Readme.md",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:packages/core/injector/module.ts",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:packages/common/enums/version-type.enum.ts",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:packages/core/nest-application.ts",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:packages/microservices/enums/transport.enum.ts",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:packages/websockets",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:sample/19-auth-jwt/src/auth/auth.guard.ts",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:sample/02-gateways/src/events/events.gateway.ts",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:sample/37-outbox/README.md",
+          "ok": true,
+          "detail": "exists"
+        }
+      ],
+      "ok": true
+    },
+    {
+      "name": "keycloak",
+      "repo": "/home/ubuntu/work/repos/keycloak",
+      "checks": [
+        {
+          "check": "directory",
+          "ok": true,
+          "detail": "present"
+        },
+        {
+          "check": "commit",
+          "ok": true,
+          "detail": "HEAD=8e7f0ca5fe7ff65e724d0ac5ce2cd1a0d2ecefdc expected=8e7f0ca5fe7ff65e724d0ac5ce2cd1a0d2ecefdc"
+        },
+        {
+          "check": "license-file",
+          "ok": true,
+          "detail": "LICENSE.txt"
+        },
+        {
+          "check": "license-text",
+          "ok": true,
+          "detail": "needle='Apache License'"
+        },
+        {
+          "check": "evidence:README.md",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:services/src/main/java/org/keycloak/protocol/oidc/endpoints/AuthorizationEndpoint.java",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:services/src/main/java/org/keycloak/protocol/oidc/endpoints/TokenEndpoint.java",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:services/src/main/java/org/keycloak/protocol/oidc/endpoints/TokenIntrospectionEndpoint.java",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:services/src/main/java/org/keycloak/protocol/oidc/endpoints/TokenRevocationEndpoint.java",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:services/src/main/java/org/keycloak/protocol/oidc/endpoints/UserInfoEndpoint.java",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:server-spi/src/main/java/org/keycloak/models/RealmModel.java",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:server-spi/src/main/java/org/keycloak/models/OrganizationModel.java",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:authz/policy/common/src/main/java/org/keycloak/authorization/policy/provider",
+          "ok": true,
+          "detail": "exists"
+        },
+        {
+          "check": "evidence:tests",
+          "ok": true,
+          "detail": "exists"
+        }
+      ],
+      "ok": true
+    }
+  ]
+}

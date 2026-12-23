@@ -1,0 +1,6 @@
+{
+ "kind": "prd",
+ "id": "A-01",
+ "name": "product-brief-to-prd",
+ "arch": "generate"
+}

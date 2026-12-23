@@ -1,0 +1,14 @@
+package __PACKAGE__.feature.__FEATURE__
+
+import kotlinx.coroutines.flow.Flow
+
+interface __FEATURE__Repository {
+    fun observe(tenantId: String): Flow<List<__ITEM__>>
+    suspend fun refresh(tenantId: String): Result<Unit>
+}
+
+sealed interface __FEATURE__Error {
+    data object Unauthorized : __FEATURE__Error
+    data object Offline : __FEATURE__Error
+    data class Unknown(val cause: Throwable? = null) : __FEATURE__Error
+}

@@ -1,0 +1,6 @@
+{
+ "kind": "snapshot",
+ "id": "D-05",
+ "name": "snapshot-visual-regression",
+ "arch": "analyze"
+}

@@ -1,0 +1,6 @@
+{
+ "kind": "pinning",
+ "id": "P-24-22",
+ "name": "pinning-multiplatform",
+ "arch": "generate"
+}

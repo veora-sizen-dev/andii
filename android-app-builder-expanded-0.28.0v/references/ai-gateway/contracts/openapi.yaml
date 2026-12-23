@@ -1,0 +1,128 @@
+openapi: 3.1.0
+info:
+  title: App AI Responses API (blueprint)
+  version: 1.0.0
+  description: >-
+    Illustrative app-owned contract. Android calls this authenticated API only;
+    provider routing, credentials, prompt versions, and privileged model calls remain server-side.
+servers:
+  - url: https://api.example.invalid
+security:
+  - appSessionBearer: []
+paths:
+  /v1/ai/responses:
+    post:
+      operationId: createAiResponse
+      summary: Create a normalized AI response or SSE stream
+      description: >-
+        Requires tenant authorization, server-owned task/model/prompt allowlists,
+        atomic quota and spend reservation, and bounded provider attempts.
+        Set Accept to application/json for a single result or text/event-stream
+        for SSE. Idempotency-Key is required for retry-safe billable creates.
+      parameters:
+        - $ref: '#/components/parameters/RequestId'
+        - $ref: '#/components/parameters/IdempotencyKey'
+        - name: Accept
+          in: header
+          required: true
+          schema:
+            type: string
+            enum: [application/json, text/event-stream]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: './ai-response.schema.json#/$defs/request'
+      responses:
+        '200':
+          description: Completed normalized response or a sequence of SSE events.
+          content:
+            application/json:
+              schema:
+                $ref: './ai-response.schema.json#/$defs/response'
+            text/event-stream:
+              schema:
+                type: string
+              x-sse-event-schema:
+                $ref: './ai-response.schema.json#/$defs/stream_event'
+        '400':
+          $ref: '#/components/responses/StableError'
+        '401':
+          $ref: '#/components/responses/StableError'
+        '403':
+          $ref: '#/components/responses/StableError'
+        '409':
+          description: Idempotency key reused with different canonical request content.
+          content:
+            application/json:
+              schema:
+                $ref: './ai-response.schema.json#/$defs/error'
+        '429':
+          $ref: '#/components/responses/StableError'
+        '503':
+          $ref: '#/components/responses/StableError'
+  /v1/ai/requests/{request_id}:
+    delete:
+      operationId: cancelAiRequest
+      summary: Request cancellation of an in-progress AI operation
+      description: >-
+        Cancellation is best effort. A successful app response records a cancellation
+        request/state transition; it does not prove the upstream provider stopped work.
+        Completed operations are not rewritten as cancelled.
+      parameters:
+        - name: request_id
+          in: path
+          required: true
+          schema:
+            type: string
+        - $ref: '#/components/parameters/RequestId'
+      responses:
+        '202':
+          description: Cancellation accepted for processing.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [request_id, status, upstream_cancel]
+                properties:
+                  request_id: {type: string}
+                  status: {type: string, enum: [cancellation_requested, already_completed, already_cancelled]}
+                  upstream_cancel: {type: string, enum: [requested, unsupported, unknown]}
+        '401':
+          $ref: '#/components/responses/StableError'
+        '403':
+          $ref: '#/components/responses/StableError'
+        '404':
+          $ref: '#/components/responses/StableError'
+components:
+  securitySchemes:
+    appSessionBearer:
+      type: http
+      scheme: bearer
+      bearerFormat: OIDC access token
+  parameters:
+    RequestId:
+      name: X-Request-Id
+      in: header
+      required: false
+      description: Client correlation hint; server validates, bounds and generates when absent.
+      schema:
+        type: string
+        maxLength: 128
+    IdempotencyKey:
+      name: Idempotency-Key
+      in: header
+      required: true
+      description: Tenant/principal/endpoint-scoped; store a keyed hash and canonical request hash.
+      schema:
+        type: string
+        minLength: 16
+        maxLength: 128
+  responses:
+    StableError:
+      description: App-owned stable error envelope; never return raw provider messages.
+      content:
+        application/json:
+          schema:
+            $ref: './ai-response.schema.json#/$defs/error'

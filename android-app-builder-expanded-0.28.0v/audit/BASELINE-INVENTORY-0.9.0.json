@@ -1,0 +1,12 @@
+{
+  "audit_version":"0.9.0",
+  "input_archive":"/home/ubuntu/upload/android-app-builder-expanded-0.8.0.skill",
+  "input_sha256":"ea0df3393e5ee2a318071d9079ac88e4c25ca15e03b911b19e7db33985147d64",
+  "archive_test":"pass",
+  "embedded_archives":"listed only; not recursively ingested",
+  "extracted_file_count":3870,
+  "observed_disposable_extract_bytes":174063616,
+  "control_surfaces":["SKILL.md","manifest.json","baseline-manifest.json","VALIDATION-REPORT.md","EVOLUTION.md","HANDOFF.md","audit/PRESERVATION-REPORT-0.8.0.md","audit/GAP-MATRIX-0.8.0.md","audit/EXPANSION-BACKLOG-0.8.0.md","audit/DEPENDENCY-DECISION-REGISTER-0.8.0.md","audit/ACCEPTANCE-RUBRIC-0.8.0.md","audit/CLAIM-LEDGER-0.8.0.json","evals/audit/cases.json"],
+  "targeted_source_files":["references/backend/18-limitations.md","references/agent-intelligence/security.md","references/ui-ux/09-performance.md","references/dependency-map.json","references/license-version-index.json","assets/ui-ux/reference-app/app/build.gradle.kts","assets/ui-ux/reference-app/app/src/main/AndroidManifest.xml"],
+  "tooling_limits":["MarkItDown --check blocked by missing magika; no dependency installed","No Android SDK/Gradle build, device, provider, deployment, or security scanner executed"]
+}

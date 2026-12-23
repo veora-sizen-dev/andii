@@ -1,0 +1,15 @@
+{
+  "properties": {
+    "format": {
+      "type": "string"
+    },
+    "skills": {
+      "type": "array"
+    }
+  },
+  "required": [
+    "format",
+    "skills"
+  ],
+  "type": "object"
+}

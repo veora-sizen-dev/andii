@@ -1,0 +1,15 @@
+{
+ "language_pack": "typescript",
+ "name": "TypeScript / JavaScript",
+ "pinned": {
+  "language": "TypeScript 5.x (Node 22+ verified here: v22.23.4)",
+  "package_manager": "npm/pnpm (pin one per repo)",
+  "linters": [
+   "ESLint (flat config)"
+  ],
+  "formatters": [
+   "Prettier"
+  ]
+ },
+ "note": "Do NOT bundle compilers/SDKs/IDEs. Bootstrap scripts install user-local toolchains only with explicit user action; verify-env only checks."
+}

@@ -1,0 +1,29 @@
+{
+  "format": "gfcedip-package-info-v1",
+  "release_version": "3.3.0-additive",
+  "skill_name": "android-saas-fullstack",
+  "cycle_id": "GFCEDIP-2026-12-11-001",
+  "source_archive_sha256": "62eb85fed03449c69bdd0f20354204628f4427d76cb13868f18a00fa1d841db9",
+  "content_manifest_sha256_excluding_this_file": "1721a2518fda871bdf3a18b065fc283e37ca93e2db0fc2cd2c866f2c66803899",
+  "file_count_excluding_this_file": 532,
+  "release_type": "MINOR",
+  "provenance": {
+    "authoring": "Manus session, user-approved four local components",
+    "external_installations": false,
+    "credentials_read_or_written": false,
+    "permission_expansions": false,
+    "external_writes": false,
+    "independent_audit": "PASS"
+  },
+  "verification": {
+    "static_validation": "PASS",
+    "additive_validation": "PASS",
+    "packaged_evals": "PASS (7 cases)",
+    "unit_tests": "PASS (7 tests)",
+    "ledger_json_parse": "PASS",
+    "archive_integrity": "PASS",
+    "live_agent_evaluation": "NOT RUN",
+    "android_build": "NOT RUN; toolchain probe observed no SDK/Gradle/ADB",
+    "connector_auth": "UNVERIFIED"
+  }
+}

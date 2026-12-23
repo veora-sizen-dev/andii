@@ -1,0 +1,6 @@
+=== inventory.py ===
+PASS: inventory 526 files across 12 categories
+=== repository_inspector.py ===
+PASS: inspected 526 files, 317 imports, 18 architecture nodes
+=== resource_audit.py ===
+PASS: audited 2 URLs; quarantined 1 records; installation remains disabled

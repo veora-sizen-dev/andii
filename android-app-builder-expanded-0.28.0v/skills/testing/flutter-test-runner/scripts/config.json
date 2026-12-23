@@ -1,0 +1,7 @@
+{
+ "kind": "fluttertest",
+ "id": "P-24-17",
+ "name": "flutter-test-runner",
+ "arch": "runner",
+ "tool": "fluttertest"
+}

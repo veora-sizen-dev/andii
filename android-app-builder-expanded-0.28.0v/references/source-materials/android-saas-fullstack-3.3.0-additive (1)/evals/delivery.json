@@ -1,0 +1,19 @@
+{
+  "cases": [
+    {
+      "description": "plugin JSON parses",
+      "expected": "PASS"
+    },
+    {
+      "description": "MCP defaults empty",
+      "expected": "PASS"
+    },
+    {
+      "description": "portable package contains root SKILL.md",
+      "expected": "PASS"
+    }
+  ],
+  "evidence": [],
+  "name": "delivery",
+  "status": "NOT RUN"
+}

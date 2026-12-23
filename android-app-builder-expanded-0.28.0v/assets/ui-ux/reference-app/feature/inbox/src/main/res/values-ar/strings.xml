@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Arabic (RTL) translations. Note the six plural forms Android supports for Arabic;
+     "zero" and "two" are distinct from "other", unlike English. -->
+<resources>
+    <string name="inbox_title">الوارد</string>
+    <string name="inbox_starred_title">المميّزة</string>
+    <string name="inbox_refresh">تحديث الرسائل</string>
+    <string name="inbox_loading">جارٍ تحميل الرسائل</string>
+    <string name="inbox_empty_title">لا رسائل جديدة</string>
+    <string name="inbox_empty_body">ستظهر المحادثات الجديدة هنا.</string>
+    <string name="inbox_empty_starred_title">لا رسائل مميّزة</string>
+    <string name="inbox_empty_starred_body">أضف نجمة إلى رسالة لإبقائها هنا.</string>
+    <string name="inbox_error_title">تعذّر تحميل الرسائل</string>
+    <string name="inbox_error_body">تحقّق من اتصالك وحاول مرة أخرى.</string>
+    <string name="inbox_retry">إعادة المحاولة</string>
+    <string name="inbox_action_failed">فشل الإجراء. حاول مرة أخرى.</string>
+    <string name="inbox_select_message">اختر رسالة</string>
+    <string name="inbox_select_message_body">اختر محادثة من القائمة لقراءتها هنا.</string>
+    <string name="inbox_back">رجوع</string>
+    <string name="inbox_star">تمييز الرسالة</string>
+    <string name="inbox_unstar">إزالة التمييز</string>
+    <string name="inbox_unread">غير مقروءة</string>
+    <string name="inbox_from">من %1$s</string>
+    <string name="inbox_labels">التصنيفات: %1$s</string>
+    <string name="inbox_nav_inbox">الوارد</string>
+    <string name="inbox_nav_starred">المميّزة</string>
+
+    <plurals name="inbox_unread_count">
+        <item quantity="zero">لا رسائل غير مقروءة</item>
+        <item quantity="one">رسالة واحدة غير مقروءة</item>
+        <item quantity="two">رسالتان غير مقروءتين</item>
+        <item quantity="few">%d رسائل غير مقروءة</item>
+        <item quantity="many">%d رسالة غير مقروءة</item>
+        <item quantity="other">%d رسالة غير مقروءة</item>
+    </plurals>
+</resources>

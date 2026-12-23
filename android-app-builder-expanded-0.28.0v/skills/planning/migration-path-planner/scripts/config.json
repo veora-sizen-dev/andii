@@ -1,0 +1,6 @@
+{
+ "kind": "migrationpath",
+ "id": "P-24-04",
+ "name": "migration-path-planner",
+ "arch": "generate"
+}

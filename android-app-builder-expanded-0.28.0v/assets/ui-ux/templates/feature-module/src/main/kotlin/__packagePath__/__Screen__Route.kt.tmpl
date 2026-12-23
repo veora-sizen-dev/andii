@@ -1,0 +1,42 @@
+// Copyright 2026 __ProjectName__. Licensed under the Apache License, Version 2.0.
+package __PACKAGE__
+
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.material3.SnackbarHost
+import androidx.compose.material3.SnackbarHostState
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalResources
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.lifecycle.viewmodel.compose.viewModel
+
+/**
+ * Stateful wrapper: ViewModel wiring, lifecycle-aware state collection and one-shot effects.
+ * Keep navigation out of here – the caller passes callbacks or hosts this route in NavDisplay.
+ */
+@Composable
+fun __Screen__Route(
+    modifier: Modifier = Modifier,
+    viewModel: __Screen__ViewModel = viewModel(),
+) {
+    val state by viewModel.uiState.collectAsStateWithLifecycle()
+    val snackbarHostState = remember { SnackbarHostState() }
+    val resources = LocalResources.current
+    LaunchedEffect(viewModel) {
+        viewModel.effects.collect {
+            snackbarHostState.showSnackbar(resources.getString(R.string.__feature___error_snackbar))
+        }
+    }
+    Box(modifier.fillMaxSize()) {
+        __Screen__Screen(state = state, onAction = viewModel::onAction)
+        SnackbarHost(
+            hostState = snackbarHostState,
+            modifier = Modifier.align(Alignment.BottomCenter),
+        )
+    }
+}

@@ -1,0 +1,25 @@
+{
+  "version": "0.21.0",
+  "claims": [
+    {
+      "claim": "The new evaluator enforces artifact-linked SBOM policy declarations",
+      "status": "verified_offline",
+      "evidence": "tests/hybrid_mobile/test_supply_chain_policy.py"
+    },
+    {
+      "claim": "Complete example bundle satisfies the policy",
+      "status": "verified_offline",
+      "evidence": "templates/hybrid-mobile/supply-chain.example.json"
+    },
+    {
+      "claim": "The evaluator verifies SBOM contents, legal obligations, signatures, artifact security, or vulnerabilities",
+      "status": "unverified_false",
+      "limitation": "Declaration-only evaluator; independent tools and review remain required"
+    },
+    {
+      "claim": "No new permissions or dependency were added",
+      "status": "verified_offline",
+      "evidence": "PERMISSIONS.md and standard-library import review"
+    }
+  ]
+}

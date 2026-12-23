@@ -1,0 +1,26 @@
+{
+  "version": "0.16.0",
+  "claims": [
+    {
+      "claim": "All 14 uploaded packages were statically inventoried",
+      "status": "verified",
+      "evidence": "references/workspace-audit/workspace-inventory.json"
+    },
+    {
+      "claim": "All 14 packages passed ZIP integrity",
+      "status": "verified",
+      "evidence": "audit/workspace-inventory-0.16.0.json"
+    },
+    {
+      "claim": "Donors are approved for redistribution/runtime",
+      "status": "unverified",
+      "evidence": "component-register.json",
+      "limitation": "license and compatibility review remains"
+    },
+    {
+      "claim": "Android SaaS builds/runs on every host",
+      "status": "unverified",
+      "limitation": "no live build or host test"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+ "kind": "dartanalyze",
+ "id": "P-24-16",
+ "name": "dart-analyze-gate",
+ "arch": "runner",
+ "tool": "dartanalyze"
+}

@@ -1,0 +1,140 @@
+{
+  "cycle": 9,
+  "date": "2026-12-12",
+  "skill": "android-app-builder",
+  "version": "0.7.0",
+  "baseline": {
+    "archive": "/home/ubuntu/upload/android-app-builder-expanded-0.6",
+    "sha256": "d087314f89ebbdcc83482885342e473fbf0eddc0a7c7f43861a20a034f2ebe94",
+    "bytes": 65020023,
+    "file_entries": 3830
+  },
+  "preserved_copy": {
+    "path": "assets/source-archives/android-app-builder-expanded-0.6-original.zip",
+    "sha256": "d087314f89ebbdcc83482885342e473fbf0eddc0a7c7f43861a20a034f2ebe94",
+    "bytes": 65020023,
+    "byte_identical": true
+  },
+  "tree_accounting": {
+    "unchanged_files": 3823,
+    "changed_files": 7,
+    "missing_files": 0,
+    "added_files": 29,
+    "added_file_paths": [
+      ".gitignore",
+      "assets/agent-intelligence/agents/agent-tool-security-reviewer.md",
+      "assets/agent-intelligence/agents/android-agent-architect.md",
+      "assets/agent-intelligence/examples/agno/main.py",
+      "assets/agent-intelligence/examples/langfuse/main.py",
+      "assets/agent-intelligence/examples/langgraph/main.py",
+      "assets/agent-intelligence/examples/litellm/main.py",
+      "assets/agent-intelligence/examples/llama_index/main.py",
+      "assets/agent-intelligence/examples/openai_agents/main.py",
+      "assets/agent-intelligence/runtime/safety.py",
+      "evals/agent-intelligence/cases.json",
+      "references/agent-intelligence/README.md",
+      "references/agent-intelligence/adapters/README.md",
+      "references/agent-intelligence/adapters/adapter-record.schema.json",
+      "references/agent-intelligence/adapters/agno.md",
+      "references/agent-intelligence/adapters/langfuse.md",
+      "references/agent-intelligence/adapters/langgraph.md",
+      "references/agent-intelligence/adapters/litellm.md",
+      "references/agent-intelligence/adapters/llama_index.md",
+      "references/agent-intelligence/adapters/openai_agents.md",
+      "references/agent-intelligence/registry.json",
+      "references/agent-intelligence/requirements.example.json",
+      "references/agent-intelligence/research-notes.md",
+      "references/agent-intelligence/security.md",
+      "scripts/agent_intelligence/agent_workflow.py",
+      "scripts/agent_intelligence/validate_agent_pack.py",
+      "tests/agent_intelligence/test_agent_examples.py",
+      "tests/agent_intelligence/test_agent_workflow.py",
+      "tests/agent_intelligence/test_safety.py"
+    ],
+    "changed_file_paths": [
+      {
+        "path": "CHANGELOG.md",
+        "baseline_sha256": "52439bda3cfe1920233042a70faa265fbbccc6032f3a8afb63fcb0cd5ef7d95b",
+        "current_sha256": "2a86bff0b24d1686fcea59da1fa054bb6f569a1c1d72faf3f190873983b794d7"
+      },
+      {
+        "path": "CHECKPOINT.md",
+        "baseline_sha256": "ce2c24a9a21b059002e607bffbd68c8f6b3954435b19c82859b9bc908ce81461",
+        "current_sha256": "db2a1b5a3268dceb67a7b60d86f034b19dd4d92a68b6be4e57114d874a34072f"
+      },
+      {
+        "path": "EVOLUTION.md",
+        "baseline_sha256": "bad7c34382bea3bbc3770e4aa7ff977097d425e5a216f84f53bc63dbc965dfcc",
+        "current_sha256": "e68767d5f6ea8c9e40baca6a44f46eae239c5135b4d3b7f017990fdfe3bfddf4"
+      },
+      {
+        "path": "HANDOFF.md",
+        "baseline_sha256": "bdad0e0011ed097c3c44bb488821171ac7aa29d4f2934c54ec3d2c2eca992953",
+        "current_sha256": "94aae4c195ab7ed90d2677bc8ebe088350abc74ca0a8767a970fd6a183ca219c"
+      },
+      {
+        "path": "SKILL.md",
+        "baseline_sha256": "2ecb66b9c21394fbf9e9f747d00b3673c8083548766044cc07a2482b1dabbcd8",
+        "current_sha256": "a64d68d21c7e422bd36862f819e72df803eee9d95f193de0c72b0323a8061464"
+      },
+      {
+        "path": "VALIDATION-REPORT.md",
+        "baseline_sha256": "9df7532f487d851f8a26696176e8f45c4d644a2982e575a320c873dcaa8a782e",
+        "current_sha256": "8389149f16e143944bad424abe979ef67c290d1d3f5fab36c20e074af4e6408c"
+      },
+      {
+        "path": "manifest.json",
+        "baseline_sha256": "54b94d2c2efe9193b5bcc05e3e534488c1c3af70e53093a31d5cf1ca92116d9a",
+        "current_sha256": "0993adb04fa04128eec816b50e61527280ecdf19476a95cd94480c3a17d44097"
+      }
+    ],
+    "missing_file_paths": [],
+    "ignored_runtime_paths": [
+      ".git/**",
+      "__pycache__/**",
+      ".pytest_cache/**",
+      ".mypy_cache/**",
+      ".ruff_cache/**",
+      ".venv/**",
+      "venv/**"
+    ],
+    "interpretation": "Compared every regular baseline ZIP member with the extracted project tree by relative path and SHA-256; generated runtime/cache files excluded. The original archive is additionally preserved byte-for-byte at the recorded in-skill path."
+  },
+  "implementation": {
+    "providers": [
+      "LangGraph",
+      "Agno",
+      "LlamaIndex",
+      "LiteLLM",
+      "Langfuse",
+      "OpenAI Agents SDK"
+    ],
+    "selection": "minimum compatible provider set; optional per-provider extras; provider APIs/examples remain native and separate",
+    "security": "offline safety primitives, budget bounds, tool authorization and explicit approval guidance; production identity/authorization remains an integration responsibility"
+  },
+  "verification": {
+    "pytest": "51 passed",
+    "agent_pack": "passed",
+    "backend_pack_strict": "passed",
+    "ui_ux_pack_strict": "passed",
+    "skill_creator": "passed",
+    "optional_sdk_installs": false,
+    "live_provider_calls": false,
+    "android_build": false,
+    "deployment": false
+  },
+  "release_files": [
+    "CHANGELOG.md",
+    "VALIDATION-REPORT.md",
+    "manifest.json",
+    "CHECKPOINT.md",
+    "HANDOFF.md",
+    "EVOLUTION.md"
+  ],
+  "git_checkpoint": {
+    "branch": "checkpoint/agent-intelligence-0.7.0",
+    "implementation_commit": "3a590e76851a06ad3eb98c1ba8f476369680a298",
+    "commit_subject": "Release Android App Builder 0.7.0 agent-intelligence expansion",
+    "note": "Hash identifies the complete verified implementation checkpoint; a follow-up commit records this immutable ID in continuity metadata."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "properties": {
+    "network": {
+      "type": "object"
+    },
+    "platform": {
+      "type": "object"
+    },
+    "tools": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "platform",
+    "tools",
+    "network"
+  ],
+  "type": "object"
+}

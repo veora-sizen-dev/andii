@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {
+      "description": "all original 46 SKILL.md paths remain",
+      "expected": "PASS"
+    },
+    {
+      "description": "original validator passes",
+      "expected": "PASS"
+    }
+  ],
+  "evidence": [],
+  "name": "preservation",
+  "status": "NOT RUN"
+}

@@ -1,0 +1,5 @@
+{
+  "capabilities": ["stateful_graphs", "checkpoints", "resumable_workflows", "human_approval"],
+  "preferred_providers": [],
+  "exclude_providers": []
+}

@@ -1,0 +1,8 @@
+psql:schema.sql:64: NOTICE:  policy "tenants_select" for relation "app.tenants" does not exist, skipping
+psql:schema.sql:69: NOTICE:  policy "memberships_select" for relation "app.memberships" does not exist, skipping
+psql:schema.sql:74: NOTICE:  policy "orders_select" for relation "app.orders" does not exist, skipping
+psql:schema.sql:79: NOTICE:  policy "orders_insert" for relation "app.orders" does not exist, skipping
+psql:schema.sql:88: NOTICE:  policy "orders_update" for relation "app.orders" does not exist, skipping
+psql:schema.sql:98: NOTICE:  policy "orders_delete" for relation "app.orders" does not exist, skipping
+...........                                                              [100%]
+11 passed in 0.43s

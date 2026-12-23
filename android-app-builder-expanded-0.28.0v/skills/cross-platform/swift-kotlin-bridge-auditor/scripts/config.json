@@ -1,0 +1,6 @@
+{
+ "kind": "bridgeaudit",
+ "id": "P-24-10",
+ "name": "swift-kotlin-bridge-auditor",
+ "arch": "analyze"
+}

@@ -1,0 +1,6 @@
+{
+ "kind": "platform",
+ "id": "A-02",
+ "name": "platform-strategy-decider",
+ "arch": "score"
+}

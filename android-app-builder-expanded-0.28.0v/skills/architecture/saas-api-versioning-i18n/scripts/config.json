@@ -1,0 +1,6 @@
+{
+ "kind": "apiversioning",
+ "id": "X-12",
+ "name": "saas-api-versioning-i18n",
+ "arch": "generate"
+}

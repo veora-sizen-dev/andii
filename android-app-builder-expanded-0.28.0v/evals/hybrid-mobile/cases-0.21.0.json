@@ -1,0 +1,29 @@
+{
+  "version": "0.21.0",
+  "cases": [
+    {
+      "id": "complete-policy-ready",
+      "expect": "READY"
+    },
+    {
+      "id": "missing-sbom-needs-work",
+      "expect": "NEEDS_WORK"
+    },
+    {
+      "id": "denied-license-blocked",
+      "expect": "BLOCKED"
+    },
+    {
+      "id": "artifact-sbom-mismatch-blocked",
+      "expect": "BLOCKED"
+    },
+    {
+      "id": "invalid-cyclonedx-serial-blocked",
+      "expect": "BLOCKED"
+    },
+    {
+      "id": "failed-attestation-blocked",
+      "expect": "BLOCKED"
+    }
+  ]
+}
